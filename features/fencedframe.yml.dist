@@ -3,16 +3,8 @@
 
 status:
   baseline: false
-  support:
-    chrome: "128"
-    chrome_android: "128"
-    edge: "128"
+  support: {}
 compat_features:
-  # baseline: false
-  # support:
-  #   chrome: "126"
-  #   chrome_android: "126"
-  #   edge: "126"
   - api.Fence
   - api.Fence.getNestedConfigs
   - api.Fence.reportEvent
@@ -25,6 +17,7 @@ compat_features:
   - api.HTMLFencedFrameElement.height
   - api.HTMLFencedFrameElement.sandbox
   - api.HTMLFencedFrameElement.width
+  - api.Navigator.deprecatedReplaceInURN
   - api.Window.fence
   - html.elements.a.target.unfencedTop
   - html.elements.fencedframe
@@ -33,11 +26,3 @@ compat_features:
   - html.elements.fencedframe.width
   - http.headers.Content-Security-Policy.fenced-frame-src
   - http.headers.Sec-Fetch-Dest.fencedframe
-
-  # ⬇️ Same status as overall feature ⬇️
-  # baseline: false
-  # support:
-  #   chrome: "128"
-  #   chrome_android: "128"
-  #   edge: "128"
-  - api.Navigator.deprecatedReplaceInURN
