@@ -3,7 +3,10 @@
 
 status:
   baseline: false
-  support: {}
+  support:
+    chrome: "155"
+    chrome_android: "155"
+    edge: "155"
 compat_features:
   # baseline: false
   # support:
@@ -16,15 +19,18 @@ compat_features:
 
   # baseline: false
   # support:
+  #   chrome: "155"
+  #   chrome_android: "155"
+  #   edge: "155"
+  #   firefox: "147"
+  #   firefox_android: "147"
+  - webdriver.bidi.emulation.setScreenSettingsOverride
+
+  # baseline: false
+  # support:
   #   chrome: "140"
   #   chrome_android: "140"
   #   edge: "140"
   - webdriver.bidi.emulation.setScreenOrientationOverride.contexts_parameter
   - webdriver.bidi.emulation.setScreenOrientationOverride.screenOrientation_parameter
   - webdriver.bidi.emulation.setScreenOrientationOverride.userContexts_parameter
-
-  # baseline: false
-  # support:
-  #   firefox: "147"
-  #   firefox_android: "147"
-  - webdriver.bidi.emulation.setScreenSettingsOverride

@@ -3,7 +3,10 @@
 
 status:
   baseline: false
-  support: {}
+  support:
+    chrome: "155"
+    chrome_android: "155"
+    edge: "155"
 compat_features:
   # baseline: false
   # support:
@@ -16,6 +19,9 @@ compat_features:
   - webdriver.bidi.browsingContext.userPromptOpened_event.context_parameter
   - webdriver.bidi.browsingContext.userPromptOpened_event.message_parameter
   - webdriver.bidi.browsingContext.userPromptOpened_event.type_parameter
+  - webdriver.bidi.browsingContext.userPromptOpened_event.type_parameter.alert
+  - webdriver.bidi.browsingContext.userPromptOpened_event.type_parameter.confirm
+  - webdriver.bidi.browsingContext.userPromptOpened_event.type_parameter.prompt
 
   # baseline: false
   # support:
@@ -28,6 +34,9 @@ compat_features:
   - webdriver.bidi.browsingContext.userPromptClosed_event.accepted_parameter
   - webdriver.bidi.browsingContext.userPromptClosed_event.context_parameter
   - webdriver.bidi.browsingContext.userPromptClosed_event.type_parameter
+  - webdriver.bidi.browsingContext.userPromptClosed_event.type_parameter.alert
+  - webdriver.bidi.browsingContext.userPromptClosed_event.type_parameter.confirm
+  - webdriver.bidi.browsingContext.userPromptClosed_event.type_parameter.prompt
   - webdriver.bidi.browsingContext.userPromptClosed_event.userText_parameter
 
   # baseline: false
@@ -54,29 +63,18 @@ compat_features:
 
   # baseline: false
   # support:
-  #   firefox: "118"
-  #   firefox_android: "118"
-  - webdriver.bidi.browsingContext.userPromptOpened_event.type_parameter.alert
-  - webdriver.bidi.browsingContext.userPromptOpened_event.type_parameter.confirm
-  - webdriver.bidi.browsingContext.userPromptOpened_event.type_parameter.prompt
-
-  # baseline: false
-  # support:
-  #   firefox: "119"
-  #   firefox_android: "119"
-  - webdriver.bidi.browsingContext.userPromptClosed_event.type_parameter.alert
-  - webdriver.bidi.browsingContext.userPromptClosed_event.type_parameter.confirm
-  - webdriver.bidi.browsingContext.userPromptClosed_event.type_parameter.prompt
-
-  # baseline: false
-  # support:
+  #   chrome: "155"
+  #   chrome_android: "155"
+  #   edge: "155"
   #   firefox: "154"
   #   firefox_android: "154"
   - webdriver.bidi.browsingContext.userPromptClosed_event.userContext_parameter
   - webdriver.bidi.browsingContext.userPromptOpened_event.userContext_parameter
 
-  # ⬇️ Same status as overall feature ⬇️
   # baseline: false
-  # support: {}
+  # support:
+  #   chrome: "126"
+  #   chrome_android: "126"
+  #   edge: "126"
   - webdriver.bidi.browsingContext.userPromptClosed_event.type_parameter.beforeunload
   - webdriver.bidi.browsingContext.userPromptOpened_event.type_parameter.beforeunload

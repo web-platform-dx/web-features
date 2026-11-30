@@ -48,26 +48,22 @@ compat_features:
 
   # baseline: false
   # support:
-  #   chrome: "126"
-  #   chrome_android: "126"
-  #   edge: "126"
-  #   firefox: "151"
-  #   firefox_android: "151"
-  - webdriver.bidi.script.getRealms.type_parameter.worker
-
-  # baseline: false
-  # support:
-  #   chrome: "126"
-  #   chrome_android: "126"
-  #   edge: "126"
-  - webdriver.bidi.script.getRealms.type_parameter.worklet
-  - webdriver.bidi.script.realmCreated_event.type_parameter.audio-worklet
-  - webdriver.bidi.script.realmCreated_event.type_parameter.paint-worklet
-  - webdriver.bidi.script.realmCreated_event.type_parameter.worker
-  - webdriver.bidi.script.realmCreated_event.type_parameter.worklet
-
-  # baseline: false
-  # support:
+  #   chrome: "155"
+  #   chrome_android: "155"
+  #   edge: "155"
   #   firefox: "154"
   #   firefox_android: "154"
   - webdriver.bidi.script.realmCreated_event.userContext_parameter
+
+  # baseline: false
+  # support:
+  #   chrome: "126"
+  #   chrome_android: "126"
+  #   edge: "126"
+  - webdriver.bidi.script.realmCreated_event.type_parameter.worker
+
+  # baseline: false
+  # support:
+  #   firefox: "151"
+  #   firefox_android: "151"
+  - webdriver.bidi.script.getRealms.type_parameter.worker

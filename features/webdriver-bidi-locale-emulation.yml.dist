@@ -4,6 +4,9 @@
 status:
   baseline: false
   support:
+    chrome: "144"
+    chrome_android: "144"
+    edge: "144"
     firefox: "153"
     firefox_android: "153"
 compat_features:
@@ -21,6 +24,33 @@ compat_features:
 
   # baseline: false
   # support:
+  #   chrome: "140"
+  #   chrome_android: "140"
+  #   edge: "140"
+  #   firefox: "143"
+  #   firefox_android: "143"
+  - webdriver.bidi.emulation.setLocaleOverride.cross_origin_iframes
+
+  # baseline: false
+  # support:
+  #   chrome: "140"
+  #   chrome_android: "140"
+  #   edge: "140"
+  #   firefox: "144"
+  #   firefox_android: "144"
+  - webdriver.bidi.emulation.setLocaleOverride.updates_existing_sandboxes
+
+  # baseline: false
+  # support:
+  #   chrome: "140"
+  #   chrome_android: "140"
+  #   edge: "140"
+  #   firefox: "153"
+  #   firefox_android: "153"
+  - webdriver.bidi.emulation.setLocaleOverride.dedicated_and_shared_workers
+
+  # baseline: false
+  # support:
   #   chrome: "142"
   #   chrome_android: "142"
   #   edge: "142"
@@ -30,25 +60,9 @@ compat_features:
 
   # baseline: false
   # support:
-  #   firefox: "143"
-  #   firefox_android: "143"
-  - webdriver.bidi.emulation.setLocaleOverride.cross_origin_iframes
-
-  # baseline: false
-  # support:
-  #   firefox: "144"
-  #   firefox_android: "144"
-  - webdriver.bidi.emulation.setLocaleOverride.updates_existing_sandboxes
-
-  # baseline: false
-  # support:
+  #   chrome: "144"
+  #   chrome_android: "144"
+  #   edge: "144"
   #   firefox: "147"
   #   firefox_android: "147"
   - webdriver.bidi.emulation.setLocaleOverride.locale_parameter.sets_accept-language_header
-
-  # ⬇️ Same status as overall feature ⬇️
-  # baseline: false
-  # support:
-  #   firefox: "153"
-  #   firefox_android: "153"
-  - webdriver.bidi.emulation.setLocaleOverride.dedicated_and_shared_workers
