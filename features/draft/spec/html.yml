@@ -1,4 +1,4 @@
-draft_date: 2026-11-26
+draft_date: 2026-11-30
 name: HTML
 description: TODO
 spec: https://html.spec.whatwg.org/multipage/
@@ -198,7 +198,6 @@ compat_features:
   - http.headers.Origin-Agent-Cluster
   - http.headers.Permissions-Policy.autoplay
   - http.headers.Permissions-Policy.cross-origin-isolated
-  - http.headers.Permissions-Policy.focus-without-user-activation
   - http.status.103
   - http.status.103.preconnect
   - http.status.103.preload
@@ -2654,6 +2653,8 @@ compat_features:
 #   - html.elements.wbr
 # - style (attribute):
 #   - html.global_attributes.style
+# - focus-without-user-activation permissions policy:
+#   - http.headers.Permissions-Policy.focus-without-user-activation
 # - X-Frame-Options:
 #   - http.headers.X-Frame-Options
 #   - http.headers.X-Frame-Options.DENY
