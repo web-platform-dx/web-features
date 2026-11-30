@@ -8,6 +8,8 @@ const tz = "Etc/UTC";
 const owner = "web-platform-dx";
 const repo = "web-features";
 
+const plotColorPalette = ["#1b9e77", "#d95f02", "#7570b3"];
+
 const argv = yargs(process.argv.slice(2))
   .usage("$0", "Print Mermaid graphs based on release stats.")
   .option("include-next", {
@@ -55,6 +57,12 @@ async function main() {
   ]);
 
   console.log(mermaid`
+---
+config:
+  themeVariables:
+    xyChart:
+      plotColorPalette: "${plotColorPalette.join(", ")}"
+---
 xychart
   title "Unmapped BCD keys (fewer is better)"
   x-axis "web-features releases" ${JSON.stringify(points.map((p) => formatReleaseName(p.release)))}
@@ -70,6 +78,9 @@ config:
   xyChart:
     showDataLabel: true
     showDataLabelOutsideBar: true
+  themeVariables:
+    xyChart:
+      plotColorPalette: "${plotColorPalette.join(", ")}"
 ---
 xychart
   title "Unmapped BCD keys by cumulative shipping age"
@@ -79,6 +90,12 @@ xychart
 `);
 
   console.log(mermaid`
+---
+config:
+  themeVariables:
+    xyChart:
+      plotColorPalette: "${plotColorPalette.join(", ")}"
+---
 xychart
   title "Cumulative shipping days of unmapped keys (fewer is better)"
   x-axis "web-features releases" ${JSON.stringify(points.map((p) => formatReleaseName(p.release)))}
@@ -89,6 +106,12 @@ xychart
 `);
 
   console.log(mermaid`
+---
+config:
+  themeVariables:
+    xyChart:
+      plotColorPalette: "${plotColorPalette.join(", ")}"
+---
 xychart
   title "Unmapped caniuse features (fewer is better)"
   x-axis "web-features releases" ${JSON.stringify(points.map((p) => formatReleaseName(p.release)))}
