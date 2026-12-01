@@ -1,6 +1,8 @@
-name: Customizable <select>
-description: The `<select>` element's appearance, including the button, selected option, picker dropdown, and options, can be customized using CSS.
-spec: https://open-ui.org/components/customizableselect/
+name: Customizable <select> dropdown
+description: The `<select>` element when displayed as a drop down can have its appearance customized using CSS, including the button, selected option, picker dropdown, and options, with the `appearance` CSS declaration set to `base-select`.
+spec:
+  - https://drafts.csswg.org/css-ui-4/#valdef-appearance-base-select
+  - https://html.spec.whatwg.org/multipage/rendering.html#the-select-element-2
 caniuse: customizable-select
 group:
   - forms
