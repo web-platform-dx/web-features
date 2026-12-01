@@ -2,3 +2,19 @@ name: <install>
 description: The `<install>` HTML element represents a button that, upon activation, prompts the user to choose whether to install a progressive web app.
 group: progressive-web-app
 spec: https://wicg.github.io/install-element/
+compat_features:
+  - api.HTMLInstallElement
+  - api.HTMLInstallElement.installresult_event
+  - api.HTMLInstallElement.invalidReason
+  - api.HTMLInstallElement.isValid
+  - api.HTMLInstallElement.manifest
+  - api.HTMLInstallElement.manifestId
+  - api.HTMLInstallElement.validationstatuschange_event
+  - api.Permissions.permission_web-app-installation
+  - api.InstallResultEvent
+  - api.InstallResultEvent.InstallResultEvent
+  - api.InstallResultEvent.result
+  - html.elements.install
+  - html.elements.install.manifest
+  - html.elements.install.manifestId
+  - http.headers.Permissions-Policy.web-app-installation
