@@ -1,6 +1,9 @@
 name: corner-shape
-description: "The `corner-shape` CSS property sets the shape of an element's corners when using `border-radius`, allowing for shapes other than rounded corners. For example, `corner-shape: squircle` is a shape in between a square and rounded corner."
+description: >
+  The `corner-shape` CSS property sets the shape of an element's `border-radius` corners, setting shapes other than round.
+  It's a shorthand for many properties that shape corners (as in `corner-top-left-shape` or `corner-block-start-shape`, `corner-top-shape`, or `corner-inline-start-shape`).
 spec: https://drafts.csswg.org/css-borders-4/#corner-shaping
+group: borders-outlines
 compat_features:
   - css.properties.corner-block-end-shape
   - css.properties.corner-block-end-shape.bevel
