@@ -1,0 +1,12 @@
+name: BigInt math methods
+description: The JavaScript `BigInt` type gains support for several `Math` methods which previously only worked with floating-point JavaScript `Number` types.
+spec: https://tc39.es/proposal-bigint-math/
+group: javascript
+compat_features:
+  - javascript.builtins.BigInt.abs
+  - javascript.builtins.BigInt.cbrt
+  - javascript.builtins.BigInt.max
+  - javascript.builtins.BigInt.min
+  - javascript.builtins.BigInt.pow
+  - javascript.builtins.BigInt.sign
+  - javascript.builtins.BigInt.sqrt
