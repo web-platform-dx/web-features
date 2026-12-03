@@ -31,8 +31,8 @@ env:
   # of the triggering event.
   SCHEDULE_NAME: >-
     ${{ case(
-      github.event.schedule.cron == '33 4 * * 4', 'WEEKLY',
-      github.event.schedule.cron == '53 6 1 * *', 'MONTHLY',
+      github.event.schedule == '33 4 * * 4', 'WEEKLY',
+      github.event.schedule == '53 6 1 * *', 'MONTHLY',
       'AD HOC'
     ) }}
 

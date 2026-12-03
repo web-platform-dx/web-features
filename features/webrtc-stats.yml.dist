@@ -622,6 +622,21 @@ compat_features:
   - api.RTCStatsReport.type_candidate-pair.totalRoundTripTime
 
   # baseline: low
+  # baseline_low_date: 2025-08-19
+  # support:
+  #   chrome: "108"
+  #   chrome_android: "108"
+  #   edge: "108"
+  #   firefox: "142"
+  #   firefox_android: "142"
+  #   safari: "17.4"
+  #   safari_ios: "17.4"
+  - api.RTCStatsReport.type_inbound-rtp.freezeCount
+  - api.RTCStatsReport.type_inbound-rtp.pauseCount
+  - api.RTCStatsReport.type_inbound-rtp.totalFreezesDuration
+  - api.RTCStatsReport.type_inbound-rtp.totalPausesDuration
+
+  # baseline: low
   # baseline_low_date: 2026-07-21
   # support:
   #   chrome: "80"
@@ -1168,11 +1183,7 @@ compat_features:
   #   firefox_android: "142"
   - api.RTCStatsReport.type_inbound-rtp.estimatedPlayoutTimestamp
   - api.RTCStatsReport.type_inbound-rtp.framesAssembledFromMultiplePackets
-  - api.RTCStatsReport.type_inbound-rtp.freezeCount
-  - api.RTCStatsReport.type_inbound-rtp.pauseCount
   - api.RTCStatsReport.type_inbound-rtp.totalAssemblyTime
-  - api.RTCStatsReport.type_inbound-rtp.totalFreezesDuration
-  - api.RTCStatsReport.type_inbound-rtp.totalPausesDuration
 
   # baseline: false
   # support:

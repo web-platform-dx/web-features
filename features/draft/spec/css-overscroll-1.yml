@@ -1,13 +1,25 @@
-draft_date: 2026-06-05
+draft_date: 2026-12-03
 name: CSS Overscroll Behavior Module Level 1
 description: TODO
 spec: https://drafts.csswg.org/css-overscroll-1/
 compat_features:
+  - api.OverscrollEvent
+  - api.OverscrollEvent.OverscrollEvent
+  - api.OverscrollEvent.overscrollTarget
+  - api.OverscrollEvent.overscrolling
   - css.properties.overscroll-behavior-block.chain
   - css.properties.overscroll-behavior-inline.chain
   - css.properties.overscroll-behavior-x.chain
   - css.properties.overscroll-behavior-y.chain
   - css.properties.overscroll-behavior.chain
+  - css.properties.overscroll-container-type
+  - css.properties.overscroll-container-type.auto
+  - css.properties.overscroll-container-type.none
+  - css.properties.overscroll-container-type.overlay
+  - css.properties.overscroll-container-type.push
+  - css.selectors.overscroll-backdrop
+  - css.selectors.overscroll-closed
+  - css.selectors.overscroll-open
 
 # The following features in the spec are already part of web-features:
 # - overscroll-behavior:

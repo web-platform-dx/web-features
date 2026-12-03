@@ -9,6 +9,15 @@ status:
 compat_features:
   # baseline: false
   # support:
+  #   chrome: "154"
+  #   chrome_android: "154"
+  #   edge: "154"
+  #   safari: "18.4"
+  #   safari_ios: "18.4"
+  - css.at-rules.font-face.font-width
+
+  # baseline: false
+  # support:
   #   firefox: "155"
   #   firefox_android: "155"
   #   safari: "18.4"
@@ -31,10 +40,3 @@ compat_features:
   #   safari: "26"
   #   safari_ios: "26"
   - api.CSSFontFaceDescriptors.fontWidth
-
-  # ⬇️ Same status as overall feature ⬇️
-  # baseline: false
-  # support:
-  #   safari: "18.4"
-  #   safari_ios: "18.4"
-  - css.at-rules.font-face.font-width
