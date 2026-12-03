@@ -4,3 +4,74 @@ spec: https://html.spec.whatwg.org/multipage/custom-elements.html#customized-bui
 group: custom-elements
 # Note that https://caniuse.com/custom-elementsv1 covers both autonomous custom
 # elements and customized built-in elements, so it is not linked here.
+compat_features:
+  core:
+    - api.CustomElementRegistry.builtin_element_support
+    - html.global_attributes.is
+    - api.HTMLAnchorElement.HTMLAnchorElement
+    - api.HTMLAreaElement.HTMLAreaElement
+    - api.HTMLAudioElement.HTMLAudioElement
+    - api.HTMLBaseElement.HTMLBaseElement
+    - api.HTMLBodyElement.HTMLBodyElement
+    - api.HTMLBRElement.HTMLBRElement
+    - api.HTMLButtonElement.HTMLButtonElement
+    - api.HTMLCanvasElement.HTMLCanvasElement
+    - api.HTMLDataElement.HTMLDataElement
+    - api.HTMLDataListElement.HTMLDataListElement
+    - api.HTMLDetailsElement.HTMLDetailsElement
+    - api.HTMLDivElement.HTMLDivElement
+    - api.HTMLDListElement.HTMLDListElement
+    - api.HTMLElement.HTMLElement
+    - api.HTMLEmbedElement.HTMLEmbedElement
+    - api.HTMLFieldSetElement.HTMLFieldSetElement
+    - api.HTMLFormElement.HTMLFormElement
+    - api.HTMLHeadElement.HTMLHeadElement
+    - api.HTMLHeadingElement.HTMLHeadingElement
+    - api.HTMLHRElement.HTMLHRElement
+    - api.HTMLHtmlElement.HTMLHtmlElement
+    - api.HTMLIFrameElement.HTMLIFrameElement
+    - api.HTMLImageElement.HTMLImageElement
+    - api.HTMLInputElement.HTMLInputElement
+    - api.HTMLLabelElement.HTMLLabelElement
+    - api.HTMLLegendElement.HTMLLegendElement
+    - api.HTMLLIElement.HTMLLIElement
+    - api.HTMLLinkElement.HTMLLinkElement
+    - api.HTMLMapElement.HTMLMapElement
+    - api.HTMLMenuElement.HTMLMenuElement
+    - api.HTMLMetaElement.HTMLMetaElement
+    - api.HTMLMeterElement.HTMLMeterElement
+    - api.HTMLModElement.HTMLModElement
+    - api.HTMLObjectElement.HTMLObjectElement
+    - api.HTMLOListElement.HTMLOListElement
+    - api.HTMLOptGroupElement.HTMLOptGroupElement
+    - api.HTMLOptionElement.HTMLOptionElement
+    - api.HTMLOutputElement.HTMLOutputElement
+    - api.HTMLParagraphElement.HTMLParagraphElement
+    - api.HTMLPictureElement.HTMLPictureElement
+    - api.HTMLPreElement.HTMLPreElement
+    - api.HTMLProgressElement.HTMLProgressElement
+    - api.HTMLQuoteElement.HTMLQuoteElement
+    - api.HTMLScriptElement.HTMLScriptElement
+    - api.HTMLSelectElement.HTMLSelectElement
+    - api.HTMLSlotElement.HTMLSlotElement
+    - api.HTMLSourceElement.HTMLSourceElement
+    - api.HTMLSpanElement.HTMLSpanElement
+    - api.HTMLStyleElement.HTMLStyleElement
+    - api.HTMLTableCaptionElement.HTMLTableCaptionElement
+    - api.HTMLTableCellElement.HTMLTableCellElement
+    - api.HTMLTableColElement.HTMLTableColElement
+    - api.HTMLTableElement.HTMLTableElement
+    - api.HTMLTableRowElement.HTMLTableRowElement
+    - api.HTMLTableSectionElement.HTMLTableSectionElement
+    - api.HTMLTemplateElement.HTMLTemplateElement
+    - api.HTMLTextAreaElement.HTMLTextAreaElement
+    - api.HTMLTimeElement.HTMLTimeElement
+    - api.HTMLTitleElement.HTMLTitleElement
+    - api.HTMLTrackElement.HTMLTrackElement
+    - api.HTMLUListElement.HTMLUListElement
+    - api.HTMLVideoElement.HTMLVideoElement
+  spare:
+    - api.HTMLDialogElement.HTMLDialogElement
+    - api.HTMLGeolocationElement.HTMLGeolocationElement
+    - api.HTMLInstallElement.HTMLInstallElement
+    - api.HTMLSelectedContentElement.HTMLSelectedContentElement
