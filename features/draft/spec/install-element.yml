@@ -1,10 +1,9 @@
-draft_date: 2026-11-26
+draft_date: 2026-12-03
 name: Web Install
 description: TODO
 spec: https://wicg.github.io/install-element/
 compat_features:
   - api.HTMLInstallElement
-  - api.HTMLInstallElement.HTMLInstallElement
   - api.HTMLInstallElement.installresult_event
   - api.HTMLInstallElement.invalidReason
   - api.HTMLInstallElement.isValid
@@ -20,3 +19,7 @@ compat_features:
   - html.elements.install.manifest
   - html.elements.install.manifestId
   - http.headers.Permissions-Policy.web-app-installation
+
+# The following features in the spec are already part of web-features:
+# - Customized built-in elements:
+#   - api.HTMLInstallElement.HTMLInstallElement

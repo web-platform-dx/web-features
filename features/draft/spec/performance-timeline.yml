@@ -1,9 +1,12 @@
-draft_date: 2026-07-15
+draft_date: 2026-12-03
 name: Performance Timeline
 description: TODO
 spec: https://w3c.github.io/performance-timeline/
 compat_features:
   - api.PerformanceEntry.navigationId
+  - api.PerformanceObserver.observe.options_parameter
+  - api.PerformanceObserver.observe.options_parameter.buffered
+  - api.PerformanceObserver.observe.options_parameter.type
 
 # The following features in the spec are already part of web-features:
 # - Performance:
