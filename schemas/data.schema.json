@@ -7,12 +7,24 @@
       "description": "Metadata about the web-features data",
       "type": "object",
       "properties": {
-        "@mdn/browser-compat-data": {
-          "description": "Version of @mdn/browser-compat-data that this data was built with",
-          "type": "string"
+        "bcd": {
+          "description": "The @mdn/browser-compat-data package that this data was built with",
+          "type": "object",
+          "properties": {
+            "package": {
+              "description": "Package name",
+              "type": "string"
+            },
+            "version": {
+              "description": "Package version",
+              "type": "string"
+            }
+          },
+          "required": ["package", "version"],
+          "additionalProperties": false
         }
       },
-      "required": ["@mdn/browser-compat-data"],
+      "required": ["bcd"],
       "additionalProperties": false
     },
     "browsers": {

@@ -300,7 +300,10 @@ for (const browser of coreBrowserSet.map(identifier => compat.browser(identifier
 
 // Lets consumers that also use @mdn/browser-compat-data install the matching version.
 const meta: WebFeaturesData["meta"] = {
-    "@mdn/browser-compat-data": compat.version,
+    bcd: {
+        package: "@mdn/browser-compat-data",
+        version: compat.version,
+    },
 };
 
 export { browsers, features, groups, meta, snapshots };

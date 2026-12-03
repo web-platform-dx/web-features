@@ -232,9 +232,23 @@ export interface GroupData {
  */
 export interface Meta {
   /**
-   * Version of @mdn/browser-compat-data that this data was built with
+   * The @mdn/browser-compat-data package that this data was built with
    */
-  "@mdn/browser-compat-data": string;
+  bcd: BCD;
+}
+
+/**
+ * The @mdn/browser-compat-data package that this data was built with
+ */
+export interface BCD {
+  /**
+   * Package name
+   */
+  package: string;
+  /**
+   * Package version
+   */
+  version: string;
 }
 
 export interface SnapshotData {
