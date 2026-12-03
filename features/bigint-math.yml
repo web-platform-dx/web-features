@@ -1,5 +1,7 @@
 name: BigInt math methods
-description: The JavaScript `BigInt` type gains support for several `Math` methods which previously only worked with floating-point JavaScript `Number` types.
+description: >
+  Math methods in the `BigInt` namespace, such as `BigInt.abs()` or `BigInt.sqrt()`, do common mathematical functions on `BigInt` values.
+  They're similar to the `Math` namespace methods but for `BigInt` values instead.
 spec: https://tc39.es/proposal-bigint-math/
 group: javascript
 compat_features:
