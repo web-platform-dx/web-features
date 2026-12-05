@@ -1,4 +1,4 @@
-draft_date: 2026-08-27
+draft_date: 2026-12-03
 name: DOM
 description: TODO
 spec: https://dom.spec.whatwg.org/
@@ -17,6 +17,11 @@ compat_features:
   - api.Element.setAttribute.html_name_validity
   - api.Element.setAttributeNodeNS.html_name_validity
   - api.Element.toggleAttribute.html_name_validity
+  - api.NodeRange
+  - api.NodeRange.endContainer
+  - api.NodeRange.startContainer
+  - api.ShadowRoot.slotAssignment.manual
+  - api.ShadowRoot.slotAssignment.named
 
 # The following features in the spec are already part of web-features:
 # - AbortController and AbortSignal:
@@ -39,9 +44,7 @@ compat_features:
 # - Selection:
 #   - api.AbstractRange
 #   - api.AbstractRange.collapsed
-#   - api.AbstractRange.endContainer
 #   - api.AbstractRange.endOffset
-#   - api.AbstractRange.startContainer
 #   - api.AbstractRange.startOffset
 #   - api.Document.createRange
 #   - api.Range

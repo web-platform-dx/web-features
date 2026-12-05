@@ -1,4 +1,4 @@
-draft_date: 2026-05-04
+draft_date: 2026-12-03
 name: WebXR Device API
 description: TODO
 spec: https://immersive-web.github.io/webxr/
@@ -9,6 +9,7 @@ compat_features:
   - api.XRInputSource.skipRendering
   - api.XRRenderState.passthroughFullyObscured
   - api.XRSession.frameRate
+  - api.XRSession.frameratechange_event
   - api.XRSession.isSystemKeyboardSupported
   - api.XRSession.supportedFrameRates
   - api.XRSession.trackedSources
