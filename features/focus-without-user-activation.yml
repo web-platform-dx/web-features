@@ -1,0 +1,6 @@
+name: focus-without-user-activation permissions policy
+description: The `focus-without-user-activation` permissions policy controls whether embedded documents can take focus programmatically without a user gesture. When the policy is disabled to prevent unwanted focus stealing, embedded focusing, such as `autofocus` or `window.focus()`, is blocked.
+spec: https://html.spec.whatwg.org/multipage/infrastructure.html#focus-without-user-activation-feature
+group: permissions-policy
+compat_features:
+  - http.headers.Permissions-Policy.focus-without-user-activation

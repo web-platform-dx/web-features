@@ -3,7 +3,10 @@
 
 status:
   baseline: false
-  support: {}
+  support:
+    chrome: "157"
+    chrome_android: "157"
+    edge: "157"
 compat_features:
   # baseline: false
   # support:
@@ -16,7 +19,10 @@ compat_features:
 
   # ⬇️ Same status as overall feature ⬇️
   # baseline: false
-  # support: {}
+  # support:
+  #   chrome: "157"
+  #   chrome_android: "157"
+  #   edge: "157"
   - api.CharacterData.streamAfterHTML
   - api.CharacterData.streamAfterHTMLUnsafe
   - api.CharacterData.streamBeforeHTML
@@ -41,3 +47,5 @@ compat_features:
   - api.ShadowRoot.streamHTMLUnsafe
   - api.ShadowRoot.streamPrependHTML
   - api.ShadowRoot.streamPrependHTMLUnsafe
+  - api.TrustedHTMLParserOptions
+  - api.TrustedTypePolicy.createParserOptions

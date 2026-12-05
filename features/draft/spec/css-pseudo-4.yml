@@ -1,8 +1,9 @@
-draft_date: 2026-10-08
+draft_date: 2026-12-03
 name: CSS Pseudo-Elements Module Level 4
 description: TODO
 spec: https://drafts.csswg.org/css-pseudo-4/
 compat_features:
+  - api.CSSPseudoElement.selectorText
   - api.Element.pseudo.type_parameter
   - api.Element.pseudo.type_parameter.after_pseudo
   - api.Element.pseudo.type_parameter.backdrop_pseudo
@@ -44,6 +45,8 @@ compat_features:
 #   - css.selectors.spelling-error
 # - Custom highlights:
 #   - css.selectors.highlight
+# - Interest invokers:
+#   - css.selectors.interest-button
 # - ::marker:
 #   - css.selectors.marker
 #   - css.selectors.marker.animation_and_transition_support
