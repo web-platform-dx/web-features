@@ -3,13 +3,12 @@ description: >
   The `<usermedia>` HTML element represents a button that, upon activation, toggles camera or microphone streams.
   If needed, it may prompt the user to choose whether to grant the page access to the camera and microphone.
 spec: https://w3c.github.io/mediacapture-extensions/#the-usermedia-html-element
-# Expected:
-# compat_features:
-#   - api.HTMLUserMediaElement
-#   - api.HTMLUserMediaElement.HTMLUserMediaElement
-#   - api.HTMLUserMediaElement.stream
-#   - api.HTMLUserMediaElement.setConstraints
-#   - api.HTMLUserMediaElement.error
-#   - api.HTMLUserMediaElement.autostart
-#   - html.elements.usermedia
-#   - html.elements.usermedia.autostart
+compat_features:
+  - api.HTMLUserMediaElement
+  - api.HTMLUserMediaElement.cancel_event
+  - api.HTMLUserMediaElement.error
+  - api.HTMLUserMediaElement.error_event
+  - api.HTMLUserMediaElement.setConstraints
+  - api.HTMLUserMediaElement.stream
+  - api.HTMLUserMediaElement.stream_event
+  - html.elements.usermedia
