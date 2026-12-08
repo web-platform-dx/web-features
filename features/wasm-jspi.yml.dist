@@ -13,4 +13,9 @@ status:
     safari: "27"
     safari_ios: "27"
 compat_features:
+  - webassembly.api.SuspendError
+  - webassembly.api.SuspendError.SuspendError
+  - webassembly.api.Suspending
+  - webassembly.api.Suspending.Suspending
+  - webassembly.api.promising_static
   - webassembly.jspi
