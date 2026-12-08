@@ -1,6 +1,6 @@
 name: X-Frame-Options
 description: >
-  The `X-Frame-Options` HTTP header limits where a document may be embedded in an iframe.
+  The `X-Frame-Options` HTTP response header limits where a document may be embedded in an iframe.
   The `X-Frame-Options: SAMEORIGIN` header disallows embedding in another origin.
   The `X-Frame-Options: DENY` header disallows embedding in any context, regardless of origin.
 spec: https://html.spec.whatwg.org/multipage/speculative-loading.html#the-x-frame-options-header
