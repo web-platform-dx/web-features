@@ -4,6 +4,8 @@
 status:
   baseline: false
   support:
+    chrome: "159"
+    chrome_android: "159"
     firefox: "158"
     firefox_android: "158"
 compat_features:
@@ -32,6 +34,8 @@ compat_features:
   # ⬇️ Same status as overall feature ⬇️
   # baseline: false
   # support:
+  #   chrome: "159"
+  #   chrome_android: "159"
   #   firefox: "158"
   #   firefox_android: "158"
   - api.Sanitizer.setJavascriptURLs
