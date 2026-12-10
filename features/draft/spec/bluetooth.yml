@@ -1,8 +1,40 @@
-draft_date: 2026-09-28
+draft_date: 2026-12-03
 name: WebBluetooth
 description: TODO
 spec: https://bluetooth.spec.whatwg.org/
 compat_features:
+  - api.Bluetooth.advertisementreceived_event
+  - api.BluetoothAdvertisingEvent
+  - api.BluetoothAdvertisingEvent.appearance
+  - api.BluetoothAdvertisingEvent.device
+  - api.BluetoothAdvertisingEvent.manufacturerData
+  - api.BluetoothAdvertisingEvent.name
+  - api.BluetoothAdvertisingEvent.rssi
+  - api.BluetoothAdvertisingEvent.serviceData
+  - api.BluetoothAdvertisingEvent.txPower
+  - api.BluetoothAdvertisingEvent.uuids
+  - api.BluetoothDevice.advertisementreceived_event
+  - api.BluetoothDevice.forget
+  - api.BluetoothDevice.watchAdvertisements
+  - api.BluetoothDevice.watchingAdvertisements
+  - api.BluetoothManufacturerDataMap
+  - api.BluetoothManufacturerDataMap.@@iterator
+  - api.BluetoothManufacturerDataMap.entries
+  - api.BluetoothManufacturerDataMap.forEach
+  - api.BluetoothManufacturerDataMap.get
+  - api.BluetoothManufacturerDataMap.has
+  - api.BluetoothManufacturerDataMap.keys
+  - api.BluetoothManufacturerDataMap.size
+  - api.BluetoothManufacturerDataMap.values
+  - api.BluetoothServiceDataMap
+  - api.BluetoothServiceDataMap.@@iterator
+  - api.BluetoothServiceDataMap.entries
+  - api.BluetoothServiceDataMap.forEach
+  - api.BluetoothServiceDataMap.get
+  - api.BluetoothServiceDataMap.has
+  - api.BluetoothServiceDataMap.keys
+  - api.BluetoothServiceDataMap.size
+  - api.BluetoothServiceDataMap.values
   - webdriver.bidi.bluetooth.disableSimulation
   - webdriver.bidi.bluetooth.handleRequestDevicePrompt
   - webdriver.bidi.bluetooth.simulateAdapter

@@ -935,8 +935,9 @@ compat_features:
   - api.RTCIceTransport.gatheringstatechange_event
   - api.RTCIceTransport.statechange_event
 
-  # baseline: low
+  # baseline: high
   # baseline_low_date: 2024-05-14
+  # baseline_high_date: 2026-11-14
   # support:
   #   chrome: "74"
   #   chrome_android: "74"
@@ -1191,6 +1192,18 @@ compat_features:
   #   safari_ios: "27"
   - api.RTCRtpReceiver.jitterBufferTarget
 
+  # baseline: low
+  # baseline_low_date: 2026-12-08
+  # support:
+  #   chrome: "59"
+  #   chrome_android: "59"
+  #   edge: "79"
+  #   firefox: "162"
+  #   firefox_android: "162"
+  #   safari: "11"
+  #   safari_ios: "11"
+  - api.RTCPeerConnection.RTCPeerConnection.configuration_iceCandidatePoolSize_parameter
+
   # baseline: false
   # support:
   #   chrome: "58"
@@ -1199,15 +1212,6 @@ compat_features:
   #   firefox: "63"
   #   firefox_android: "63"
   - api.RTCDataChannel.sctp_sdp_21
-
-  # baseline: false
-  # support:
-  #   chrome: "59"
-  #   chrome_android: "59"
-  #   edge: "79"
-  #   safari: "11"
-  #   safari_ios: "11"
-  - api.RTCPeerConnection.RTCPeerConnection.configuration_iceCandidatePoolSize_parameter
 
   # baseline: false
   # support:

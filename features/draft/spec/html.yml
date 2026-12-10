@@ -1,10 +1,11 @@
-draft_date: 2026-11-09
+draft_date: 2026-12-03
 name: HTML
 description: TODO
 spec: https://html.spec.whatwg.org/multipage/
 compat_features:
   - api.Document.designMode
   - api.Document.parseHTMLUnsafe_static.options_sanitizer_parameter
+  - api.Element.contextmenu_event.light_dismisses_popover
   - api.Element.setHTMLUnsafe.options_sanitizer_parameter
   - api.ElementInternals.shadowRoot
   - api.ErrorEvent
@@ -29,6 +30,7 @@ compat_features:
   - api.HTMLElement.toggle_event.details_elements.uses_toggleevent
   - api.HTMLImageElement.currentSrc
   - api.HTMLImageElement.sizes.auto
+  - api.HTMLInputElement.switch
   - api.HTMLMediaElement.getStartDate
   - api.HTMLMediaElement.playbackRate.negative_values
   - api.HTMLScriptElement.noModule
@@ -362,6 +364,31 @@ compat_features:
 #   - api.ShadowRoot.prependHTMLUnsafe
 #   - api.ShadowRoot.setHTMLUnsafe
 #   - api.ShadowRoot.setHTMLUnsafe.options_runscripts_parameter
+# - HTML streaming setters:
+#   - api.CharacterData.streamAfterHTML
+#   - api.CharacterData.streamAfterHTMLUnsafe
+#   - api.CharacterData.streamBeforeHTML
+#   - api.CharacterData.streamBeforeHTMLUnsafe
+#   - api.CharacterData.streamReplaceWithHTML
+#   - api.CharacterData.streamReplaceWithHTMLUnsafe
+#   - api.Element.streamAfterHTML
+#   - api.Element.streamAfterHTMLUnsafe
+#   - api.Element.streamAppendHTML
+#   - api.Element.streamAppendHTMLUnsafe
+#   - api.Element.streamBeforeHTML
+#   - api.Element.streamBeforeHTMLUnsafe
+#   - api.Element.streamHTML
+#   - api.Element.streamHTMLUnsafe
+#   - api.Element.streamPrependHTML
+#   - api.Element.streamPrependHTMLUnsafe
+#   - api.Element.streamReplaceWithHTML
+#   - api.Element.streamReplaceWithHTMLUnsafe
+#   - api.ShadowRoot.streamAppendHTML
+#   - api.ShadowRoot.streamAppendHTMLUnsafe
+#   - api.ShadowRoot.streamHTML
+#   - api.ShadowRoot.streamHTMLUnsafe
+#   - api.ShadowRoot.streamPrependHTML
+#   - api.ShadowRoot.streamPrependHTMLUnsafe
 # - CloseWatcher:
 #   - api.CloseWatcher
 #   - api.CloseWatcher.CloseWatcher
@@ -397,6 +424,70 @@ compat_features:
 #   - html.elements.template.shadowrootcustomelementregistry
 # - Customized built-in elements:
 #   - api.CustomElementRegistry.builtin_element_support
+#   - api.HTMLAnchorElement.HTMLAnchorElement
+#   - api.HTMLAreaElement.HTMLAreaElement
+#   - api.HTMLAudioElement.HTMLAudioElement
+#   - api.HTMLBRElement.HTMLBRElement
+#   - api.HTMLBaseElement.HTMLBaseElement
+#   - api.HTMLBodyElement.HTMLBodyElement
+#   - api.HTMLButtonElement.HTMLButtonElement
+#   - api.HTMLCanvasElement.HTMLCanvasElement
+#   - api.HTMLDListElement.HTMLDListElement
+#   - api.HTMLDataElement.HTMLDataElement
+#   - api.HTMLDataListElement.HTMLDataListElement
+#   - api.HTMLDetailsElement.HTMLDetailsElement
+#   - api.HTMLDialogElement.HTMLDialogElement
+#   - api.HTMLDivElement.HTMLDivElement
+#   - api.HTMLElement.HTMLElement
+#   - api.HTMLEmbedElement.HTMLEmbedElement
+#   - api.HTMLFieldSetElement.HTMLFieldSetElement
+#   - api.HTMLFormElement.HTMLFormElement
+#   - api.HTMLHRElement.HTMLHRElement
+#   - api.HTMLHeadElement.HTMLHeadElement
+#   - api.HTMLHeadingElement.HTMLHeadingElement
+#   - api.HTMLHtmlElement.HTMLHtmlElement
+#   - api.HTMLIFrameElement.HTMLIFrameElement
+#   - api.HTMLImageElement.HTMLImageElement
+#   - api.HTMLInputElement.HTMLInputElement
+#   - api.HTMLLIElement.HTMLLIElement
+#   - api.HTMLLabelElement.HTMLLabelElement
+#   - api.HTMLLegendElement.HTMLLegendElement
+#   - api.HTMLLinkElement.HTMLLinkElement
+#   - api.HTMLMapElement.HTMLMapElement
+#   - api.HTMLMenuElement.HTMLMenuElement
+#   - api.HTMLMetaElement.HTMLMetaElement
+#   - api.HTMLMeterElement.HTMLMeterElement
+#   - api.HTMLModElement.HTMLModElement
+#   - api.HTMLOListElement.HTMLOListElement
+#   - api.HTMLObjectElement.HTMLObjectElement
+#   - api.HTMLOptGroupElement.HTMLOptGroupElement
+#   - api.HTMLOptionElement.HTMLOptionElement
+#   - api.HTMLOutputElement.HTMLOutputElement
+#   - api.HTMLParagraphElement.HTMLParagraphElement
+#   - api.HTMLPictureElement.HTMLPictureElement
+#   - api.HTMLPreElement.HTMLPreElement
+#   - api.HTMLProgressElement.HTMLProgressElement
+#   - api.HTMLQuoteElement.HTMLQuoteElement
+#   - api.HTMLScriptElement.HTMLScriptElement
+#   - api.HTMLSelectElement.HTMLSelectElement
+#   - api.HTMLSelectedContentElement.HTMLSelectedContentElement
+#   - api.HTMLSlotElement.HTMLSlotElement
+#   - api.HTMLSourceElement.HTMLSourceElement
+#   - api.HTMLSpanElement.HTMLSpanElement
+#   - api.HTMLStyleElement.HTMLStyleElement
+#   - api.HTMLTableCaptionElement.HTMLTableCaptionElement
+#   - api.HTMLTableCellElement.HTMLTableCellElement
+#   - api.HTMLTableColElement.HTMLTableColElement
+#   - api.HTMLTableElement.HTMLTableElement
+#   - api.HTMLTableRowElement.HTMLTableRowElement
+#   - api.HTMLTableSectionElement.HTMLTableSectionElement
+#   - api.HTMLTemplateElement.HTMLTemplateElement
+#   - api.HTMLTextAreaElement.HTMLTextAreaElement
+#   - api.HTMLTimeElement.HTMLTimeElement
+#   - api.HTMLTitleElement.HTMLTitleElement
+#   - api.HTMLTrackElement.HTMLTrackElement
+#   - api.HTMLUListElement.HTMLUListElement
+#   - api.HTMLVideoElement.HTMLVideoElement
 #   - html.global_attributes.is
 # - moveBefore():
 #   - api.CustomElementRegistry.define.connectedMoveCallback_lifecycle_callback
@@ -2563,6 +2654,8 @@ compat_features:
 #   - html.elements.wbr
 # - style (attribute):
 #   - html.global_attributes.style
+# - focus-without-user-activation permissions policy:
+#   - http.headers.Permissions-Policy.focus-without-user-activation
 # - X-Frame-Options:
 #   - http.headers.X-Frame-Options
 #   - http.headers.X-Frame-Options.DENY

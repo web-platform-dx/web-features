@@ -228,7 +228,6 @@ compat_features:
   - api.MathMLElement.blur
   - api.MathMLElement.focus
   - api.MathMLElement.style
-  - api.MathMLElement.tabIndex
 
   # baseline: high
   # baseline_low_date: 2023-01-12
@@ -307,11 +306,14 @@ compat_features:
   #   safari_ios: "15.4"
   - api.MathMLElement.nonce
 
-  # baseline: false
+  # baseline: low
+  # baseline_low_date: 2026-11-24
   # support:
   #   chrome: "109"
   #   chrome_android: "109"
   #   edge: "109"
+  #   firefox: "161"
+  #   firefox_android: "161"
   #   safari: "16.4"
   #   safari_ios: "16.4"
   - api.MathMLElement.attributeStyleMap
