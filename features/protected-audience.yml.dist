@@ -5,22 +5,7 @@ status:
   baseline: false
   support: {}
 compat_features:
-  # baseline: false
-  # support:
-  #   chrome: "122"
-  #   chrome_android: "122"
   - api.HTMLIFrameElement.adAuctionHeaders
-
-  # baseline: false
-  # support:
-  #   chrome: "127"
-  #   chrome_android: "127"
-  - api.ProtectedAudience
-  - api.ProtectedAudience.queryFeatureSupport
-
-  # ⬇️ Same status as overall feature ⬇️
-  # baseline: false
-  # support: {}
   - api.Navigator.canLoadAdAuctionFencedFrame
   - api.Navigator.clearOriginJoinedAdInterestGroups
   - api.Navigator.createAuctionNonce
@@ -31,4 +16,6 @@ compat_features:
   - api.Navigator.protectedAudience
   - api.Navigator.runAdAuction
   - api.Navigator.updateAdInterestGroups
+  - api.ProtectedAudience
+  - api.ProtectedAudience.queryFeatureSupport
   - api.SharedStorageWorkletGlobalScope.interestGroups

@@ -880,6 +880,17 @@ compat_features:
 
   # baseline: false
   # support:
+  #   chrome: "80"
+  #   chrome_android: "80"
+  #   edge: "80"
+  #   firefox: "162"
+  #   firefox_android: "162"
+  - api.RTCStatsReport.type_media-source.audioLevel
+  - api.RTCStatsReport.type_media-source.totalAudioEnergy
+  - api.RTCStatsReport.type_media-source.totalSamplesDuration
+
+  # baseline: false
+  # support:
   #   chrome: "84"
   #   chrome_android: "84"
   #   edge: "84"
@@ -1097,9 +1108,6 @@ compat_features:
   #   chrome_android: "80"
   #   edge: "80"
   - api.RTCStatsReport.type_candidate-pair.consentRequestsSent
-  - api.RTCStatsReport.type_media-source.audioLevel
-  - api.RTCStatsReport.type_media-source.totalAudioEnergy
-  - api.RTCStatsReport.type_media-source.totalSamplesDuration
   - api.RTCStatsReport.type_outbound-rtp.keyFramesEncoded
   - api.RTCStatsReport.type_outbound-rtp.qualityLimitationReason
   - api.RTCStatsReport.type_outbound-rtp.totalPacketSendDelay
