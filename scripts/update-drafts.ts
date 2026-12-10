@@ -1,8 +1,8 @@
 import { Compat } from "compute-baseline/browser-compat-data";
 import * as diff from "diff";
-import { fdir } from "fdir";
 import fsSync from "node:fs";
 import fs from "node:fs/promises";
+import path from "node:path";
 import { fileURLToPath } from "node:url";
 import Path from "path";
 import webSpecs from "web-specs" with { type: "json" };
@@ -10,9 +10,9 @@ import winston from "winston";
 import { Document, parse } from "yaml";
 import yargs from "yargs";
 
-import { features } from "../index.js";
-import { isOrdinaryFeatureData } from "../type-guards.js";
-import { FeatureData } from "../types.js";
+import { features } from "../index.ts";
+import { isOrdinaryFeatureData } from "../type-guards.ts";
+import type { FeatureData } from "../types.ts";
 
 type WebSpecsSpec = (typeof webSpecs)[number];
 
@@ -104,11 +104,7 @@ async function main() {
   if (filterPaths?.length) {
     const filePaths = filterPaths.flatMap((fileOrDirectory) => {
       if (fsSync.statSync(fileOrDirectory).isDirectory()) {
-        return new fdir()
-          .withBasePath()
-          .filter((fp) => fp.endsWith(".yml"))
-          .crawl(fileOrDirectory)
-          .sync();
+        return fsSync.globSync(path.join(fileOrDirectory, "**/*.yml"));
       }
       return fileOrDirectory;
     });

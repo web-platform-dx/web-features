@@ -3,7 +3,10 @@
 
 status:
   baseline: false
-  support: {}
+  support:
+    chrome: "142"
+    chrome_android: "142"
+    edge: "142"
 compat_features:
   # baseline: high
   # baseline_low_date: 2020-01-15
@@ -17,19 +20,6 @@ compat_features:
   #   safari: "11.1"
   #   safari_ios: "11.3"
   - css.properties.caret-color.auto
-
-  # baseline: high
-  # baseline_low_date: 2023-03-27
-  # baseline_high_date: 2025-09-27
-  # support:
-  #   chrome: "94"
-  #   chrome_android: "94"
-  #   edge: "94"
-  #   firefox: "88"
-  #   firefox_android: "88"
-  #   safari: "16.4"
-  #   safari_ios: "16.4"
-  - css.properties.outline.auto
 
   # baseline: false
   # support:
@@ -45,13 +35,6 @@ compat_features:
 
   # baseline: false
   # support:
-  #   chrome: "135"
-  #   chrome_android: "135"
-  #   edge: "135"
-  - css.properties.appearance.base-select.single_dropdown
-
-  # baseline: false
-  # support:
   #   chrome: "140"
   #   chrome_android: "140"
   #   edge: "140"
@@ -59,6 +42,7 @@ compat_features:
   - css.properties.caret-animation.auto
   - css.properties.caret-animation.manual
 
+  # ⬇️ Same status as overall feature ⬇️
   # baseline: false
   # support:
   #   chrome: "142"
@@ -70,15 +54,3 @@ compat_features:
   - css.properties.interest-delay-start
   - css.properties.interest-delay-start.normal
   - css.properties.interest-delay.normal
-
-  # baseline: false
-  # support:
-  #   chrome: "145"
-  #   chrome_android: "145"
-  #   edge: "145"
-  - css.properties.appearance.base-select.listbox
-
-  # ⬇️ Same status as overall feature ⬇️
-  # baseline: false
-  # support: {}
-  - css.properties.appearance.base-select.multiple_dropdown

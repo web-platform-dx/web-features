@@ -1,10 +1,8 @@
-draft_date: 2026-03-09
+draft_date: 2026-11-16
 name: CSS Text Decoration Module Level 4
 description: TODO
 spec: https://drafts.csswg.org/css-text-decor-4/
 compat_features:
-  - css.properties.text-decoration-inset
-  - css.properties.text-decoration-inset.auto
   - css.properties.text-decoration.auto
   - css.properties.text-decoration.from-font
   - css.properties.text-decoration.grammar-error
@@ -19,7 +17,6 @@ compat_features:
   - css.properties.text-emphasis.open
   - css.properties.text-emphasis.sesame
   - css.properties.text-emphasis.triangle
-  - css.properties.text-shadow.none
 
 # The following features in the spec are already part of web-features:
 # - text-decoration:
@@ -28,27 +25,33 @@ compat_features:
 #   - css.properties.text-decoration.includes_thickness
 #   - css.properties.text-decoration-color
 #   - css.properties.text-decoration-line
-#   - css.properties.text-decoration-line.grammar-error
 #   - css.properties.text-decoration-line.line-through
 #   - css.properties.text-decoration-line.none
 #   - css.properties.text-decoration-line.overline
-#   - css.properties.text-decoration-line.spelling-error
 #   - css.properties.text-decoration-line.underline
-#   - css.properties.text-decoration-skip
-#   - css.properties.text-decoration-skip.auto
-#   - css.properties.text-decoration-skip.none
 #   - css.properties.text-decoration-style
 #   - css.properties.text-decoration-style.wavy
 #   - css.properties.text-decoration-thickness
 #   - css.properties.text-decoration-thickness.auto
 #   - css.properties.text-decoration-thickness.from-font
-#   - css.properties.text-decoration-thickness.percentage
+# - text-decoration-inset:
+#   - css.properties.text-decoration-inset
+#   - css.properties.text-decoration-inset.auto
+# - Spelling and grammar text decorations:
+#   - css.properties.text-decoration-line.grammar-error
+#   - css.properties.text-decoration-line.spelling-error
 # - text-decoration-skip-ink:
 #   - css.properties.text-decoration-skip-ink
 #   - css.properties.text-decoration-skip-ink.auto
 #   - css.properties.text-decoration-skip-ink.none
 # - text-decoration-skip-ink: all:
 #   - css.properties.text-decoration-skip-ink.all
+# - text-decoration-skip-spaces:
+#   - css.properties.text-decoration-skip-spaces
+#   - css.properties.text-decoration-skip-spaces.all
+#   - css.properties.text-decoration-skip-spaces.end
+#   - css.properties.text-decoration-skip-spaces.none
+#   - css.properties.text-decoration-skip-spaces.start
 # - text-emphasis:
 #   - css.properties.text-emphasis
 #   - css.properties.text-emphasis-color
@@ -67,6 +70,7 @@ compat_features:
 #   - css.properties.text-emphasis-style.triangle
 # - text-shadow:
 #   - css.properties.text-shadow
+#   - css.properties.text-shadow.none
 # - text-underline-offset:
 #   - css.properties.text-underline-offset
 #   - css.properties.text-underline-offset.auto

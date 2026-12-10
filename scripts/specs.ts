@@ -3,8 +3,8 @@ import assert from "node:assert/strict";
 import webSpecs from 'web-specs' with { type: 'json' };
 import winston from "winston";
 
-import { features } from '../index.js';
-import { isOrdinaryFeatureData } from "../type-guards.js";
+import { features } from '../index.ts';
+import { isOrdinaryFeatureData } from "../type-guards.ts";
 
 const logger = winston.createLogger({
   level: "warn",
@@ -53,10 +53,6 @@ const defaultAllowlist: allowlistItem[] = [
         "Allowed because there is no other specification to link to."
     ],
     [
-        "https://github.com/WebAssembly/extended-const/blob/main/proposals/extended-const/Overview.md",
-        "Allowed because there is no other specification to link to."
-    ],
-    [
         "https://github.com/WebAssembly/multi-memory/blob/main/proposals/multi-memory/Overview.md",
         "Allowed because there is no other specification to link to."
     ],
@@ -81,15 +77,7 @@ const defaultAllowlist: allowlistItem[] = [
         "Allowed because there is no other specification to link to."
     ],
     [
-        "https://github.com/WebAssembly/tail-call/blob/main/proposals/tail-call/Overview.md",
-        "Allowed because there is no other specification to link to."
-    ],
-    [
         "https://github.com/WebAssembly/threads/blob/main/proposals/threads/Overview.md",
-        "Allowed because there is no other specification to link to."
-    ],
-    [
-        "https://github.com/WebAssembly/function-references/blob/main/proposals/function-references/Overview.md",
         "Allowed because there is no other specification to link to."
     ],
     [
@@ -97,15 +85,7 @@ const defaultAllowlist: allowlistItem[] = [
         "Allowed because there is no other specification to link to."
     ],
     [
-        "https://github.com/WebAssembly/memory64/blob/main/proposals/memory64/Overview.md",
-        "Allowed because there is no other specification to link to."
-    ],
-    [
         "https://github.com/WebAssembly/exception-handling/blob/main/proposals/exception-handling/legacy/Exceptions.md",
-        "Allowed because there is no other specification to link to."
-    ],
-    [
-        "https://github.com/WebAssembly/js-promise-integration/blob/main/proposals/js-promise-integration/Overview.md",
         "Allowed because there is no other specification to link to."
     ],
     [
@@ -161,36 +141,68 @@ const defaultAllowlist: allowlistItem[] = [
         "Allowed because the Topics API isn't on a standards track yet. Remove this exception when it is."
     ],
     [
-        "https://github.com/MicrosoftEdge/MSEdgeExplainers/blob/main/Accessibility/AriaNotify/explainer.md",
-        "Allowed because the ariaNotify() method is not yet in a formal spec. Remove this exception when a formal spec is available."
-    ],
-    [
         "https://github.com/whatwg/html/pull/11006",
         "Allowed because this spec PR hasn't landed yet. Once the PR merges, change the spec url and remove this exception."
-    ],
-    [
-        "https://github.com/whatwg/html/pull/11980",
-        "Allowed because this spec PR hasn't landed yet. Once the PR merges, change the spec URL and remove this exception."
     ],
     [
         "https://github.com/w3c/manifest/pull/1175",
         "Allowed because there is no spec yet for Web Install."
     ],
     [
-        "https://github.com/WebAssembly/branch-hinting/blob/main/proposals/branch-hinting/Overview.md",
-        "Allowed because there is no other specification to link to."
-    ],
-    [
         "https://www.w3.org/TR/2019/WD-feature-policy-1-20190416/",
         "Allowed because feature policy was replaced by permissions policy."
     ],
     [
-        "https://github.com/WICG/view-transitions/blob/main/scoped-transitions.md",
-        "Allowed until there's proper spec text. Follow https://github.com/w3c/csswg-drafts/issues/9890 for details."
+        "https://github.com/whatwg/html/pull/11723",
+        "Allowed because the focusgroup spec PR hasn't landed yet. Once the PR merges, remove this and add the spec URL to the focusgroup feature."
     ],
     [
-        "https://github.com/WICG/install-element",
-        "Allowed because the <install> element is available in Chrome/Edge as an origin trial."
+        "https://jpeg.org/jpeg/#content",
+        "Allowed because it's a spec not tracked in web-specs."
+    ],
+    [
+        "https://github.com/MicrosoftEdge/MSEdgeExplainers/blob/main/OpaqueRange/explainer.md",
+        "Spec changes not yet merged. Replace when https://github.com/whatwg/dom/pull/1404 and https://github.com/whatwg/html/pull/11741 merge."
+    ],
+    [
+        "https://github.com/WICG/html-in-canvas/blob/main/README.md",
+        "Remove when https://github.com/whatwg/html/pull/11588 merges."
+    ],
+    [
+        "https://wicg.github.io/attribution-reporting-api/",
+        "Discontinued spec allowed for discouraged feature."
+    ],
+    [
+        "https://privacycg.github.io/requestStorageAccessFor/",
+        "Discontinued spec allowed for discouraged feature."
+    ],
+    [
+        "https://wicg.github.io/shared-storage/#web-locks-integration",
+        "Discontinued spec allowed for discouraged feature."
+    ],
+    [
+        "https://wicg.github.io/shared-storage/",
+        "Discontinued spec allowed for discouraged feature."
+    ],
+    [
+        "https://github.com/WICG/privacy-preserving-ads",
+        "Discontinued spec allowed for discouraged feature."
+    ],
+    [
+        "https://wicg.github.io/turtledove/",
+        "Discontinued spec allowed for discouraged feature."
+    ],
+    [
+        "https://github.com/whatwg/html/pull/9546",
+        "Allowed because the <input type=\"checkbox\" switch> feature is not yet in a formal spec. Remove this exception when a formal spec is available."
+    ],
+    [
+        "https://github.com/WebAssembly/wide-arithmetic/blob/main/proposals/wide-arithmetic/Overview.md",
+        "Allowed because there is no other specification to link to.",
+    ],
+    [
+        "https://github.com/w3c/gamepad/commit/789fd6beccaf6b42a1735bf6e8ba21d65e2d9632",
+        "Allowed because the entire spec was deleted without any alternative reference."
     ]
 ];
 

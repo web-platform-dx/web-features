@@ -35,8 +35,9 @@ compat_features:
   - css.properties.text-align-last.end
   - css.properties.text-align-last.start
 
-  # baseline: low
+  # baseline: high
   # baseline_low_date: 2023-09-18
+  # baseline_high_date: 2026-03-18
   # support:
   #   chrome: "88"
   #   chrome_android: "55"
@@ -75,6 +76,37 @@ compat_features:
   #   safari_ios: "17.4"
   - css.properties.text-wrap.auto
 
+  # baseline: low
+  # baseline_low_date: 2026-02-14
+  # support:
+  #   chrome: "145"
+  #   chrome_android: "145"
+  #   edge: "145"
+  #   firefox: "45"
+  #   firefox_android: "45"
+  #   safari: "7"
+  #   safari_ios: "7"
+  - css.properties.letter-spacing.percentages
+  - css.properties.word-spacing.percentages
+
+  # baseline: false
+  # support:
+  #   firefox: "91"
+  #   firefox_android: "91"
+  #   safari: "7"
+  #   safari_ios: "7"
+  - css.properties.tab-size.is_animatable
+
+  # baseline: false
+  # support:
+  #   chrome: "150"
+  #   chrome_android: "150"
+  #   edge: "150"
+  - css.properties.text-fit.consistent
+  - css.properties.text-fit.per-line
+  - css.properties.text-fit.per-line-all
+  - css.properties.text-fit.percentage
+
   # baseline: false
   # support:
   #   safari: "16"
@@ -86,3 +118,21 @@ compat_features:
   #   firefox: "124"
   #   firefox_android: "124"
   - css.properties.white-space.preserve-spaces
+
+  # ⬇️ Same status as overall feature ⬇️
+  # baseline: false
+  # support: {}
+  - css.properties.hyphenate-limit-lines
+  - css.properties.hyphenate-limit-lines.no-limit
+  - css.properties.white-space-trim
+  - css.properties.white-space-trim.discard-after
+  - css.properties.white-space-trim.discard-before
+  - css.properties.white-space-trim.discard-inner
+  - css.properties.white-space-trim.none
+  - css.properties.white-space.discard-after
+  - css.properties.white-space.discard-before
+  - css.properties.white-space.discard-inner
+  - css.properties.white-space.none
+  - css.properties.wrap-inside
+  - css.properties.wrap-inside.auto
+  - css.properties.wrap-inside.avoid

@@ -1,0 +1,26 @@
+draft_date: 2026-12-04
+name: Web Install
+description: TODO
+spec: https://wicg.github.io/install-element/
+compat_features:
+  - api.Navigator.install
+
+# The following features in the spec are already part of web-features:
+# - <install>:
+#   - api.HTMLInstallElement
+#   - api.HTMLInstallElement.installresult_event
+#   - api.HTMLInstallElement.invalidReason
+#   - api.HTMLInstallElement.isValid
+#   - api.HTMLInstallElement.manifest
+#   - api.HTMLInstallElement.manifestId
+#   - api.HTMLInstallElement.validationstatuschange_event
+#   - api.InstallResultEvent
+#   - api.InstallResultEvent.InstallResultEvent
+#   - api.InstallResultEvent.result
+#   - api.Permissions.permission_web-app-installation
+#   - html.elements.install
+#   - html.elements.install.manifest
+#   - html.elements.install.manifestId
+#   - http.headers.Permissions-Policy.web-app-installation
+# - Customized built-in elements:
+#   - api.HTMLInstallElement.HTMLInstallElement

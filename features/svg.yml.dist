@@ -408,22 +408,6 @@ compat_features:
   #   chrome: "1"
   #   chrome_android: "18"
   #   edge: "12"
-  #   firefox: "2"
-  #   firefox_android: "4"
-  #   safari: "3.1"
-  #   safari_ios: "2"
-  - api.SVGTextPathElement
-  - api.SVGTextPathElement.href
-  - svg.elements.textPath
-  - svg.elements.textPath.textLength
-
-  # baseline: high
-  # baseline_low_date: 2015-07-29
-  # baseline_high_date: 2018-01-29
-  # support:
-  #   chrome: "1"
-  #   chrome_android: "18"
-  #   edge: "12"
   #   firefox: "3"
   #   firefox_android: "4"
   #   safari: "3"
@@ -616,7 +600,6 @@ compat_features:
   - svg.elements.g.systemLanguage
   - svg.elements.rect.systemLanguage
   - svg.elements.switch.systemLanguage
-  - svg.elements.textPath.systemLanguage
 
   # baseline: high
   # baseline_low_date: 2015-07-29
@@ -632,22 +615,6 @@ compat_features:
   - api.SVGViewElement
   - api.SVGViewElement.preserveAspectRatio
   - api.SVGViewElement.viewBox
-
-  # baseline: high
-  # baseline_low_date: 2015-07-29
-  # baseline_high_date: 2018-01-29
-  # support:
-  #   chrome: "1"
-  #   chrome_android: "18"
-  #   edge: "12"
-  #   firefox: "20"
-  #   firefox_android: "20"
-  #   safari: "3.1"
-  #   safari_ios: "2"
-  - api.SVGTextPathElement.method
-  - api.SVGTextPathElement.spacing
-  - api.SVGTextPathElement.startOffset
-  - svg.elements.textPath.startOffset
 
   # baseline: high
   # baseline_low_date: 2015-07-29
@@ -921,6 +888,8 @@ compat_features:
   - css.properties.marker-start.none
   - css.properties.marker.none
   - css.properties.stop-color
+  - css.properties.stop-color.currentColor
+  - css.properties.stop-color.transparent
   - css.properties.stop-opacity
 
   # baseline: high
@@ -996,19 +965,6 @@ compat_features:
   #   chrome: "50"
   #   chrome_android: "50"
   #   edge: "12"
-  #   firefox: "2"
-  #   firefox_android: "4"
-  #   safari: "12.1"
-  #   safari_ios: "12.2"
-  - svg.elements.textPath.href
-
-  # baseline: high
-  # baseline_low_date: 2019-03-25
-  # baseline_high_date: 2021-09-25
-  # support:
-  #   chrome: "50"
-  #   chrome_android: "50"
-  #   edge: "12"
   #   firefox: "51"
   #   firefox_android: "51"
   #   safari: "12.1"
@@ -1044,6 +1000,9 @@ compat_features:
   #   firefox_android: "4"
   #   safari: "3"
   #   safari_ios: "2"
+  - api.SVGPathElement.getPointAtLength
+  - api.SVGPathElement.getTotalLength
+  - api.SVGPathElement.pathLength
   - svg.elements.circle.fill
   - svg.elements.image.height
   - svg.elements.image.preserveAspectRatio
@@ -1103,19 +1062,6 @@ compat_features:
   #   safari: "3.1"
   #   safari_ios: "2"
   - svg.elements.rect.fill
-
-  # baseline: high
-  # baseline_low_date: 2020-01-15
-  # baseline_high_date: 2022-07-15
-  # support:
-  #   chrome: "1"
-  #   chrome_android: "18"
-  #   edge: "79"
-  #   firefox: "2"
-  #   firefox_android: "4"
-  #   safari: "3.1"
-  #   safari_ios: "2"
-  - svg.elements.textPath.fill
 
   # ⬇️ Same status as overall feature ⬇️
   # baseline: high
@@ -1189,20 +1135,10 @@ compat_features:
   #   safari: "3"
   #   safari_ios: "2"
   - svg.elements.view.preserveAspectRatio
+  - svg.elements.view.svgView
+  - svg.elements.view.svgView.preserveAspectRatio_parameter
+  - svg.elements.view.svgView.viewBox_parameter
   - svg.elements.view.viewBox
-
-  # baseline: high
-  # baseline_low_date: 2020-01-15
-  # baseline_high_date: 2022-07-15
-  # support:
-  #   chrome: "1"
-  #   chrome_android: "18"
-  #   edge: "79"
-  #   firefox: "20"
-  #   firefox_android: "20"
-  #   safari: "3.1"
-  #   safari_ios: "2"
-  - svg.elements.textPath.spacing
 
   # baseline: high
   # baseline_low_date: 2020-01-15
@@ -1270,6 +1206,8 @@ compat_features:
   #   safari: "5.1"
   #   safari_ios: "5"
   - css.properties.vector-effect
+  - css.properties.vector-effect.non-scaling-stroke
+  - css.properties.vector-effect.none
 
   # baseline: high
   # baseline_low_date: 2020-01-15
@@ -1405,6 +1343,19 @@ compat_features:
   - css.properties.clip-rule
   - css.properties.clip-rule.evenodd
   - css.properties.clip-rule.nonzero
+
+  # baseline: high
+  # baseline_low_date: 2020-01-15
+  # baseline_high_date: 2022-07-15
+  # support:
+  #   chrome: ≤31
+  #   chrome_android: ≤31
+  #   edge: "79"
+  #   firefox: "3"
+  #   firefox_android: "4"
+  #   safari: "4"
+  #   safari_ios: "3.2"
+  - css.properties.color-interpolation.linearRGB
 
   # baseline: high
   # baseline_low_date: 2020-03-24
@@ -1587,6 +1538,19 @@ compat_features:
   # baseline_low_date: 2020-09-16
   # baseline_high_date: 2023-03-16
   # support:
+  #   chrome: "50"
+  #   chrome_android: "50"
+  #   edge: "79"
+  #   firefox: "6"
+  #   firefox_android: "6"
+  #   safari: "14"
+  #   safari_ios: "14"
+  - svg.elements.path.pathLength
+
+  # baseline: high
+  # baseline_low_date: 2020-09-16
+  # baseline_high_date: 2023-03-16
+  # support:
   #   chrome: "51"
   #   chrome_android: "51"
   #   edge: "79"
@@ -1595,6 +1559,37 @@ compat_features:
   #   safari: "14"
   #   safari_ios: "14"
   - svg.elements.a.referrerpolicy
+
+  # baseline: high
+  # baseline_low_date: 2020-09-16
+  # baseline_high_date: 2023-03-16
+  # support:
+  #   chrome: "57"
+  #   chrome_android: "57"
+  #   edge: "79"
+  #   firefox: "61"
+  #   firefox_android: "61"
+  #   safari: "14"
+  #   safari_ios: "14"
+  - svg.elements.circle.pathLength
+  - svg.elements.ellipse.pathLength
+  - svg.elements.line.pathLength
+  - svg.elements.polygon.pathLength
+  - svg.elements.polyline.pathLength
+  - svg.elements.rect.pathLength
+
+  # baseline: high
+  # baseline_low_date: 2020-11-17
+  # baseline_high_date: 2023-05-17
+  # support:
+  #   chrome: "1"
+  #   chrome_android: "18"
+  #   edge: "12"
+  #   firefox: "83"
+  #   firefox_android: "83"
+  #   safari: "3"
+  #   safari_ios: "1"
+  - api.SVGElement.load_event
 
   # baseline: high
   # baseline_low_date: 2022-03-14
@@ -1608,6 +1603,19 @@ compat_features:
   #   safari: "15.4"
   #   safari_ios: "15.4"
   - api.SVGElement.nonce
+
+  # baseline: high
+  # baseline_low_date: 2022-03-14
+  # baseline_high_date: 2024-09-14
+  # support:
+  #   chrome: ≤83
+  #   chrome_android: ≤83
+  #   edge: ≤83
+  #   firefox: "77"
+  #   firefox_android: "79"
+  #   safari: "15.4"
+  #   safari_ios: "15.4"
+  - svg.global_attributes.transform-origin
 
   # baseline: high
   # baseline_low_date: 2022-05-16
@@ -1661,8 +1669,9 @@ compat_features:
   #   safari_ios: "16.4"
   - api.SVGStyleElement.sheet
 
-  # baseline: low
+  # baseline: high
   # baseline_low_date: 2023-09-18
+  # baseline_high_date: 2026-03-18
   # support:
   #   chrome: "59"
   #   chrome_android: "59"
@@ -1673,8 +1682,9 @@ compat_features:
   #   safari_ios: "17"
   - api.CanvasRenderingContext2D.drawImage.SVGImageElement_source_image
 
-  # baseline: low
+  # baseline: high
   # baseline_low_date: 2023-12-07
+  # baseline_high_date: 2026-06-07
   # support:
   #   chrome: "120"
   #   chrome_android: "120"
@@ -1685,8 +1695,9 @@ compat_features:
   #   safari_ios: "15.4"
   - svg.global_attributes.mask
 
-  # baseline: low
+  # baseline: high
   # baseline_low_date: 2023-12-11
+  # baseline_high_date: 2026-06-11
   # support:
   #   chrome: "118"
   #   chrome_android: "118"
@@ -1698,8 +1709,9 @@ compat_features:
   - api.SVGImageElement.crossOrigin
   - svg.elements.image.crossorigin
 
-  # baseline: low
+  # baseline: high
   # baseline_low_date: 2024-03-05
+  # baseline_high_date: 2026-09-05
   # support:
   #   chrome: "43"
   #   chrome_android: "43"
@@ -1774,6 +1786,18 @@ compat_features:
   - api.SVGAElement.hreflang
   - api.SVGAElement.type
 
+  # baseline: low
+  # baseline_low_date: 2026-11-24
+  # support:
+  #   chrome: "66"
+  #   chrome_android: "66"
+  #   edge: "79"
+  #   firefox: "161"
+  #   firefox_android: "161"
+  #   safari: "16.4"
+  #   safari_ios: "16.4"
+  - api.SVGElement.attributeStyleMap
+
   # baseline: false
   # support:
   #   chrome: "1"
@@ -1781,7 +1805,6 @@ compat_features:
   #   edge: "12"
   #   safari: "3"
   #   safari_ios: "1"
-  - api.SVGElement.load_event
   - api.SVGSVGElement.checkEnclosure
   - api.SVGSVGElement.checkIntersection
   - api.SVGSVGElement.getEnclosureList
@@ -1804,6 +1827,7 @@ compat_features:
   #   safari: "3"
   #   safari_ios: "2"
   - svg.elements.tspan.lengthAdjust
+  - svg.elements.view.svgView.transform_parameter
 
   # baseline: false
   # support:
@@ -1827,12 +1851,12 @@ compat_features:
 
   # baseline: false
   # support:
-  #   chrome: "66"
-  #   chrome_android: "66"
-  #   edge: "79"
-  #   safari: "16.4"
-  #   safari_ios: "16.4"
-  - api.SVGElement.attributeStyleMap
+  #   chrome: "137"
+  #   chrome_android: "137"
+  #   edge: "137"
+  #   firefox: "23"
+  #   firefox_android: "23"
+  - svg.global_attributes.transform.svg_root
 
   # baseline: false
   # support:
@@ -1852,15 +1876,6 @@ compat_features:
   #   safari_ios: ≤13.4
   - svg.global_attributes.alignment-baseline
   - svg.global_attributes.baseline-shift
-
-  # baseline: false
-  # support:
-  #   chrome: ≤83
-  #   chrome_android: ≤83
-  #   edge: ≤83
-  #   firefox: "77"
-  #   firefox_android: "79"
-  - svg.global_attributes.transform-origin
 
   # baseline: false
   # support:
@@ -1889,9 +1904,18 @@ compat_features:
 
   # baseline: false
   # support:
+  #   chrome: "137"
+  #   chrome_android: "137"
+  #   edge: "137"
+  - svg.elements.use.omit_external_fragment
+
+  # baseline: false
+  # support:
   #   safari: "11.1"
   #   safari_ios: "11.3"
   - css.properties.stroke-color
+  - css.properties.stroke-color.currentColor
+  - css.properties.stroke-color.transparent
 
   # baseline: false
   # support:

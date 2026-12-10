@@ -1,8 +1,20 @@
-draft_date: 2026-02-16
+draft_date: 2026-11-26
 name: CSS Overflow Module Level 5
 description: TODO
 spec: https://drafts.csswg.org/css-overflow-5/
 compat_features:
+  - css.properties.block-ellipsis
+  - css.properties.block-ellipsis.ellipsis
+  - css.properties.block-ellipsis.no-ellipsis
+  - css.properties.continue
+  - css.properties.continue.-webkit-legacy
+  - css.properties.continue.collapse
+  - css.properties.continue.discard
+  - css.properties.continue.normal
+  - css.properties.line-clamp.ellipsis
+  - css.properties.line-clamp.no-ellipsis
+  - css.properties.max-lines
+  - css.properties.max-lines.auto
   - css.properties.overflow-block.auto
   - css.properties.overflow-block.clip
   - css.properties.overflow-block.hidden
@@ -46,14 +58,13 @@ compat_features:
 #   - css.types.overflow.clip
 # - Logical properties:
 #   - css.properties.overflow-block
-#   - css.properties.overflow-block.overlay
 #   - css.properties.overflow-inline
-#   - css.properties.overflow-inline.overlay
 # - overflow-clip-margin:
 #   - css.properties.overflow-clip-margin
-#   - css.properties.overflow-clip-margin.border-box
-#   - css.properties.overflow-clip-margin.content-box
-#   - css.properties.overflow-clip-margin.padding-box
+# - scroll-axis-lock:
+#   - css.properties.scroll-axis-lock
+#   - css.properties.scroll-axis-lock.auto
+#   - css.properties.scroll-axis-lock.none
 # - scroll-behavior:
 #   - css.properties.scroll-behavior
 #   - css.properties.scroll-behavior.auto
@@ -79,8 +90,6 @@ compat_features:
 #   - css.properties.text-overflow.ellipsis
 #   - css.properties.text-overflow.two_value_syntax
 #   - svg.global_attributes.text-overflow
-# - Custom ellipses:
-#   - css.properties.text-overflow.string
 # - ::scroll-button:
 #   - css.selectors.scroll-button
 #   - css.selectors.scroll-button.block-end
@@ -89,8 +98,6 @@ compat_features:
 #   - css.selectors.scroll-button.inline-end
 #   - css.selectors.scroll-button.inline-start
 #   - css.selectors.scroll-button.left
-#   - css.selectors.scroll-button.next
-#   - css.selectors.scroll-button.prev
 #   - css.selectors.scroll-button.right
 #   - css.selectors.scroll-button.star
 #   - css.selectors.scroll-button.up

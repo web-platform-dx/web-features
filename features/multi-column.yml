@@ -5,7 +5,7 @@ group: multi-column
 status:
   compute_from: css.properties.columns
 compat_features:
-  - css.properties.align-content.multicol_context
+  - css.properties.align-content.context_multicol
   - css.properties.column-count
   - css.properties.column-count.auto
   - css.properties.column-gap
@@ -14,6 +14,7 @@ compat_features:
   - css.properties.column-gap.multicol_context.percentage_values
   - css.properties.column-gap.normal
   - css.properties.column-rule
+  - css.properties.column-rule.currentColor
   - css.properties.column-rule.dashed
   - css.properties.column-rule.dotted
   - css.properties.column-rule.double
@@ -29,6 +30,7 @@ compat_features:
   - css.properties.column-rule.thin
   - css.properties.column-rule.transparent
   - css.properties.column-rule-color
+  - css.properties.column-rule-color.currentColor
   - css.properties.column-rule-color.transparent
   - css.properties.column-rule-style
   - css.properties.column-rule-style.dashed
@@ -48,4 +50,5 @@ compat_features:
   - css.properties.column-width
   - css.properties.column-width.auto
   - css.properties.columns
+  - css.properties.columns.auto
   - css.properties.gap.multicol_context

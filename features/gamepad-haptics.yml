@@ -5,8 +5,6 @@ group: gamepad
 status:
   compute_from: api.Gamepad.vibrationActuator
 compat_features:
-  - api.Gamepad.hapticActuators
-  - api.GamepadHapticActuator.pulse
   - api.Gamepad.vibrationActuator
   - api.GamepadHapticActuator
   - api.GamepadHapticActuator.effects
@@ -16,4 +14,3 @@ compat_features:
   - api.GamepadHapticActuator.playEffect.params_rightTrigger_parameter
   - api.GamepadHapticActuator.playEffect.type_trigger-rumble
   - api.GamepadHapticActuator.reset
-  - api.GamepadHapticActuator.secure_context_required

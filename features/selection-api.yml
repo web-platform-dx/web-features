@@ -11,9 +11,7 @@ status:
 compat_features:
   - api.AbstractRange
   - api.AbstractRange.collapsed
-  - api.AbstractRange.endContainer
   - api.AbstractRange.endOffset
-  - api.AbstractRange.startContainer
   - api.AbstractRange.startOffset
   - api.Document.createRange
   - api.Document.getSelection
@@ -55,12 +53,14 @@ compat_features:
   - api.Selection.anchorNode
   - api.Selection.anchorOffset
   - api.Selection.collapse
+  - api.Selection.collapse.offset_parameter_optional
   - api.Selection.collapseToEnd
   - api.Selection.collapseToStart
   - api.Selection.containsNode
   - api.Selection.deleteFromDocument
   - api.Selection.empty
   - api.Selection.extend
+  - api.Selection.extend.offset_parameter_optional
   - api.Selection.focusNode
   - api.Selection.focusOffset
   - api.Selection.getRangeAt

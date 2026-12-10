@@ -1,22 +1,32 @@
-draft_date: 2026-03-11
+draft_date: 2026-10-19
 name: CSS Fonts Module Level 5
 description: TODO
 spec: https://drafts.csswg.org/css-fonts-5/
 compat_features:
   - api.CSSFontFaceDescriptors
+  - api.CSSFontFaceDescriptors.ascent-override
+  - api.CSSFontFaceDescriptors.ascentOverride
+  - api.CSSFontFaceDescriptors.descent-override
+  - api.CSSFontFaceDescriptors.descentOverride
   - api.CSSFontFaceDescriptors.font-display
   - api.CSSFontFaceDescriptors.font-family
   - api.CSSFontFaceDescriptors.font-feature-settings
+  - api.CSSFontFaceDescriptors.font-language-override
   - api.CSSFontFaceDescriptors.font-stretch
   - api.CSSFontFaceDescriptors.font-style
+  - api.CSSFontFaceDescriptors.font-variation-settings
   - api.CSSFontFaceDescriptors.font-weight
   - api.CSSFontFaceDescriptors.font-width
   - api.CSSFontFaceDescriptors.fontDisplay
   - api.CSSFontFaceDescriptors.fontFamily
   - api.CSSFontFaceDescriptors.fontFeatureSettings
+  - api.CSSFontFaceDescriptors.fontLanguageOverride
   - api.CSSFontFaceDescriptors.fontStretch
   - api.CSSFontFaceDescriptors.fontStyle
+  - api.CSSFontFaceDescriptors.fontVariationSettings
   - api.CSSFontFaceDescriptors.fontWeight
+  - api.CSSFontFaceDescriptors.line-gap-override
+  - api.CSSFontFaceDescriptors.lineGapOverride
   - api.CSSFontFaceDescriptors.size-adjust
   - api.CSSFontFaceDescriptors.sizeAdjust
   - api.CSSFontFaceDescriptors.src
@@ -26,6 +36,9 @@ compat_features:
   - css.properties.font-language-override.normal
   - css.properties.font-synthesis-style.oblique-only
   - css.properties.font-synthesis.none
+  - css.properties.font-variant.emoji
+  - css.properties.font-variant.text
+  - css.properties.font-variant.unicode
   - css.properties.font-variation-settings.normal
   - css.properties.font-width.percentage
 
@@ -132,11 +145,11 @@ compat_features:
 #   - css.properties.font-stretch.extra-condensed
 #   - css.properties.font-stretch.extra-expanded
 #   - css.properties.font-stretch.normal
-#   - css.properties.font-stretch.percentage
 #   - css.properties.font-stretch.semi-condensed
 #   - css.properties.font-stretch.semi-expanded
 #   - css.properties.font-stretch.ultra-condensed
 #   - css.properties.font-stretch.ultra-expanded
+#   - svg.global_attributes.font-stretch
 # - font-style:
 #   - css.at-rules.font-face.font-style
 #   - css.properties.font-style
@@ -154,7 +167,6 @@ compat_features:
 #   - css.properties.font-weight.bolder
 #   - css.properties.font-weight.lighter
 #   - css.properties.font-weight.normal
-#   - css.properties.font-weight.number
 #   - svg.global_attributes.font-weight
 # - font-size-adjust:
 #   - css.at-rules.font-face.size-adjust
@@ -174,12 +186,8 @@ compat_features:
 # - font-family:
 #   - css.properties.font-family
 #   - css.properties.font-family.cursive
-#   - css.properties.font-family.fangsong
 #   - css.properties.font-family.fantasy
-#   - css.properties.font-family.kai
-#   - css.properties.font-family.khmer-mul
 #   - css.properties.font-family.monospace
-#   - css.properties.font-family.nastaliq
 #   - css.properties.font-family.sans-serif
 #   - css.properties.font-family.serif
 #   - svg.global_attributes.font-family
@@ -208,7 +216,16 @@ compat_features:
 #   - css.properties.font-palette.palette-mix_function
 # - font-size:
 #   - css.properties.font-size
+#   - css.properties.font-size.large
+#   - css.properties.font-size.larger
+#   - css.properties.font-size.medium
 #   - css.properties.font-size.rem_values
+#   - css.properties.font-size.small
+#   - css.properties.font-size.smaller
+#   - css.properties.font-size.x-large
+#   - css.properties.font-size.x-small
+#   - css.properties.font-size.xx-large
+#   - css.properties.font-size.xx-small
 #   - css.properties.font-size.xxx-large
 #   - svg.global_attributes.font-size
 # - MathML:
@@ -238,16 +255,19 @@ compat_features:
 # - font-variant:
 #   - css.properties.font-variant
 #   - css.properties.font-variant.css_fonts_shorthand
-#   - css.properties.font-variant.greek_accented_characters
 #   - css.properties.font-variant.historical-forms
 #   - css.properties.font-variant.none
 #   - css.properties.font-variant.normal
 #   - css.properties.font-variant.sub
 #   - css.properties.font-variant.super
-#   - css.properties.font-variant.turkic_is
-#   - css.properties.font-variant.uppercase_eszett
 #   - svg.global_attributes.font-variant
 # - font-variant-caps:
+#   - css.properties.font-variant.all-petite-caps
+#   - css.properties.font-variant.all-small-caps
+#   - css.properties.font-variant.petite-caps
+#   - css.properties.font-variant.small-caps
+#   - css.properties.font-variant.titling-caps
+#   - css.properties.font-variant.unicase
 #   - css.properties.font-variant-caps
 #   - css.properties.font-variant-caps.all-petite-caps
 #   - css.properties.font-variant-caps.all-small-caps
@@ -256,7 +276,55 @@ compat_features:
 #   - css.properties.font-variant-caps.small-caps
 #   - css.properties.font-variant-caps.titling-caps
 #   - css.properties.font-variant-caps.unicase
+# - font-variant-ligatures:
+#   - css.properties.font-variant.common-ligatures
+#   - css.properties.font-variant.contextual
+#   - css.properties.font-variant.discretionary-ligatures
+#   - css.properties.font-variant.historical-ligatures
+#   - css.properties.font-variant.no-common-ligatures
+#   - css.properties.font-variant.no-contextual
+#   - css.properties.font-variant.no-discretionary-ligatures
+#   - css.properties.font-variant.no-historical-ligatures
+#   - css.properties.font-variant-ligatures
+#   - css.properties.font-variant-ligatures.common-ligatures
+#   - css.properties.font-variant-ligatures.contextual
+#   - css.properties.font-variant-ligatures.discretionary-ligatures
+#   - css.properties.font-variant-ligatures.historical-ligatures
+#   - css.properties.font-variant-ligatures.no-common-ligatures
+#   - css.properties.font-variant-ligatures.no-contextual
+#   - css.properties.font-variant-ligatures.no-discretionary-ligatures
+#   - css.properties.font-variant-ligatures.no-historical-ligatures
+#   - css.properties.font-variant-ligatures.none
+#   - css.properties.font-variant-ligatures.normal
+# - font-variant-numeric:
+#   - css.properties.font-variant.diagonal-fractions
+#   - css.properties.font-variant.lining-nums
+#   - css.properties.font-variant.oldstyle-nums
+#   - css.properties.font-variant.ordinal
+#   - css.properties.font-variant.proportional-nums
+#   - css.properties.font-variant.slashed-zero
+#   - css.properties.font-variant.stacked-fractions
+#   - css.properties.font-variant.tabular-nums
+#   - css.properties.font-variant-numeric
+#   - css.properties.font-variant-numeric.diagonal-fractions
+#   - css.properties.font-variant-numeric.lining-nums
+#   - css.properties.font-variant-numeric.normal
+#   - css.properties.font-variant-numeric.oldstyle-nums
+#   - css.properties.font-variant-numeric.ordinal
+#   - css.properties.font-variant-numeric.proportional-nums
+#   - css.properties.font-variant-numeric.slashed-zero
+#   - css.properties.font-variant-numeric.stacked-fractions
+#   - css.properties.font-variant-numeric.tabular-nums
 # - font-variant-east-asian:
+#   - css.properties.font-variant.full-width
+#   - css.properties.font-variant.jis04
+#   - css.properties.font-variant.jis78
+#   - css.properties.font-variant.jis83
+#   - css.properties.font-variant.jis90
+#   - css.properties.font-variant.proportional-width
+#   - css.properties.font-variant.ruby
+#   - css.properties.font-variant.simplified
+#   - css.properties.font-variant.traditional
 #   - css.properties.font-variant-east-asian
 #   - css.properties.font-variant-east-asian.full-width
 #   - css.properties.font-variant-east-asian.jis04
@@ -274,31 +342,10 @@ compat_features:
 #   - css.properties.font-variant-emoji.normal
 #   - css.properties.font-variant-emoji.text
 #   - css.properties.font-variant-emoji.unicode
-# - font-variant-ligatures:
-#   - css.properties.font-variant-ligatures
-#   - css.properties.font-variant-ligatures.common-ligatures
-#   - css.properties.font-variant-ligatures.contextual
-#   - css.properties.font-variant-ligatures.discretionary-ligatures
-#   - css.properties.font-variant-ligatures.historical-ligatures
-#   - css.properties.font-variant-ligatures.no-common-ligatures
-#   - css.properties.font-variant-ligatures.no-contextual
-#   - css.properties.font-variant-ligatures.no-discretionary-ligatures
-#   - css.properties.font-variant-ligatures.no-historical-ligatures
-#   - css.properties.font-variant-ligatures.none
-#   - css.properties.font-variant-ligatures.normal
-# - font-variant-numeric:
-#   - css.properties.font-variant-numeric
-#   - css.properties.font-variant-numeric.diagonal-fractions
-#   - css.properties.font-variant-numeric.lining-nums
-#   - css.properties.font-variant-numeric.normal
-#   - css.properties.font-variant-numeric.oldstyle-nums
-#   - css.properties.font-variant-numeric.ordinal
-#   - css.properties.font-variant-numeric.proportional-nums
-#   - css.properties.font-variant-numeric.slashed-zero
-#   - css.properties.font-variant-numeric.stacked-fractions
-#   - css.properties.font-variant-numeric.tabular-nums
 # - font-variant-position:
 #   - css.properties.font-variant-position
 #   - css.properties.font-variant-position.normal
 #   - css.properties.font-variant-position.sub
 #   - css.properties.font-variant-position.super
+# - <meta name="text-scale">:
+#   - html.elements.meta.name.text-scale

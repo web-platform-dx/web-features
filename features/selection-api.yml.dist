@@ -266,6 +266,32 @@ compat_features:
   - api.Range.intersectsNode
 
   # baseline: high
+  # baseline_low_date: 2018-04-30
+  # baseline_high_date: 2020-10-30
+  # support:
+  #   chrome: "1"
+  #   chrome_android: "18"
+  #   edge: "17"
+  #   firefox: "55"
+  #   firefox_android: "55"
+  #   safari: "1.3"
+  #   safari_ios: "1"
+  - api.Selection.collapse.offset_parameter_optional
+
+  # baseline: high
+  # baseline_low_date: 2018-04-30
+  # baseline_high_date: 2020-10-30
+  # support:
+  #   chrome: "1"
+  #   chrome_android: "18"
+  #   edge: "17"
+  #   firefox: "55"
+  #   firefox_android: "55"
+  #   safari: "3.1"
+  #   safari_ios: "2"
+  - api.Selection.extend.offset_parameter_optional
+
+  # baseline: high
   # baseline_low_date: 2020-01-15
   # baseline_high_date: 2022-07-15
   # support:
@@ -285,7 +311,7 @@ compat_features:
   #   chrome: "60"
   #   chrome_android: "60"
   #   edge: "18"
-  #   firefox: "69"
+  #   firefox: "71"
   #   firefox_android: "79"
   #   safari: "10.1"
   #   safari_ios: "10.3"
@@ -322,13 +348,12 @@ compat_features:
   #   safari_ios: "14.5"
   - api.AbstractRange
   - api.AbstractRange.collapsed
-  - api.AbstractRange.endContainer
   - api.AbstractRange.endOffset
-  - api.AbstractRange.startContainer
   - api.AbstractRange.startOffset
 
-  # baseline: low
+  # baseline: high
   # baseline_low_date: 2023-09-18
+  # baseline_high_date: 2026-03-18
   # support:
   #   chrome: "58"
   #   chrome_android: "58"

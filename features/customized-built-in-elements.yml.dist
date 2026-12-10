@@ -10,5 +10,105 @@ status:
     firefox: "63"
     firefox_android: "63"
 compat_features:
+  # ⬇️ Same status as overall feature ⬇️
+  # baseline: false
+  # support:
+  #   chrome: "67"
+  #   chrome_android: "67"
+  #   edge: "79"
+  #   firefox: "63"
+  #   firefox_android: "63"
   - api.CustomElementRegistry.builtin_element_support
+  - api.HTMLAnchorElement.HTMLAnchorElement
+  - api.HTMLAreaElement.HTMLAreaElement
+  - api.HTMLAudioElement.HTMLAudioElement
+  - api.HTMLBRElement.HTMLBRElement
+  - api.HTMLBaseElement.HTMLBaseElement
+  - api.HTMLBodyElement.HTMLBodyElement
+  - api.HTMLButtonElement.HTMLButtonElement
+  - api.HTMLCanvasElement.HTMLCanvasElement
+  - api.HTMLDListElement.HTMLDListElement
+  - api.HTMLDataElement.HTMLDataElement
+  - api.HTMLDataListElement.HTMLDataListElement
+  - api.HTMLDetailsElement.HTMLDetailsElement
+  - api.HTMLDivElement.HTMLDivElement
+  - api.HTMLElement.HTMLElement
+  - api.HTMLEmbedElement.HTMLEmbedElement
+  - api.HTMLFieldSetElement.HTMLFieldSetElement
+  - api.HTMLFormElement.HTMLFormElement
+  - api.HTMLHRElement.HTMLHRElement
+  - api.HTMLHeadElement.HTMLHeadElement
+  - api.HTMLHeadingElement.HTMLHeadingElement
+  - api.HTMLHtmlElement.HTMLHtmlElement
+  - api.HTMLIFrameElement.HTMLIFrameElement
+  - api.HTMLImageElement.HTMLImageElement
+  - api.HTMLInputElement.HTMLInputElement
+  - api.HTMLLIElement.HTMLLIElement
+  - api.HTMLLabelElement.HTMLLabelElement
+  - api.HTMLLegendElement.HTMLLegendElement
+  - api.HTMLLinkElement.HTMLLinkElement
+  - api.HTMLMapElement.HTMLMapElement
+  - api.HTMLMenuElement.HTMLMenuElement
+  - api.HTMLMetaElement.HTMLMetaElement
+  - api.HTMLMeterElement.HTMLMeterElement
+  - api.HTMLModElement.HTMLModElement
+  - api.HTMLOListElement.HTMLOListElement
+  - api.HTMLObjectElement.HTMLObjectElement
+  - api.HTMLOptGroupElement.HTMLOptGroupElement
+  - api.HTMLOptionElement.HTMLOptionElement
+  - api.HTMLOutputElement.HTMLOutputElement
+  - api.HTMLParagraphElement.HTMLParagraphElement
+  - api.HTMLPictureElement.HTMLPictureElement
+  - api.HTMLPreElement.HTMLPreElement
+  - api.HTMLProgressElement.HTMLProgressElement
+  - api.HTMLQuoteElement.HTMLQuoteElement
+  - api.HTMLScriptElement.HTMLScriptElement
+  - api.HTMLSelectElement.HTMLSelectElement
+  - api.HTMLSlotElement.HTMLSlotElement
+  - api.HTMLSourceElement.HTMLSourceElement
+  - api.HTMLSpanElement.HTMLSpanElement
+  - api.HTMLStyleElement.HTMLStyleElement
+  - api.HTMLTableCaptionElement.HTMLTableCaptionElement
+  - api.HTMLTableCellElement.HTMLTableCellElement
+  - api.HTMLTableColElement.HTMLTableColElement
+  - api.HTMLTableElement.HTMLTableElement
+  - api.HTMLTableRowElement.HTMLTableRowElement
+  - api.HTMLTableSectionElement.HTMLTableSectionElement
+  - api.HTMLTemplateElement.HTMLTemplateElement
+  - api.HTMLTextAreaElement.HTMLTextAreaElement
+  - api.HTMLTimeElement.HTMLTimeElement
+  - api.HTMLTitleElement.HTMLTitleElement
+  - api.HTMLTrackElement.HTMLTrackElement
+  - api.HTMLUListElement.HTMLUListElement
+  - api.HTMLVideoElement.HTMLVideoElement
   - html.global_attributes.is
+
+  # baseline: false
+  # support:
+  #   chrome: "67"
+  #   chrome_android: "67"
+  #   edge: "79"
+  #   firefox: "98"
+  #   firefox_android: "98"
+  - api.HTMLDialogElement.HTMLDialogElement
+
+  # baseline: false
+  # support:
+  #   chrome: "135"
+  #   chrome_android: "135"
+  #   edge: "135"
+  - api.HTMLSelectedContentElement.HTMLSelectedContentElement
+
+  # baseline: false
+  # support:
+  #   chrome: "144"
+  #   chrome_android: "144"
+  #   edge: "144"
+  - api.HTMLGeolocationElement.HTMLGeolocationElement
+
+  # baseline: false
+  # support:
+  #   chrome: "158"
+  #   chrome_android: "158"
+  #   edge: "158"
+  - api.HTMLInstallElement.HTMLInstallElement

@@ -1,13 +1,10 @@
-draft_date: 2026-02-16
+draft_date: 2026-11-26
 name: HTTP Semantics
 description: TODO
 spec: https://httpwg.org/specs/rfc9110.html
 compat_features:
-  - http.headers.Content-Length.cors_response_safelist
-  - http.headers.Range.cors_safe
-  - http.headers.Referer.length_limit_4096B
+  - http.headers.Content-Encoding.gzip
   - http.headers.Retry-After
-  - http.headers.Upgrade
   - http.status.308
 
 # The following features in the spec are already part of web-features:
@@ -40,6 +37,7 @@ compat_features:
 #   - http.headers.Server
 #   - http.headers.TE
 #   - http.headers.Trailer
+#   - http.headers.Upgrade
 #   - http.headers.User-Agent
 #   - http.headers.Vary
 #   - http.headers.Via
@@ -50,13 +48,6 @@ compat_features:
 #   - http.methods.OPTIONS
 #   - http.methods.POST
 #   - http.methods.PUT
-# - Compression Dictionary Transport:
-#   - http.headers.Accept-Encoding.dcb
-#   - http.headers.Accept-Encoding.dcz
-#   - http.headers.Content-Encoding.dcb
-#   - http.headers.Content-Encoding.dcz
 # - HTTP authentication:
 #   - http.headers.Authorization
-#   - http.headers.Authorization.NTLM
 #   - http.headers.WWW-Authenticate
-#   - http.headers.WWW-Authenticate.NTLM

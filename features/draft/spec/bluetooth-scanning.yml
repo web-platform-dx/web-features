@@ -1,0 +1,12 @@
+draft_date: 2026-12-03
+name: Web Bluetooth Scanning
+description: TODO
+spec: https://bluetooth.spec.whatwg.org/scanning.html
+compat_features:
+  - api.Bluetooth.requestLEScan
+  - api.BluetoothLEScan
+  - api.BluetoothLEScan.acceptAllAdvertisements
+  - api.BluetoothLEScan.active
+  - api.BluetoothLEScan.filters
+  - api.BluetoothLEScan.keepRepeatedDevices
+  - api.BluetoothLEScan.stop

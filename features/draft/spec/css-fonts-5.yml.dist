@@ -3,7 +3,9 @@
 
 status:
   baseline: false
-  support: {}
+  support:
+    firefox: "155"
+    firefox_android: "155"
 compat_features:
   # baseline: high
   # baseline_low_date: 2018-09-05
@@ -17,6 +19,73 @@ compat_features:
   #   safari: "11"
   #   safari_ios: "11"
   - css.properties.font-variation-settings.normal
+
+  # baseline: high
+  # baseline_low_date: 2020-01-15
+  # baseline_high_date: 2022-07-15
+  # support:
+  #   chrome: "31"
+  #   chrome_android: "31"
+  #   edge: "79"
+  #   firefox: "34"
+  #   firefox_android: "34"
+  #   safari: "7"
+  #   safari_ios: "7"
+  - css.properties.font-variant.common-ligatures
+  - css.properties.font-variant.contextual
+  - css.properties.font-variant.discretionary-ligatures
+  - css.properties.font-variant.historical-ligatures
+  - css.properties.font-variant.no-common-ligatures
+  - css.properties.font-variant.no-contextual
+  - css.properties.font-variant.no-discretionary-ligatures
+  - css.properties.font-variant.no-historical-ligatures
+
+  # baseline: high
+  # baseline_low_date: 2020-01-15
+  # baseline_high_date: 2022-07-15
+  # support:
+  #   chrome: "52"
+  #   chrome_android: "52"
+  #   edge: "79"
+  #   firefox: "34"
+  #   firefox_android: "34"
+  #   safari: "9.1"
+  #   safari_ios: "9.3"
+  - css.properties.font-variant.all-petite-caps
+  - css.properties.font-variant.all-small-caps
+  - css.properties.font-variant.diagonal-fractions
+  - css.properties.font-variant.lining-nums
+  - css.properties.font-variant.oldstyle-nums
+  - css.properties.font-variant.ordinal
+  - css.properties.font-variant.petite-caps
+  - css.properties.font-variant.proportional-nums
+  - css.properties.font-variant.slashed-zero
+  - css.properties.font-variant.small-caps
+  - css.properties.font-variant.stacked-fractions
+  - css.properties.font-variant.tabular-nums
+  - css.properties.font-variant.titling-caps
+  - css.properties.font-variant.unicase
+
+  # baseline: high
+  # baseline_low_date: 2020-01-15
+  # baseline_high_date: 2022-07-15
+  # support:
+  #   chrome: "63"
+  #   chrome_android: "63"
+  #   edge: "79"
+  #   firefox: "34"
+  #   firefox_android: "34"
+  #   safari: "9.1"
+  #   safari_ios: "9.3"
+  - css.properties.font-variant.full-width
+  - css.properties.font-variant.jis04
+  - css.properties.font-variant.jis78
+  - css.properties.font-variant.jis83
+  - css.properties.font-variant.jis90
+  - css.properties.font-variant.proportional-width
+  - css.properties.font-variant.ruby
+  - css.properties.font-variant.simplified
+  - css.properties.font-variant.traditional
 
   # baseline: high
   # baseline_low_date: 2022-01-06
@@ -33,6 +102,17 @@ compat_features:
 
   # baseline: false
   # support:
+  #   chrome: "131"
+  #   chrome_android: "131"
+  #   edge: "131"
+  #   firefox: "141"
+  #   firefox_android: "141"
+  - css.properties.font-variant.emoji
+  - css.properties.font-variant.text
+  - css.properties.font-variant.unicode
+
+  # baseline: false
+  # support:
   #   chrome: "143"
   #   chrome_android: "143"
   #   edge: "143"
@@ -42,6 +122,8 @@ compat_features:
 
   # baseline: false
   # support:
+  #   firefox: "150"
+  #   firefox_android: "150"
   #   safari: "26"
   #   safari_ios: "26"
   - api.CSSFontFaceDescriptors
@@ -51,7 +133,6 @@ compat_features:
   - api.CSSFontFaceDescriptors.font-stretch
   - api.CSSFontFaceDescriptors.font-style
   - api.CSSFontFaceDescriptors.font-weight
-  - api.CSSFontFaceDescriptors.font-width
   - api.CSSFontFaceDescriptors.fontDisplay
   - api.CSSFontFaceDescriptors.fontFamily
   - api.CSSFontFaceDescriptors.fontFeatureSettings
@@ -67,11 +148,37 @@ compat_features:
 
   # baseline: false
   # support:
+  #   firefox: "155"
+  #   firefox_android: "155"
+  #   safari: "18.4"
+  #   safari_ios: "18.4"
+  - css.properties.font-width.percentage
+
+  # baseline: false
+  # support:
+  #   firefox: "155"
+  #   firefox_android: "155"
+  #   safari: "26"
+  #   safari_ios: "26"
+  - api.CSSFontFaceDescriptors.font-width
+
+  # baseline: false
+  # support:
   #   firefox: "137"
   #   firefox_android: "137"
   - css.properties.font-synthesis-style.oblique-only
 
   # baseline: false
   # support:
-  #   safari: "18.4"
-  - css.properties.font-width.percentage
+  #   firefox: "150"
+  #   firefox_android: "150"
+  - api.CSSFontFaceDescriptors.ascent-override
+  - api.CSSFontFaceDescriptors.ascentOverride
+  - api.CSSFontFaceDescriptors.descent-override
+  - api.CSSFontFaceDescriptors.descentOverride
+  - api.CSSFontFaceDescriptors.font-language-override
+  - api.CSSFontFaceDescriptors.font-variation-settings
+  - api.CSSFontFaceDescriptors.fontLanguageOverride
+  - api.CSSFontFaceDescriptors.fontVariationSettings
+  - api.CSSFontFaceDescriptors.line-gap-override
+  - api.CSSFontFaceDescriptors.lineGapOverride

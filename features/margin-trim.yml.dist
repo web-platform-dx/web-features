@@ -4,6 +4,9 @@
 status:
   baseline: false
   support:
+    chrome: "155"
+    chrome_android: "155"
+    edge: "155"
     safari: "16.4"
     safari_ios: "16.4"
 compat_features:
@@ -11,7 +14,4 @@ compat_features:
   - css.properties.margin-trim.block
   - css.properties.margin-trim.block-end
   - css.properties.margin-trim.block-start
-  - css.properties.margin-trim.inline
-  - css.properties.margin-trim.inline-end
-  - css.properties.margin-trim.inline-start
   - css.properties.margin-trim.none

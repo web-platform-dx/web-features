@@ -45,10 +45,12 @@ compat_features:
   #   safari_ios: "15.4"
   - javascript.builtins.Intl.PluralRules.PluralRules.options_parameter
   - javascript.builtins.Intl.PluralRules.PluralRules.options_parameter.options_roundingPriority_parameter
+  - javascript.builtins.Intl.PluralRules.PluralRules.options_parameter.options_trailingZeroDisplay_parameter
   - javascript.builtins.Intl.PluralRules.selectRange
 
-  # baseline: low
+  # baseline: high
   # baseline_low_date: 2023-12-11
+  # baseline_high_date: 2026-06-11
   # support:
   #   chrome: "117"
   #   chrome_android: "117"
@@ -66,9 +68,3 @@ compat_features:
   #   safari: "17.2"
   #   safari_ios: "17.2"
   - javascript.builtins.Intl.PluralRules.PluralRules.options_parameter.options_roundingIncrement_parameter
-
-  # baseline: false
-  # support:
-  #   firefox: "116"
-  #   firefox_android: "116"
-  - javascript.builtins.Intl.PluralRules.PluralRules.options_parameter.options_trailingZeroDisplay_parameter
