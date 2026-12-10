@@ -1,4 +1,4 @@
-draft_date: 2026-12-03
+draft_date: 2026-12-10
 name: HTML
 description: TODO
 spec: https://html.spec.whatwg.org/multipage/
@@ -15,8 +15,6 @@ compat_features:
   - api.ErrorEvent.filename
   - api.ErrorEvent.lineno
   - api.ErrorEvent.message
-  - api.HTMLAreaElement.hreflang
-  - api.HTMLAreaElement.type
   - api.HTMLBaseElement.href.forbid_data_javascript_urls
   - api.HTMLButtonElement.command.request-close
   - api.HTMLCanvasElement.getContext.2d_context.options_colorType_parameter
@@ -70,7 +68,6 @@ compat_features:
   - api.RadioNodeList.value
   - api.Sanitizer.allowProcessingInstruction
   - api.Sanitizer.removeProcessingInstruction
-  - api.Sanitizer.setJavascriptURLs
   - api.ServiceWorker.error_event
   - api.ShadowRoot.activeElement
   - api.ShadowRoot.innerHTML
@@ -90,8 +87,6 @@ compat_features:
   - api.reportError
   - css.properties.appearance.base-select.list_box
   - css.properties.appearance.base-select.single_dropdown
-  - html.elements.area.hreflang
-  - html.elements.area.type
   - html.elements.button.command.request-close
   - html.elements.details.search_match_opens
   - html.elements.form.autocomplete.new-password
@@ -318,7 +313,6 @@ compat_features:
 #   - api.SVGElement.focus
 #   - api.SVGElement.focus.options_preventScroll_parameter
 #   - api.SVGElement.nonce
-#   - api.SVGElement.tabIndex
 #   - api.SVGImageElement.decode
 #   - api.SVGImageElement.decoding
 #   - api.SVGScriptElement.async
@@ -691,6 +685,7 @@ compat_features:
 #   - api.Sanitizer.replaceElementWithChildren
 #   - api.Sanitizer.setComments
 #   - api.Sanitizer.setDataAttributes
+#   - api.Sanitizer.setJavascriptURLs
 #   - api.ShadowRoot.setHTML
 # - Scroll methods on elements:
 #   - api.Document.scroll_event
@@ -867,6 +862,7 @@ compat_features:
 #   - api.HTMLAreaElement.host
 #   - api.HTMLAreaElement.hostname
 #   - api.HTMLAreaElement.href
+#   - api.HTMLAreaElement.hreflang
 #   - api.HTMLAreaElement.origin
 #   - api.HTMLAreaElement.password
 #   - api.HTMLAreaElement.pathname
@@ -878,6 +874,7 @@ compat_features:
 #   - api.HTMLAreaElement.shape
 #   - api.HTMLAreaElement.target
 #   - api.HTMLAreaElement.toString
+#   - api.HTMLAreaElement.type
 #   - api.HTMLAreaElement.username
 #   - api.HTMLImageElement.isMap
 #   - api.HTMLImageElement.useMap
@@ -888,12 +885,14 @@ compat_features:
 #   - html.elements.area.alt
 #   - html.elements.area.coords
 #   - html.elements.area.href
+#   - html.elements.area.hreflang
 #   - html.elements.area.implicit_noopener
 #   - html.elements.area.rel
 #   - html.elements.area.rel.noopener
 #   - html.elements.area.rel.noreferrer
 #   - html.elements.area.shape
 #   - html.elements.area.target
+#   - html.elements.area.type
 #   - html.elements.img.ismap
 #   - html.elements.img.usemap
 #   - html.elements.map
@@ -1271,6 +1270,8 @@ compat_features:
 #   - html.global_attributes.spellcheck
 # - tabindex:
 #   - api.HTMLElement.tabIndex
+#   - api.MathMLElement.tabIndex
+#   - api.SVGElement.tabIndex
 #   - html.global_attributes.tabindex
 # - title (attribute):
 #   - api.HTMLElement.title
@@ -2076,7 +2077,6 @@ compat_features:
 #   - api.MathMLElement.blur
 #   - api.MathMLElement.focus
 #   - api.MathMLElement.nonce
-#   - api.MathMLElement.tabIndex
 # - Channel messaging:
 #   - api.MessageChannel
 #   - api.MessageChannel.MessageChannel

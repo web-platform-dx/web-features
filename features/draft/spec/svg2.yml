@@ -1,4 +1,4 @@
-draft_date: 2026-11-26
+draft_date: 2026-12-10
 name: Scalable Vector Graphics (SVG) 2
 description: TODO
 spec: https://w3c.github.io/svgwg/svg2-draft/
@@ -19,8 +19,6 @@ compat_features:
   - api.SVGGraphicsElement.getBBox.options_parameter.options_fill_parameter
   - api.SVGGraphicsElement.getBBox.options_parameter.options_markers_parameter
   - api.SVGGraphicsElement.getBBox.options_parameter.options_stroke_parameter
-  - api.SVGImageElement.referrerPolicy
-  - api.SVGScriptElement.referrerPolicy
   - css.properties.d.none
   - css.properties.paint-order.fill
   - css.properties.paint-order.markers
@@ -40,8 +38,6 @@ compat_features:
   - css.properties.text-rendering.optimizeLegibility
   - css.properties.text-rendering.optimizeSpeed
   - mediatypes.image.svg
-  - svg.elements.image.referrerpolicy
-  - svg.elements.script.referrerpolicy
   - svg.elements.textPath.method
   - svg.elements.textPath.method.align
   - svg.elements.textPath.method.stretch
@@ -268,11 +264,6 @@ compat_features:
 #   - api.SVGTextContentElement.lengthAdjust
 #   - api.SVGTextContentElement.textLength
 #   - api.SVGTextElement
-#   - api.SVGTextPathElement
-#   - api.SVGTextPathElement.href
-#   - api.SVGTextPathElement.method
-#   - api.SVGTextPathElement.spacing
-#   - api.SVGTextPathElement.startOffset
 #   - api.SVGTextPositioningElement
 #   - api.SVGTextPositioningElement.dx
 #   - api.SVGTextPositioningElement.dy
@@ -492,15 +483,8 @@ compat_features:
 #   - svg.elements.text.textLength
 #   - svg.elements.text.x
 #   - svg.elements.text.y
-#   - svg.elements.textPath
-#   - svg.elements.textPath.fill
-#   - svg.elements.textPath.href
 #   - svg.elements.textPath.path
 #   - svg.elements.textPath.side
-#   - svg.elements.textPath.spacing
-#   - svg.elements.textPath.startOffset
-#   - svg.elements.textPath.systemLanguage
-#   - svg.elements.textPath.textLength
 #   - svg.elements.title
 #   - svg.elements.tspan
 #   - svg.elements.tspan.dx
@@ -562,7 +546,6 @@ compat_features:
 #   - svg.global_attributes.stroke-miterlimit
 #   - svg.global_attributes.stroke-width
 #   - svg.global_attributes.style
-#   - svg.global_attributes.tabindex
 #   - svg.global_attributes.text-anchor
 #   - svg.global_attributes.text-decoration
 #   - svg.global_attributes.text-rendering
@@ -628,6 +611,24 @@ compat_features:
 # - SVG filters:
 #   - api.SVGFEImageElement.href
 #   - api.SVGFilterElement.href
+# - Referrer policy:
+#   - api.SVGImageElement.referrerPolicy
+#   - api.SVGScriptElement.referrerPolicy
+#   - svg.elements.image.referrerpolicy
+#   - svg.elements.script.referrerpolicy
+# - <textPath>:
+#   - api.SVGTextPathElement
+#   - api.SVGTextPathElement.href
+#   - api.SVGTextPathElement.method
+#   - api.SVGTextPathElement.spacing
+#   - api.SVGTextPathElement.startOffset
+#   - svg.elements.textPath
+#   - svg.elements.textPath.fill
+#   - svg.elements.textPath.href
+#   - svg.elements.textPath.spacing
+#   - svg.elements.textPath.startOffset
+#   - svg.elements.textPath.systemLanguage
+#   - svg.elements.textPath.textLength
 # - alignment-baseline:
 #   - css.properties.alignment-baseline
 # - baseline-shift:
@@ -713,3 +714,5 @@ compat_features:
 #   - svg.global_attributes.stroke-opacity
 # - font-stretch:
 #   - svg.global_attributes.font-stretch
+# - tabindex:
+#   - svg.global_attributes.tabindex
