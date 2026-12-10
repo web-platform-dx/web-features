@@ -4,17 +4,32 @@ spec: https://drafts.csswg.org/css-inline-3/#leading-trim
 group: text
 caniuse: css-text-box-trim
 compat_features:
-  - css.properties.text-box
-  - css.properties.text-box-edge
-  - css.properties.text-box-edge.auto
-  - css.properties.text-box-trim
-  - css.properties.text-box-trim.none
-  - css.properties.text-box-trim.trim-both
-  - css.properties.text-box-trim.trim-end
-  - css.properties.text-box-trim.trim-start
-  - css.properties.text-box.normal
-  - css.types.text-edge
-  - css.types.text-edge.alphabetic
-  - css.types.text-edge.cap
-  - css.types.text-edge.ex
-  - css.types.text-edge.text
+  core:
+    - css.properties.text-box
+    - css.properties.text-box.alphabetic
+    - css.properties.text-box.auto
+    - css.properties.text-box.cap
+    - css.properties.text-box.ex
+    - css.properties.text-box.none
+    - css.properties.text-box.text
+    - css.properties.text-box.trim-both
+    - css.properties.text-box.trim-end
+    - css.properties.text-box.trim-start
+    - css.properties.text-box-edge
+    - css.properties.text-box-edge.auto
+    - css.properties.text-box-edge.alphabetic
+    - css.properties.text-box-edge.cap
+    - css.properties.text-box-edge.ex
+    - css.properties.text-box-edge.text
+    - css.properties.text-box-trim
+    - css.properties.text-box-trim.none
+    - css.properties.text-box-trim.trim-both
+    - css.properties.text-box-trim.trim-end
+    - css.properties.text-box-trim.trim-start
+    - css.properties.text-box.normal
+  spare:
+    - css.types.text-edge
+    - css.types.text-edge.alphabetic
+    - css.types.text-edge.cap
+    - css.types.text-edge.ex
+    - css.types.text-edge.text
