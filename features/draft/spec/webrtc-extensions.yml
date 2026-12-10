@@ -1,12 +1,9 @@
-draft_date: 2026-12-03
+draft_date: 2026-12-10
 name: WebRTC Extensions
 description: TODO
 spec: https://w3c.github.io/webrtc-extensions/
 compat_features:
   - api.RTCPeerConnection.RTCPeerConnection.configuration_alwaysNegotiateDataChannels_parameter
-  - api.RTCPeerConnection.cancelDiagnosticLogging_static
-  - api.RTCPeerConnection.startDiagnosticLogging_static
-  - api.RTCPeerConnection.stopDiagnosticLogging_static
   - api.RTCRtpSender.setParameters.setParameterOptions_encodingOptions_parameter
 
 # The following features in the spec are already part of web-features:
@@ -15,3 +12,7 @@ compat_features:
 #   - api.RTCRtpTransceiver.getHeaderExtensionsToNegotiate
 #   - api.RTCRtpTransceiver.getNegotiatedHeaderExtensions
 #   - api.RTCRtpTransceiver.setHeaderExtensionsToNegotiate
+# - WebRTC diagnostic logging:
+#   - api.RTCPeerConnection.cancelDiagnosticLogging_static
+#   - api.RTCPeerConnection.startDiagnosticLogging_static
+#   - api.RTCPeerConnection.stopDiagnosticLogging_static
