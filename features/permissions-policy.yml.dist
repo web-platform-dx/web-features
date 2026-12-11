@@ -4,9 +4,9 @@
 status:
   baseline: false
   support:
-    chrome: "108"
-    chrome_android: "108"
-    edge: "108"
+    chrome: "85"
+    chrome_android: "85"
+    edge: "85"
 compat_features:
   # baseline: high
   # baseline_low_date: 2020-07-28
@@ -22,6 +22,7 @@ compat_features:
   - api.HTMLIFrameElement.allow
   - html.elements.iframe.allow
 
+  # ⬇️ Same status as overall feature ⬇️
   # baseline: false
   # support:
   #   chrome: "85"
@@ -29,10 +30,20 @@ compat_features:
   #   edge: "85"
   - http.headers.Permissions-Policy
 
-  # ⬇️ Same status as overall feature ⬇️
   # baseline: false
   # support:
   #   chrome: "108"
   #   chrome_android: "108"
   #   edge: "108"
   - http.headers.Permissions-Policy.wildcards
+
+  # baseline: false
+  # support:
+  #   chrome: "152"
+  #   chrome_android: "152"
+  #   edge: "152"
+  - api.PermissionsPolicy
+  - api.PermissionsPolicy.allowedFeatures
+  - api.PermissionsPolicy.allowsFeature
+  - api.PermissionsPolicy.features
+  - api.PermissionsPolicy.getAllowlistForFeature
