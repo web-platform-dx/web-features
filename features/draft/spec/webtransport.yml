@@ -1,15 +1,33 @@
-draft_date: 2026-09-03
+draft_date: 2026-12-10
 name: WebTransport
 description: TODO
 spec: https://w3c.github.io/webtransport/
 compat_features:
-  - api.WebTransport.WebTransport.options_protocols_parameter
+  - api.WebTransport.WebTransport.options_datagramsReadableType_parameter
+  - api.WebTransport.WebTransport.options_headers_parameter
   - api.WebTransport.anticipatedConcurrentIncomingBidirectionalStreams
   - api.WebTransport.anticipatedConcurrentIncomingUnidirectionalStreams
   - api.WebTransport.createSendGroup
   - api.WebTransport.draining
   - api.WebTransport.exportKeyingMaterial
-  - api.WebTransport.protocol
+  - api.WebTransport.exportKeyingMaterial.outputLength_parameter
+  - api.WebTransport.getStats.return_object_property_atSendCapacity
+  - api.WebTransport.getStats.return_object_property_bytesAcknowledged
+  - api.WebTransport.getStats.return_object_property_bytesLost
+  - api.WebTransport.getStats.return_object_property_bytesReceived
+  - api.WebTransport.getStats.return_object_property_bytesSent
+  - api.WebTransport.getStats.return_object_property_datagrams
+  - api.WebTransport.getStats.return_object_property_datagrams_droppedIncoming
+  - api.WebTransport.getStats.return_object_property_datagrams_expiredIncoming
+  - api.WebTransport.getStats.return_object_property_datagrams_expiredOutgoing
+  - api.WebTransport.getStats.return_object_property_datagrams_lostOutgoing
+  - api.WebTransport.getStats.return_object_property_estimatedSendRate
+  - api.WebTransport.getStats.return_object_property_minRtt
+  - api.WebTransport.getStats.return_object_property_packetsLost
+  - api.WebTransport.getStats.return_object_property_packetsReceived
+  - api.WebTransport.getStats.return_object_property_packetsSent
+  - api.WebTransport.getStats.return_object_property_rttVariation
+  - api.WebTransport.getStats.return_object_property_smoothedRtt
   - api.WebTransport.responseHeaders
   - api.WebTransport.supportsReliableOnly_static
   - api.WebTransportDatagramDuplexStream.createWritable
@@ -28,6 +46,7 @@ compat_features:
 #   - api.WebTransport.WebTransport
 #   - api.WebTransport.WebTransport.options_allowPooling_parameter
 #   - api.WebTransport.WebTransport.options_congestionControl_parameter
+#   - api.WebTransport.WebTransport.options_protocols_parameter
 #   - api.WebTransport.WebTransport.options_requireUnreliable_parameter
 #   - api.WebTransport.WebTransport.options_serverCertificateHashes_parameter
 #   - api.WebTransport.byob_readers
@@ -43,6 +62,7 @@ compat_features:
 #   - api.WebTransport.getStats
 #   - api.WebTransport.incomingBidirectionalStreams
 #   - api.WebTransport.incomingUnidirectionalStreams
+#   - api.WebTransport.protocol
 #   - api.WebTransport.ready
 #   - api.WebTransport.reliability
 #   - api.WebTransportBidirectionalStream

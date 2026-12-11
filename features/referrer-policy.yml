@@ -1,5 +1,5 @@
 name: Referrer policy
-description: The `Referrer-Policy` HTTP header and `referrerpolicy` HTML attributes control whether requests have the `Referer` header and what information the header contains.
+description: The `Referrer-Policy` HTTP response header and `referrerpolicy` HTML attributes control whether requests have the `Referer` header and what information the header contains.
 spec: https://w3c.github.io/webappsec-referrer-policy/
 caniuse: referrer-policy
 status:
@@ -37,6 +37,9 @@ compat_features:
   - api.HTMLScriptElement.referrerPolicy.no-referrer-when-downgrade
   - api.HTMLScriptElement.referrerPolicy.origin-when-cross-origin
   - api.HTMLScriptElement.referrerPolicy.unsafe-url
+  - api.SVGFEImageElement.referrerPolicy
+  - api.SVGImageElement.referrerPolicy
+  - api.SVGScriptElement.referrerPolicy
   - html.elements.a.referrerpolicy
   - html.elements.a.referrerpolicy.no-referrer-when-downgrade
   - html.elements.a.referrerpolicy.origin-when-cross-origin
@@ -69,3 +72,12 @@ compat_features:
   - http.headers.Referrer-Policy.strict-origin
   - http.headers.Referrer-Policy.strict-origin-when-cross-origin
   - http.headers.Referrer-Policy.unsafe-url
+  - svg.elements.feImage.referrerpolicy
+  - svg.elements.image.referrerpolicy
+  - svg.elements.image.referrerpolicy.no-referrer-when-downgrade
+  - svg.elements.image.referrerpolicy.origin-when-cross-origin
+  - svg.elements.image.referrerpolicy.unsafe-url
+  - svg.elements.script.referrerpolicy
+  - svg.elements.script.referrerpolicy.no-referrer-when-downgrade
+  - svg.elements.script.referrerpolicy.origin-when-cross-origin
+  - svg.elements.script.referrerpolicy.unsafe-url

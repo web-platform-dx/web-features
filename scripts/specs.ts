@@ -197,12 +197,12 @@ const defaultAllowlist: allowlistItem[] = [
         "Allowed because the <input type=\"checkbox\" switch> feature is not yet in a formal spec. Remove this exception when a formal spec is available."
     ],
     [
-        "https://github.com/whatwg/html/pull/12753",
-        "Allowed because it's shipping in Chrome. Replace with https://html.spec.whatwg.org/multipage/dynamic-markup-insertion.html#dom-parsing-and-serialization when above PR is merged."
+        "https://github.com/WebAssembly/wide-arithmetic/blob/main/proposals/wide-arithmetic/Overview.md",
+        "Allowed because there is no other specification to link to.",
     ],
     [
-        "https://github.com/whatwg/html/pull/12758",
-        "Allowed because it's shipping in Chrome. Replace with https://html.spec.whatwg.org/multipage/dynamic-markup-insertion.html#dom-parsing-and-serialization when above PR is merged."
+        "https://github.com/w3c/gamepad/commit/789fd6beccaf6b42a1735bf6e8ba21d65e2d9632",
+        "Allowed because the entire spec was deleted without any alternative reference."
     ]
 ];
 

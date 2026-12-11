@@ -1,4 +1,4 @@
-draft_date: 2026-05-08
+draft_date: 2026-12-10
 name: Referrer Policy
 description: TODO
 spec: https://w3c.github.io/webappsec-referrer-policy/
@@ -51,6 +51,12 @@ compat_features:
 #   - http.headers.Referrer-Policy.strict-origin
 #   - http.headers.Referrer-Policy.strict-origin-when-cross-origin
 #   - http.headers.Referrer-Policy.unsafe-url
+#   - svg.elements.image.referrerpolicy.no-referrer-when-downgrade
+#   - svg.elements.image.referrerpolicy.origin-when-cross-origin
+#   - svg.elements.image.referrerpolicy.unsafe-url
+#   - svg.elements.script.referrerpolicy.no-referrer-when-downgrade
+#   - svg.elements.script.referrerpolicy.origin-when-cross-origin
+#   - svg.elements.script.referrerpolicy.unsafe-url
 # - <meta>:
 #   - html.elements.meta.name
 # - SVG:

@@ -106,5 +106,11 @@ compat_features:
   - html.elements.script.type.speculationrules.requires.anonymous-client-ip-when-cross-origin
 
   # baseline: false
+  # support:
+  #   chrome: "159"
+  #   chrome_android: "159"
+  - http.headers.Supports-Loading-Mode.prerender-cross-origin-frames
+
+  # baseline: false
   # support: {}
   - html.elements.script.type.speculationrules.target_hint

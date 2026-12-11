@@ -1,10 +1,11 @@
-draft_date: 2026-10-15
+draft_date: 2026-12-10
 name: HTML
 description: TODO
 spec: https://html.spec.whatwg.org/multipage/
 compat_features:
   - api.Document.designMode
   - api.Document.parseHTMLUnsafe_static.options_sanitizer_parameter
+  - api.Element.contextmenu_event.light_dismisses_popover
   - api.Element.setHTMLUnsafe.options_sanitizer_parameter
   - api.ElementInternals.shadowRoot
   - api.ErrorEvent
@@ -14,8 +15,6 @@ compat_features:
   - api.ErrorEvent.filename
   - api.ErrorEvent.lineno
   - api.ErrorEvent.message
-  - api.HTMLAreaElement.hreflang
-  - api.HTMLAreaElement.type
   - api.HTMLBaseElement.href.forbid_data_javascript_urls
   - api.HTMLButtonElement.command.request-close
   - api.HTMLCanvasElement.getContext.2d_context.options_colorType_parameter
@@ -29,10 +28,7 @@ compat_features:
   - api.HTMLElement.toggle_event.details_elements.uses_toggleevent
   - api.HTMLImageElement.currentSrc
   - api.HTMLImageElement.sizes.auto
-  - api.HTMLInputElement.showPicker.datalist_input
-  - api.HTMLInputElement.showPicker.month_input
-  - api.HTMLInputElement.showPicker.time_input
-  - api.HTMLInputElement.showPicker.week_input
+  - api.HTMLInputElement.switch
   - api.HTMLMediaElement.getStartDate
   - api.HTMLMediaElement.playbackRate.negative_values
   - api.HTMLScriptElement.noModule
@@ -72,7 +68,6 @@ compat_features:
   - api.RadioNodeList.value
   - api.Sanitizer.allowProcessingInstruction
   - api.Sanitizer.removeProcessingInstruction
-  - api.Sanitizer.setJavascriptURLs
   - api.ServiceWorker.error_event
   - api.ShadowRoot.activeElement
   - api.ShadowRoot.innerHTML
@@ -90,8 +85,8 @@ compat_features:
   - api.crossOriginIsolated
   - api.origin
   - api.reportError
-  - html.elements.area.hreflang
-  - html.elements.area.type
+  - css.properties.appearance.base-select.list_box
+  - css.properties.appearance.base-select.single_dropdown
   - html.elements.button.command.request-close
   - html.elements.details.search_match_opens
   - html.elements.form.autocomplete.new-password
@@ -113,7 +108,6 @@ compat_features:
   - html.elements.link.rel.modulepreload.as-style
   - html.elements.script.type.importmap.integrity
   - html.elements.select.autocomplete
-  - html.elements.template.shadowrootcustomelementregistry
   - html.elements.template.shadowrootslotassignment
   - html.elements.textarea.autocomplete.new-password
   - html.elements.textarea.autocomplete.one-time-code
@@ -121,12 +115,15 @@ compat_features:
   - html.elements.track.kind.descriptions
   - html.global_attributes.class
   - html.global_attributes.data_attributes
-  - html.global_attributes.dir
   - html.global_attributes.hidden
   - html.global_attributes.id
   - http.headers.Cross-Origin-Embedder-Policy
+  - http.headers.Cross-Origin-Embedder-Policy-Report-Only
+  - http.headers.Cross-Origin-Embedder-Policy-Report-Only.report-to_parameter
   - http.headers.Cross-Origin-Embedder-Policy.credentialless
   - http.headers.Cross-Origin-Opener-Policy
+  - http.headers.Cross-Origin-Opener-Policy-Report-Only
+  - http.headers.Cross-Origin-Opener-Policy-Report-Only.report-to_parameter
   - http.headers.Cross-Origin-Opener-Policy.noopener-allow-popups
   - http.headers.Cross-Origin-Opener-Policy.report-to_parameter
   - http.headers.No-Vary-Search.speculation_rules_prefetch
@@ -316,7 +313,6 @@ compat_features:
 #   - api.SVGElement.focus
 #   - api.SVGElement.focus.options_preventScroll_parameter
 #   - api.SVGElement.nonce
-#   - api.SVGElement.tabIndex
 #   - api.SVGImageElement.decode
 #   - api.SVGImageElement.decoding
 #   - api.SVGScriptElement.async
@@ -362,8 +358,31 @@ compat_features:
 #   - api.ShadowRoot.prependHTMLUnsafe
 #   - api.ShadowRoot.setHTMLUnsafe
 #   - api.ShadowRoot.setHTMLUnsafe.options_runscripts_parameter
-#   - api.TrustedHTMLParserOptions.runScripts
-#   - api.TrustedHTMLParserOptions.sanitizer
+# - HTML streaming setters:
+#   - api.CharacterData.streamAfterHTML
+#   - api.CharacterData.streamAfterHTMLUnsafe
+#   - api.CharacterData.streamBeforeHTML
+#   - api.CharacterData.streamBeforeHTMLUnsafe
+#   - api.CharacterData.streamReplaceWithHTML
+#   - api.CharacterData.streamReplaceWithHTMLUnsafe
+#   - api.Element.streamAfterHTML
+#   - api.Element.streamAfterHTMLUnsafe
+#   - api.Element.streamAppendHTML
+#   - api.Element.streamAppendHTMLUnsafe
+#   - api.Element.streamBeforeHTML
+#   - api.Element.streamBeforeHTMLUnsafe
+#   - api.Element.streamHTML
+#   - api.Element.streamHTMLUnsafe
+#   - api.Element.streamPrependHTML
+#   - api.Element.streamPrependHTMLUnsafe
+#   - api.Element.streamReplaceWithHTML
+#   - api.Element.streamReplaceWithHTMLUnsafe
+#   - api.ShadowRoot.streamAppendHTML
+#   - api.ShadowRoot.streamAppendHTMLUnsafe
+#   - api.ShadowRoot.streamHTML
+#   - api.ShadowRoot.streamHTMLUnsafe
+#   - api.ShadowRoot.streamPrependHTML
+#   - api.ShadowRoot.streamPrependHTMLUnsafe
 # - CloseWatcher:
 #   - api.CloseWatcher
 #   - api.CloseWatcher.CloseWatcher
@@ -396,8 +415,73 @@ compat_features:
 #   - api.CustomElementRegistry.CustomElementRegistry
 #   - api.CustomElementRegistry.initialize
 #   - api.HTMLTemplateElement.shadowRootCustomElementRegistry
+#   - html.elements.template.shadowrootcustomelementregistry
 # - Customized built-in elements:
 #   - api.CustomElementRegistry.builtin_element_support
+#   - api.HTMLAnchorElement.HTMLAnchorElement
+#   - api.HTMLAreaElement.HTMLAreaElement
+#   - api.HTMLAudioElement.HTMLAudioElement
+#   - api.HTMLBRElement.HTMLBRElement
+#   - api.HTMLBaseElement.HTMLBaseElement
+#   - api.HTMLBodyElement.HTMLBodyElement
+#   - api.HTMLButtonElement.HTMLButtonElement
+#   - api.HTMLCanvasElement.HTMLCanvasElement
+#   - api.HTMLDListElement.HTMLDListElement
+#   - api.HTMLDataElement.HTMLDataElement
+#   - api.HTMLDataListElement.HTMLDataListElement
+#   - api.HTMLDetailsElement.HTMLDetailsElement
+#   - api.HTMLDialogElement.HTMLDialogElement
+#   - api.HTMLDivElement.HTMLDivElement
+#   - api.HTMLElement.HTMLElement
+#   - api.HTMLEmbedElement.HTMLEmbedElement
+#   - api.HTMLFieldSetElement.HTMLFieldSetElement
+#   - api.HTMLFormElement.HTMLFormElement
+#   - api.HTMLHRElement.HTMLHRElement
+#   - api.HTMLHeadElement.HTMLHeadElement
+#   - api.HTMLHeadingElement.HTMLHeadingElement
+#   - api.HTMLHtmlElement.HTMLHtmlElement
+#   - api.HTMLIFrameElement.HTMLIFrameElement
+#   - api.HTMLImageElement.HTMLImageElement
+#   - api.HTMLInputElement.HTMLInputElement
+#   - api.HTMLLIElement.HTMLLIElement
+#   - api.HTMLLabelElement.HTMLLabelElement
+#   - api.HTMLLegendElement.HTMLLegendElement
+#   - api.HTMLLinkElement.HTMLLinkElement
+#   - api.HTMLMapElement.HTMLMapElement
+#   - api.HTMLMenuElement.HTMLMenuElement
+#   - api.HTMLMetaElement.HTMLMetaElement
+#   - api.HTMLMeterElement.HTMLMeterElement
+#   - api.HTMLModElement.HTMLModElement
+#   - api.HTMLOListElement.HTMLOListElement
+#   - api.HTMLObjectElement.HTMLObjectElement
+#   - api.HTMLOptGroupElement.HTMLOptGroupElement
+#   - api.HTMLOptionElement.HTMLOptionElement
+#   - api.HTMLOutputElement.HTMLOutputElement
+#   - api.HTMLParagraphElement.HTMLParagraphElement
+#   - api.HTMLPictureElement.HTMLPictureElement
+#   - api.HTMLPreElement.HTMLPreElement
+#   - api.HTMLProgressElement.HTMLProgressElement
+#   - api.HTMLQuoteElement.HTMLQuoteElement
+#   - api.HTMLScriptElement.HTMLScriptElement
+#   - api.HTMLSelectElement.HTMLSelectElement
+#   - api.HTMLSelectedContentElement.HTMLSelectedContentElement
+#   - api.HTMLSlotElement.HTMLSlotElement
+#   - api.HTMLSourceElement.HTMLSourceElement
+#   - api.HTMLSpanElement.HTMLSpanElement
+#   - api.HTMLStyleElement.HTMLStyleElement
+#   - api.HTMLTableCaptionElement.HTMLTableCaptionElement
+#   - api.HTMLTableCellElement.HTMLTableCellElement
+#   - api.HTMLTableColElement.HTMLTableColElement
+#   - api.HTMLTableElement.HTMLTableElement
+#   - api.HTMLTableRowElement.HTMLTableRowElement
+#   - api.HTMLTableSectionElement.HTMLTableSectionElement
+#   - api.HTMLTemplateElement.HTMLTemplateElement
+#   - api.HTMLTextAreaElement.HTMLTextAreaElement
+#   - api.HTMLTimeElement.HTMLTimeElement
+#   - api.HTMLTitleElement.HTMLTitleElement
+#   - api.HTMLTrackElement.HTMLTrackElement
+#   - api.HTMLUListElement.HTMLUListElement
+#   - api.HTMLVideoElement.HTMLVideoElement
 #   - html.global_attributes.is
 # - moveBefore():
 #   - api.CustomElementRegistry.define.connectedMoveCallback_lifecycle_callback
@@ -461,7 +545,6 @@ compat_features:
 #   - api.Element.outerHTML
 #   - api.HTMLDocument
 #   - api.HTMLElement
-#   - api.HTMLElement.dir
 #   - api.HTMLElement.error_event
 #   - api.HTMLElement.hidden
 #   - api.HTMLElement.innerText
@@ -602,6 +685,7 @@ compat_features:
 #   - api.Sanitizer.replaceElementWithChildren
 #   - api.Sanitizer.setComments
 #   - api.Sanitizer.setDataAttributes
+#   - api.Sanitizer.setJavascriptURLs
 #   - api.ShadowRoot.setHTML
 # - Scroll methods on elements:
 #   - api.Document.scroll_event
@@ -778,6 +862,7 @@ compat_features:
 #   - api.HTMLAreaElement.host
 #   - api.HTMLAreaElement.hostname
 #   - api.HTMLAreaElement.href
+#   - api.HTMLAreaElement.hreflang
 #   - api.HTMLAreaElement.origin
 #   - api.HTMLAreaElement.password
 #   - api.HTMLAreaElement.pathname
@@ -789,6 +874,7 @@ compat_features:
 #   - api.HTMLAreaElement.shape
 #   - api.HTMLAreaElement.target
 #   - api.HTMLAreaElement.toString
+#   - api.HTMLAreaElement.type
 #   - api.HTMLAreaElement.username
 #   - api.HTMLImageElement.isMap
 #   - api.HTMLImageElement.useMap
@@ -799,12 +885,14 @@ compat_features:
 #   - html.elements.area.alt
 #   - html.elements.area.coords
 #   - html.elements.area.href
+#   - html.elements.area.hreflang
 #   - html.elements.area.implicit_noopener
 #   - html.elements.area.rel
 #   - html.elements.area.rel.noopener
 #   - html.elements.area.rel.noreferrer
 #   - html.elements.area.shape
 #   - html.elements.area.target
+#   - html.elements.area.type
 #   - html.elements.img.ismap
 #   - html.elements.img.usemap
 #   - html.elements.map
@@ -1152,6 +1240,9 @@ compat_features:
 # - contenteditable="plaintext-only":
 #   - api.HTMLElement.contentEditable.plaintext-only
 #   - html.global_attributes.contenteditable.plaintext-only
+# - dir:
+#   - api.HTMLElement.dir
+#   - html.global_attributes.dir
 # - enterkeyhint:
 #   - api.HTMLElement.enterKeyHint
 #   - html.global_attributes.enterkeyhint
@@ -1179,6 +1270,8 @@ compat_features:
 #   - html.global_attributes.spellcheck
 # - tabindex:
 #   - api.HTMLElement.tabIndex
+#   - api.MathMLElement.tabIndex
+#   - api.SVGElement.tabIndex
 #   - html.global_attributes.tabindex
 # - title (attribute):
 #   - api.HTMLElement.title
@@ -1405,9 +1498,13 @@ compat_features:
 # - showPicker() for <input>:
 #   - api.HTMLInputElement.showPicker
 #   - api.HTMLInputElement.showPicker.color_input
+#   - api.HTMLInputElement.showPicker.datalist_input
 #   - api.HTMLInputElement.showPicker.date_input
 #   - api.HTMLInputElement.showPicker.datetime_local_input
 #   - api.HTMLInputElement.showPicker.file_input
+#   - api.HTMLInputElement.showPicker.month_input
+#   - api.HTMLInputElement.showPicker.time_input
+#   - api.HTMLInputElement.showPicker.week_input
 # - <input type="image">:
 #   - api.HTMLInputElement.src
 #   - html.elements.input.type_image
@@ -1980,7 +2077,6 @@ compat_features:
 #   - api.MathMLElement.blur
 #   - api.MathMLElement.focus
 #   - api.MathMLElement.nonce
-#   - api.MathMLElement.tabIndex
 # - Channel messaging:
 #   - api.MessageChannel
 #   - api.MessageChannel.MessageChannel
@@ -2558,6 +2654,8 @@ compat_features:
 #   - html.elements.wbr
 # - style (attribute):
 #   - html.global_attributes.style
+# - focus-without-user-activation permissions policy:
+#   - http.headers.Permissions-Policy.focus-without-user-activation
 # - X-Frame-Options:
 #   - http.headers.X-Frame-Options
 #   - http.headers.X-Frame-Options.DENY

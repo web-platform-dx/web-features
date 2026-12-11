@@ -3,15 +3,21 @@
 
 status:
   baseline: false
-  support: {}
+  support:
+    firefox: "162"
+    firefox_android: "162"
 compat_features:
   # baseline: false
   # support:
+  #   firefox: "162"
+  #   firefox_android: "162"
   #   safari: "27"
   #   safari_ios: "27"
   - css.selectors.heading
 
   # ⬇️ Same status as overall feature ⬇️
   # baseline: false
-  # support: {}
+  # support:
+  #   firefox: "162"
+  #   firefox_android: "162"
   - css.selectors.headingfunction

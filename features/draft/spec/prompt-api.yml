@@ -1,9 +1,24 @@
-draft_date: 2026-07-24
+draft_date: 2026-12-10
 name: Prompt API
 description: TODO
 spec: https://webmachinelearning.github.io/prompt-api/
 compat_features:
-  - http.headers.Permissions-Policy.language-model
+  - api.LanguageModel.samplingMode
+  - api.LanguageModelToolCall
+  - api.LanguageModelToolCall.LanguageModelToolCall
+  - api.LanguageModelToolCall.arguments
+  - api.LanguageModelToolCall.callId
+  - api.LanguageModelToolCall.name
+  - api.LanguageModelToolError
+  - api.LanguageModelToolError.LanguageModelToolError
+  - api.LanguageModelToolError.callId
+  - api.LanguageModelToolError.errorMessage
+  - api.LanguageModelToolError.name
+  - api.LanguageModelToolSuccess
+  - api.LanguageModelToolSuccess.LanguageModelToolSuccess
+  - api.LanguageModelToolSuccess.callId
+  - api.LanguageModelToolSuccess.name
+  - api.LanguageModelToolSuccess.result
 
 # The following features in the spec are already part of web-features:
 # - LanguageModel:
@@ -18,3 +33,4 @@ compat_features:
 #   - api.LanguageModel.measureContextUsage
 #   - api.LanguageModel.prompt
 #   - api.LanguageModel.promptStreaming
+#   - http.headers.Permissions-Policy.language-model

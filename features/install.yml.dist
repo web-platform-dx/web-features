@@ -3,4 +3,23 @@
 
 status:
   baseline: false
-  support: {}
+  support:
+    chrome: "158"
+    chrome_android: "158"
+    edge: "158"
+compat_features:
+  - api.HTMLInstallElement
+  - api.HTMLInstallElement.installresult_event
+  - api.HTMLInstallElement.invalidReason
+  - api.HTMLInstallElement.isValid
+  - api.HTMLInstallElement.manifest
+  - api.HTMLInstallElement.manifestId
+  - api.HTMLInstallElement.validationstatuschange_event
+  - api.InstallResultEvent
+  - api.InstallResultEvent.InstallResultEvent
+  - api.InstallResultEvent.result
+  - api.Permissions.permission_web-app-installation
+  - html.elements.install
+  - html.elements.install.manifest
+  - html.elements.install.manifestId
+  - http.headers.Permissions-Policy.web-app-installation

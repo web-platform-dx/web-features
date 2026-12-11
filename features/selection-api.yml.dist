@@ -311,7 +311,7 @@ compat_features:
   #   chrome: "60"
   #   chrome_android: "60"
   #   edge: "18"
-  #   firefox: "69"
+  #   firefox: "71"
   #   firefox_android: "79"
   #   safari: "10.1"
   #   safari_ios: "10.3"
@@ -348,9 +348,7 @@ compat_features:
   #   safari_ios: "14.5"
   - api.AbstractRange
   - api.AbstractRange.collapsed
-  - api.AbstractRange.endContainer
   - api.AbstractRange.endOffset
-  - api.AbstractRange.startContainer
   - api.AbstractRange.startOffset
 
   # baseline: high

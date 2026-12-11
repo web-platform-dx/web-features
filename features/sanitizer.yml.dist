@@ -4,12 +4,18 @@
 status:
   baseline: false
   support:
-    chrome: "146"
-    chrome_android: "146"
-    edge: "146"
-    firefox: "148"
-    firefox_android: "148"
+    chrome: "159"
+    chrome_android: "159"
+    firefox: "158"
+    firefox_android: "158"
 compat_features:
+  # baseline: false
+  # support:
+  #   chrome: "146"
+  #   chrome_android: "146"
+  #   edge: "146"
+  #   firefox: "148"
+  #   firefox_android: "148"
   - api.Document.parseHTML_static
   - api.Element.setHTML
   - api.Sanitizer
@@ -24,3 +30,12 @@ compat_features:
   - api.Sanitizer.setComments
   - api.Sanitizer.setDataAttributes
   - api.ShadowRoot.setHTML
+
+  # ⬇️ Same status as overall feature ⬇️
+  # baseline: false
+  # support:
+  #   chrome: "159"
+  #   chrome_android: "159"
+  #   firefox: "158"
+  #   firefox_android: "158"
+  - api.Sanitizer.setJavascriptURLs

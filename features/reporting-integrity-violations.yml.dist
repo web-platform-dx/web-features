@@ -5,13 +5,17 @@ status:
   baseline: false
   support: {}
 compat_features:
-  # baseline: false
+  # baseline: low
+  # baseline_low_date: 2026-03-24
   # support:
   #   chrome: "138"
   #   chrome_android: "138"
   #   edge: "138"
+  #   firefox: "149"
+  #   firefox_android: "149"
   #   safari: "26"
   #   safari_ios: "26"
+  - api.ReportingObserver.ReportingObserver.options_parameter.types_property.integrity-violation
   - http.headers.Integrity-Policy
   - http.headers.Integrity-Policy-Report-Only
   - http.headers.Integrity-Policy-Report-Only.blocked-destinations_script
@@ -23,13 +27,6 @@ compat_features:
   #   edge: "138"
   #   firefox: "149"
   #   firefox_android: "149"
-  - api.ReportingObserver.ReportingObserver.options_parameter.types_property.integrity-violation
-
-  # baseline: false
-  # support:
-  #   chrome: "138"
-  #   chrome_android: "138"
-  #   edge: "138"
   - http.headers.Integrity-Policy.blocked-destinations_script
 
   # ⬇️ Same status as overall feature ⬇️
