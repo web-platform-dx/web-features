@@ -1,0 +1,12 @@
+name: Permissions (WebDriver BiDi)
+description: The `permissions` extension module contains commands for managing the browser permissions.
+spec: https://w3c.github.io/permissions/#automation-webdriver-bidi
+group: webdriver
+compat_features:
+  - webdriver.bidi.permissions
+  - webdriver.bidi.permissions.setPermission
+  - webdriver.bidi.permissions.setPermission.descriptor_parameter
+  - webdriver.bidi.permissions.setPermission.embeddedOrigin_parameter
+  - webdriver.bidi.permissions.setPermission.origin_parameter
+  - webdriver.bidi.permissions.setPermission.state_parameter
+  - webdriver.bidi.permissions.setPermission.userContext_parameter
