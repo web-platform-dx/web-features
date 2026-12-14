@@ -3,12 +3,25 @@ description: The `vertical-align` CSS property sets the vertical alignment of in
 spec: https://drafts.csswg.org/css2/#propdef-vertical-align
 group: css
 compat_features:
-  - css.properties.vertical-align
-  - css.properties.vertical-align.baseline
-  - css.properties.vertical-align.bottom
-  - css.properties.vertical-align.middle
-  - css.properties.vertical-align.sub
-  - css.properties.vertical-align.super
-  - css.properties.vertical-align.text-bottom
-  - css.properties.vertical-align.text-top
-  - css.properties.vertical-align.top
+  core:
+    - css.properties.vertical-align
+    - css.properties.vertical-align.baseline
+    - css.properties.vertical-align.bottom
+    - css.properties.vertical-align.middle
+    - css.properties.vertical-align.sub
+    - css.properties.vertical-align.super
+    - css.properties.vertical-align.text-bottom
+    - css.properties.vertical-align.text-top
+    - css.properties.vertical-align.top
+  spare:
+    # `vertical-align` is specified as a shorthand to `alignment-baseline`, but
+    # in practice this hasn't been implemented consistently. The corresponding
+    # values might work in `alignment-baseline`, but don't necessarily work in
+    # `vertical-align`. Given the longstanding interoperability without these
+    # values, they're not required for setting the headline status here. These
+    # ought to be promoted to `modifier` when all browsers support them.
+    - css.properties.vertical-align.mathematical
+    - css.properties.vertical-align.ideographic
+    - css.properties.vertical-align.hanging
+    - css.properties.vertical-align.central
+    - css.properties.vertical-align.alphabetic
