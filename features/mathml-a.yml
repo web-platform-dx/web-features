@@ -1,0 +1,26 @@
+name: <a> (MathML)
+description: >
+  The `<a>` MathML element creates a hyperlink like the `<a>` HTML element.
+  As a MathML element, it groups sub-expressions equivalently to the `<mrow>` element.
+spec: https://w3c.github.io/mathml-core/#the-a-element
+compat_features:
+  - api.MathMLAnchorElement
+  - api.MathMLAnchorElement.hash
+  - api.MathMLAnchorElement.host
+  - api.MathMLAnchorElement.hostname
+  - api.MathMLAnchorElement.href
+  - api.MathMLAnchorElement.hreflang
+  - api.MathMLAnchorElement.origin
+  - api.MathMLAnchorElement.password
+  - api.MathMLAnchorElement.pathname
+  - api.MathMLAnchorElement.port
+  - api.MathMLAnchorElement.protocol
+  - api.MathMLAnchorElement.search
+  - api.MathMLAnchorElement.target
+  - api.MathMLAnchorElement.type
+  - api.MathMLAnchorElement.username
+  - mathml.elements.a.type
+  - mathml.elements.a.target
+  - mathml.elements.a.hreflang
+  - mathml.elements.a.href
+  - mathml.elements.a
