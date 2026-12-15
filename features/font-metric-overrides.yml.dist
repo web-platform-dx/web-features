@@ -10,9 +10,28 @@ status:
     firefox: "89"
     firefox_android: "89"
 compat_features:
+  # baseline: low
+  # baseline_low_date: 2026-12-14
+  # support:
+  #   chrome: "87"
+  #   chrome_android: "87"
+  #   edge: "87"
+  #   firefox: "89"
+  #   firefox_android: "89"
+  #   safari: "27.3"
+  #   safari_ios: "27.3"
   - api.FontFace.ascentOverride
   - api.FontFace.descentOverride
   - api.FontFace.lineGapOverride
+
+  # ⬇️ Same status as overall feature ⬇️
+  # baseline: false
+  # support:
+  #   chrome: "87"
+  #   chrome_android: "87"
+  #   edge: "87"
+  #   firefox: "89"
+  #   firefox_android: "89"
   - css.at-rules.font-face.ascent-override
   - css.at-rules.font-face.descent-override
   - css.at-rules.font-face.line-gap-override

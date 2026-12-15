@@ -5,5 +5,13 @@ status:
   baseline: false
   support: {}
 compat_features:
-  - javascript.operators.import.defer
+  # baseline: false
+  # support:
+  #   safari: "27.3"
+  #   safari_ios: "27.3"
   - javascript.statements.import.defer
+
+  # ⬇️ Same status as overall feature ⬇️
+  # baseline: false
+  # support: {}
+  - javascript.operators.import.defer

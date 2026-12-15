@@ -10,6 +10,26 @@ status:
     firefox: "125"
     firefox_android: "125"
 compat_features:
+  # baseline: low
+  # baseline_low_date: 2026-12-14
+  # support:
+  #   chrome: "120"
+  #   chrome_android: "120"
+  #   edge: "120"
+  #   firefox: "125"
+  #   firefox_android: "125"
+  #   safari: "27.3"
+  #   safari_ios: "27.3"
+  - webassembly.multiMemory
+
+  # ⬇️ Same status as overall feature ⬇️
+  # baseline: false
+  # support:
+  #   chrome: "120"
+  #   chrome_android: "120"
+  #   edge: "120"
+  #   firefox: "125"
+  #   firefox_android: "125"
   - webassembly.instructions.memory_copy.multi_memory
   - webassembly.instructions.memory_fill.multi_memory
   - webassembly.instructions.memory_grow.multi_memory
@@ -17,4 +37,3 @@ compat_features:
   - webassembly.instructions.memory_load.multi_memory
   - webassembly.instructions.memory_size.multi_memory
   - webassembly.instructions.memory_store.multi_memory
-  - webassembly.multiMemory

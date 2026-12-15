@@ -414,6 +414,15 @@ compat_features:
 
   # baseline: false
   # support:
+  #   chrome: "131"
+  #   chrome_android: "131"
+  #   edge: "131"
+  #   safari: "27.3"
+  #   safari_ios: "27.3"
+  - api.Request.duplex
+
+  # baseline: false
+  # support:
   #   firefox: "111"
   #   firefox_android: "111"
   #   safari: "16.1"
@@ -426,10 +435,3 @@ compat_features:
   #   chrome_android: "69"
   #   edge: "79"
   - api.Request.isHistoryNavigation
-
-  # baseline: false
-  # support:
-  #   chrome: "131"
-  #   chrome_android: "131"
-  #   edge: "131"
-  - api.Request.duplex

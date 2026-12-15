@@ -8,6 +8,13 @@ status:
     chrome_android: "139"
     edge: "139"
 compat_features:
+  # baseline: false
+  # support:
+  #   chrome: "139"
+  #   chrome_android: "139"
+  #   edge: "139"
+  #   safari: "27.3"
+  #   safari_ios: "27.3"
   - api.CSSFunctionDeclarations
   - api.CSSFunctionDeclarations.style
   - api.CSSFunctionDescriptors
@@ -18,5 +25,12 @@ compat_features:
   - api.CSSFunctionRule.returnType
   - css.at-rules.function
   - css.at-rules.function.result
+
+  # ⬇️ Same status as overall feature ⬇️
+  # baseline: false
+  # support:
+  #   chrome: "139"
+  #   chrome_android: "139"
+  #   edge: "139"
   - css.types.dashed-function
   - css.types.type

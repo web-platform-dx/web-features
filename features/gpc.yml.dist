@@ -6,9 +6,29 @@ status:
   support:
     chrome: "159"
     chrome_android: "159"
+    edge: "159"
     firefox: "120"
     firefox_android: "122"
 compat_features:
+  # baseline: low
+  # baseline_low_date: 2026-12-14
+  # support:
+  #   chrome: "159"
+  #   chrome_android: "159"
+  #   edge: "159"
+  #   firefox: "120"
+  #   firefox_android: "122"
+  #   safari: "27.3"
+  #   safari_ios: "27.3"
   - api.Navigator.globalPrivacyControl
   - api.WorkerNavigator.globalPrivacyControl
+
+  # ⬇️ Same status as overall feature ⬇️
+  # baseline: false
+  # support:
+  #   chrome: "159"
+  #   chrome_android: "159"
+  #   edge: "159"
+  #   firefox: "120"
+  #   firefox_android: "122"
   - http.headers.Sec-GPC

@@ -10,6 +10,31 @@ status:
     firefox: "148"
     firefox_android: "148"
 compat_features:
+  # baseline: low
+  # baseline_low_date: 2026-12-14
+  # support:
+  #   chrome: "141"
+  #   chrome_android: "141"
+  #   edge: "141"
+  #   firefox: "147"
+  #   firefox_android: "147"
+  #   safari: "27.3"
+  #   safari_ios: "27.3"
+  - api.NavigationPrecommitController
+  - api.NavigationPrecommitController.redirect
+
+  # baseline: low
+  # baseline_low_date: 2026-12-14
+  # support:
+  #   chrome: "146"
+  #   chrome_android: "146"
+  #   edge: "146"
+  #   firefox: "148"
+  #   firefox_android: "148"
+  #   safari: "27.3"
+  #   safari_ios: "27.3"
+  - api.NavigationPrecommitController.addHandler
+
   # baseline: false
   # support:
   #   chrome: "141"
@@ -18,15 +43,3 @@ compat_features:
   #   firefox: "147"
   #   firefox_android: "147"
   - api.NavigateEvent.intercept.precommitHandler_option
-  - api.NavigationPrecommitController
-  - api.NavigationPrecommitController.redirect
-
-  # ⬇️ Same status as overall feature ⬇️
-  # baseline: false
-  # support:
-  #   chrome: "146"
-  #   chrome_android: "146"
-  #   edge: "146"
-  #   firefox: "148"
-  #   firefox_android: "148"
-  - api.NavigationPrecommitController.addHandler

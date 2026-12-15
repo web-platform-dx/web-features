@@ -1895,6 +1895,14 @@ compat_features:
 
   # baseline: false
   # support:
+  #   firefox: "61"
+  #   firefox_android: "61"
+  #   safari: "27.3"
+  #   safari_ios: "27.3"
+  - svg.elements.textPath.path
+
+  # baseline: false
+  # support:
   #   chrome: "51"
   #   chrome_android: "51"
   #   edge: "79"
@@ -1935,7 +1943,6 @@ compat_features:
   #   firefox_android: "61"
   - svg.elements.a.hreflang
   - svg.elements.a.type
-  - svg.elements.textPath.path
   - svg.elements.textPath.side
 
   # baseline: false

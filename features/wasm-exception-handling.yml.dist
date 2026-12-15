@@ -34,6 +34,18 @@ compat_features:
   - webassembly.api.Tag.Tag
   - webassembly.exception-handling
 
+  # baseline: low
+  # baseline_low_date: 2026-12-14
+  # support:
+  #   chrome: "95"
+  #   chrome_android: "95"
+  #   edge: "95"
+  #   firefox: "100"
+  #   firefox_android: "100"
+  #   safari: "27.3"
+  #   safari_ios: "27.3"
+  - webassembly.api.Exception.stack
+
   # baseline: false
   # support:
   #   chrome: "95"
@@ -42,7 +54,6 @@ compat_features:
   #   firefox: "100"
   #   firefox_android: "100"
   - webassembly.api.Exception.Exception.options_parameter_traceStack
-  - webassembly.api.Exception.stack
 
   # baseline: false
   # support:

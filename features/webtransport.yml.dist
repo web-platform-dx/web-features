@@ -107,10 +107,12 @@ compat_features:
   #   safari_ios: "26.4"
   - api.WebTransportDatagramDuplexStream.byob_readers
 
-  # baseline: false
+  # baseline: low
+  # baseline_low_date: 2026-12-10
   # support:
   #   chrome: "159"
   #   chrome_android: "159"
+  #   edge: "159"
   #   firefox: "114"
   #   firefox_android: "114"
   #   safari: "26.4"
@@ -120,20 +122,24 @@ compat_features:
   - api.WebTransportSendStream
   - api.WebTransportSendStream.getWriter
 
-  # baseline: false
+  # baseline: low
+  # baseline_low_date: 2026-12-10
   # support:
   #   chrome: "159"
   #   chrome_android: "159"
+  #   edge: "159"
   #   firefox: "121"
   #   firefox_android: "121"
   #   safari: "26.4"
   #   safari_ios: "26.4"
   - api.WebTransportSendStream.sendOrder
 
-  # baseline: false
+  # baseline: low
+  # baseline_low_date: 2026-12-10
   # support:
   #   chrome: "159"
   #   chrome_android: "159"
+  #   edge: "159"
   #   firefox: "160"
   #   firefox_android: "160"
   #   safari: "26.4"

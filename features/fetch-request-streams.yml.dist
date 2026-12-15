@@ -7,6 +7,8 @@ status:
     chrome: "105"
     chrome_android: "105"
     edge: "105"
+    safari: "27.3"
+    safari_ios: "27.3"
 compat_features:
   # baseline: false
   # support:
@@ -23,5 +25,7 @@ compat_features:
   #   chrome: "105"
   #   chrome_android: "105"
   #   edge: "105"
+  #   safari: "27.3"
+  #   safari_ios: "27.3"
   - api.Request.Request.options_parameter.body.accepts_readablestream
   - api.fetch.options_parameter.body.accepts_readablestream
