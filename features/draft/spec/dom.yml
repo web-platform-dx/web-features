@@ -1,4 +1,4 @@
-draft_date: 2026-12-03
+draft_date: 2026-12-14
 name: DOM
 description: TODO
 spec: https://dom.spec.whatwg.org/
@@ -17,9 +17,6 @@ compat_features:
   - api.Element.setAttribute.html_name_validity
   - api.Element.setAttributeNodeNS.html_name_validity
   - api.Element.toggleAttribute.html_name_validity
-  - api.NodeRange
-  - api.NodeRange.endContainer
-  - api.NodeRange.startContainer
   - api.ShadowRoot.slotAssignment.manual
   - api.ShadowRoot.slotAssignment.named
 
@@ -419,6 +416,10 @@ compat_features:
 #   - api.MutationRecord.removedNodes
 #   - api.MutationRecord.target
 #   - api.MutationRecord.type
+# - OpaqueRange:
+#   - api.NodeRange
+#   - api.NodeRange.endContainer
+#   - api.NodeRange.startContainer
 # - HTML processing instructions:
 #   - api.ProcessingInstruction.getAttribute
 #   - api.ProcessingInstruction.getAttributeNames

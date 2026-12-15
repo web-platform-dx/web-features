@@ -1,4 +1,4 @@
-draft_date: 2026-12-10
+draft_date: 2026-12-14
 name: HTML
 description: TODO
 spec: https://html.spec.whatwg.org/multipage/
@@ -38,18 +38,6 @@ compat_features:
   - api.ImageData.ImageData.settings_parameter.colorSpace_option
   - api.ImageData.ImageData.settings_parameter.pixelFormat_option
   - api.ImageData.pixelFormat
-  - api.MathMLAnchorElement.hash
-  - api.MathMLAnchorElement.host
-  - api.MathMLAnchorElement.hostname
-  - api.MathMLAnchorElement.hreflang
-  - api.MathMLAnchorElement.origin
-  - api.MathMLAnchorElement.password
-  - api.MathMLAnchorElement.pathname
-  - api.MathMLAnchorElement.port
-  - api.MathMLAnchorElement.protocol
-  - api.MathMLAnchorElement.search
-  - api.MathMLAnchorElement.type
-  - api.MathMLAnchorElement.username
   - api.MouseEvent.relatedTarget.drag_events
   - api.NavigateEvent.sourceElement
   - api.NavigationTransition.committed
@@ -79,7 +67,6 @@ compat_features:
   - api.Window.originAgentCluster
   - api.Window.rejectionhandled_event
   - api.Window.unhandledrejection_event
-  - api.Window.unload_event
   - api.Worker.Worker.enforces_trusted_types
   - api.WorkerGlobalScope.importScripts.enforces_trusted_types
   - api.crossOriginIsolated
@@ -2073,6 +2060,19 @@ compat_features:
 #   - api.createImageBitmap.options_resizeQuality_parameter
 #   - api.createImageBitmap.options_resizeWidth_parameter
 #   - api.createImageBitmap.svgimageelement_as_source_image
+# - <a> (MathML):
+#   - api.MathMLAnchorElement.hash
+#   - api.MathMLAnchorElement.host
+#   - api.MathMLAnchorElement.hostname
+#   - api.MathMLAnchorElement.hreflang
+#   - api.MathMLAnchorElement.origin
+#   - api.MathMLAnchorElement.password
+#   - api.MathMLAnchorElement.pathname
+#   - api.MathMLAnchorElement.port
+#   - api.MathMLAnchorElement.protocol
+#   - api.MathMLAnchorElement.search
+#   - api.MathMLAnchorElement.type
+#   - api.MathMLAnchorElement.username
 # - MathML:
 #   - api.MathMLElement.blur
 #   - api.MathMLElement.focus
@@ -2405,6 +2405,8 @@ compat_features:
 #   - api.Window.open.relative-multi-screen
 # - window.print():
 #   - api.Window.print
+# - unload:
+#   - api.Window.unload_event
 # - JavaScript modules in workers:
 #   - api.Worker.Worker.ecmascript_modules
 #   - api.Worker.Worker.options_type_parameter
