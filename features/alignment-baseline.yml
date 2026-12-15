@@ -3,12 +3,17 @@ description: The `alignment-baseline` CSS property sets which baseline of an ele
 spec: https://drafts.csswg.org/css-inline-3/#alignment-baseline-property
 group: text
 compat_features:
-  - css.properties.alignment-baseline
-  - css.properties.alignment-baseline.alphabetic
-  - css.properties.alignment-baseline.baseline
-  - css.properties.alignment-baseline.central
-  - css.properties.alignment-baseline.ideographic
-  - css.properties.alignment-baseline.mathematical
-  - css.properties.alignment-baseline.middle
-  - css.properties.alignment-baseline.text-after-edge
-  - css.properties.alignment-baseline.text-before-edge
+  core:
+    - css.properties.alignment-baseline
+    - css.properties.alignment-baseline.alphabetic
+    - css.properties.alignment-baseline.baseline
+    - css.properties.alignment-baseline.central
+    - css.properties.alignment-baseline.ideographic
+    - css.properties.alignment-baseline.mathematical
+    - css.properties.alignment-baseline.middle
+  spare:
+    # These keys are not obligatory and are also not deprecated. According to
+    # the spec, "SVG implementations **may** support the following aliases in
+    # order to support legacy content" (emphasis original).
+    - css.properties.alignment-baseline.text-after-edge
+    - css.properties.alignment-baseline.text-before-edge

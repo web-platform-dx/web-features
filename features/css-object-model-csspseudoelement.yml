@@ -6,6 +6,17 @@ spec: https://drafts.csswg.org/css-pseudo-4/#CSSPseudoElement-interface
 group: cssom
 compat_features:
   - api.Element.pseudo
+  - api.Element.pseudo.type_parameter
+  - api.Element.pseudo.type_parameter.after_pseudo
+  - api.Element.pseudo.type_parameter.backdrop_pseudo
+  - api.Element.pseudo.type_parameter.before_pseudo
+  - api.Element.pseudo.type_parameter.marker_pseudo
+  - api.Element.pseudo.type_parameter.scroll-marker_pseudo
+  - api.Element.pseudo.type_parameter.view-transition-group_pseudo
+  - api.Element.pseudo.type_parameter.view-transition-image-pair_pseudo
+  - api.Element.pseudo.type_parameter.view-transition-transition-new_pseudo
+  - api.Element.pseudo.type_parameter.view-transition-transition-old_pseudo
+  - api.Element.pseudo.type_parameter.view-transition_pseudo
   - api.CSSPseudoElement
   - api.CSSPseudoElement.element
   - api.CSSPseudoElement.parent

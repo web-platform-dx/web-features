@@ -180,6 +180,15 @@ compat_features:
 
   # baseline: false
   # support:
+  #   chrome: "113"
+  #   chrome_android: "113"
+  #   edge: "113"
+  #   firefox: "161"
+  #   firefox_android: "161"
+  - svg.elements.image.referrerpolicy
+
+  # baseline: false
+  # support:
   #   chrome: "51"
   #   chrome_android: "51"
   #   edge: "79"
@@ -216,3 +225,28 @@ compat_features:
   - html.elements.script.referrerpolicy.no-referrer-when-downgrade
   - html.elements.script.referrerpolicy.origin-when-cross-origin
   - html.elements.script.referrerpolicy.unsafe-url
+
+  # baseline: false
+  # support:
+  #   chrome: "113"
+  #   chrome_android: "113"
+  #   edge: "113"
+  - svg.elements.image.referrerpolicy.no-referrer-when-downgrade
+  - svg.elements.image.referrerpolicy.origin-when-cross-origin
+  - svg.elements.image.referrerpolicy.unsafe-url
+
+  # baseline: false
+  # support:
+  #   firefox: "161"
+  #   firefox_android: "161"
+  - api.SVGFEImageElement.referrerPolicy
+  - api.SVGImageElement.referrerPolicy
+  - api.SVGScriptElement.referrerPolicy
+  - svg.elements.feImage.referrerpolicy
+  - svg.elements.script.referrerpolicy
+
+  # baseline: false
+  # support: {}
+  - svg.elements.script.referrerpolicy.no-referrer-when-downgrade
+  - svg.elements.script.referrerpolicy.origin-when-cross-origin
+  - svg.elements.script.referrerpolicy.unsafe-url

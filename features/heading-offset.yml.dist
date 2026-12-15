@@ -3,7 +3,9 @@
 
 status:
   baseline: false
-  support: {}
+  support:
+    firefox: "162"
+    firefox_android: "162"
 compat_features:
   - api.HTMLElement.headingOffset
   - api.HTMLElement.headingReset

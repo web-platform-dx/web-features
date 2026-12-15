@@ -4,6 +4,10 @@ description: >
   You can use this for range-based operations on the input text, such as setting custom highlights or placing autocomplete popovers.
 spec: https://github.com/MicrosoftEdge/MSEdgeExplainers/blob/main/OpaqueRange/explainer.md
 group: selection
+compat_features:
+  - api.NodeRange
+  - api.NodeRange.endContainer
+  - api.NodeRange.startContainer
 # Expected:
 # compat_features:
 #   - api.HTMLTextAreaElement.createValueRange

@@ -1,10 +1,18 @@
 name: Permissions policy
-description: The `Permissions-Policy` response header and the `allow` attribute for `<iframe>` elements sets whether a policy-controlled feature, such as an API, may be used in a document.
+description: The `Permissions-Policy` HTTP response header and the `allow` attribute for `<iframe>` elements sets whether a policy-controlled feature, such as an API, may be used in a document.
 spec: https://w3c.github.io/webappsec-permissions-policy/
 caniuse: permissions-policy
 group: permissions-policy
 compat_features:
-  - api.HTMLIFrameElement.allow
-  - html.elements.iframe.allow
-  - http.headers.Permissions-Policy
-  - http.headers.Permissions-Policy.wildcards
+  core:
+    # This set of keys is needed for birthday setting alignment with caniuse
+    - api.HTMLIFrameElement.allow
+    - html.elements.iframe.allow
+    - http.headers.Permissions-Policy
+  modifier:
+    - api.PermissionsPolicy
+    - api.PermissionsPolicy.getAllowlistForFeature
+    - api.PermissionsPolicy.features
+    - api.PermissionsPolicy.allowsFeature
+    - api.PermissionsPolicy.allowedFeatures
+    - http.headers.Permissions-Policy.wildcards

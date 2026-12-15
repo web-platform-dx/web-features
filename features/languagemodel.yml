@@ -2,8 +2,6 @@ name: LanguageModel
 description: The `LanguageModel` API prompts an on-device language model. Also known as the Prompt API.
 spec: https://webmachinelearning.github.io/prompt-api/
 compat_features:
-  # The follow keys are expected, at the time this feature was authored:
-  # - http.headers.Permissions-Policy.language-model
   - api.LanguageModel
   - api.LanguageModel.append
   - api.LanguageModel.availability_static
@@ -16,3 +14,4 @@ compat_features:
   - api.LanguageModel.measureContextUsage
   - api.LanguageModel.prompt
   - api.LanguageModel.promptStreaming
+  - http.headers.Permissions-Policy.language-model

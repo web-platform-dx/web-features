@@ -5,3 +5,11 @@ group:
   - html
   - reading-order
 caniuse: tabindex-attr
+compat_features:
+  core:
+    - html.global_attributes.tabindex
+    - api.HTMLElement.tabIndex
+  modifier:
+    - api.MathMLElement.tabIndex
+    - api.SVGElement.tabIndex
+    - svg.global_attributes.tabindex

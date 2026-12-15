@@ -109,6 +109,40 @@ compat_features:
 
   # baseline: false
   # support:
+  #   chrome: "159"
+  #   chrome_android: "159"
+  #   firefox: "114"
+  #   firefox_android: "114"
+  #   safari: "26.4"
+  #   safari_ios: "26.4"
+  - api.WebTransport.congestionControl
+  - api.WebTransportReceiveStream
+  - api.WebTransportSendStream
+  - api.WebTransportSendStream.getWriter
+
+  # baseline: false
+  # support:
+  #   chrome: "159"
+  #   chrome_android: "159"
+  #   firefox: "121"
+  #   firefox_android: "121"
+  #   safari: "26.4"
+  #   safari_ios: "26.4"
+  - api.WebTransportSendStream.sendOrder
+
+  # baseline: false
+  # support:
+  #   chrome: "159"
+  #   chrome_android: "159"
+  #   firefox: "160"
+  #   firefox_android: "160"
+  #   safari: "26.4"
+  #   safari_ios: "26.4"
+  - api.WebTransportReceiveStream.getStats
+  - api.WebTransportSendStream.getStats
+
+  # baseline: false
+  # support:
   #   chrome: "97"
   #   chrome_android: "97"
   #   edge: "97"
@@ -134,12 +168,8 @@ compat_features:
   - api.WebTransport.WebTransport.options_allowPooling_parameter
   - api.WebTransport.WebTransport.options_congestionControl_parameter
   - api.WebTransport.WebTransport.options_requireUnreliable_parameter
-  - api.WebTransport.congestionControl
   - api.WebTransportBidirectionalStream.readable.returns_WebTransportReceiveStream
   - api.WebTransportBidirectionalStream.writable.returns_WebTransportSendStream
-  - api.WebTransportReceiveStream
-  - api.WebTransportSendStream
-  - api.WebTransportSendStream.getWriter
 
   # baseline: false
   # support:
@@ -151,24 +181,14 @@ compat_features:
 
   # baseline: false
   # support:
-  #   firefox: "121"
-  #   firefox_android: "121"
+  #   firefox: "158"
+  #   firefox_android: "158"
   #   safari: "26.4"
   #   safari_ios: "26.4"
-  - api.WebTransportSendStream.sendOrder
-
-  # baseline: false
-  # support:
-  #   firefox: "160"
-  #   firefox_android: "160"
-  #   safari: "26.4"
-  #   safari_ios: "26.4"
-  - api.WebTransportReceiveStream.getStats
-  - api.WebTransportSendStream.getStats
+  - api.WebTransport.getStats
 
   # baseline: false
   # support:
   #   safari: "26.4"
   #   safari_ios: "26.4"
   - api.WebTransport.createUnidirectionalStream.options_sendOrder_parameter
-  - api.WebTransport.getStats
