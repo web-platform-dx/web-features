@@ -21,3 +21,10 @@ compat_features:
     - css.types.attr.type_function.resolution
     - css.types.attr.type_function.string
     - css.types.attr.type_function.time
+  spare:
+    # Accepting a namespace is plausibly part of the "context of any property"
+    # but a rather narrow one. Since it's unclear whether this is a distinct
+    # feature, this key is parked in `spare` for Chrome-and-Firefox birthday
+    # setting, at least until it's more clear what scope browsers settle on for
+    # `attr()` beyond the `content` property.
+    - css.types.attr.attr-name_accepts_namespaces
