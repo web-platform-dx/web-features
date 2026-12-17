@@ -3,9 +3,7 @@
 
 status:
   baseline: false
-  support:
-    safari: ≤13.1
-    safari_ios: ≤13.4
+  support: {}
 compat_features:
   # baseline: false
   # support:
@@ -183,6 +181,31 @@ compat_features:
   # support:
   #   safari: "3"
   #   safari_ios: "1"
+  - api.SVGPathElement.getPathSegAtLength
+  - api.SVGSVGElement.useCurrentView
+
+  # baseline: false
+  # support:
+  #   safari: "3.1"
+  #   safari_ios: "3"
+  - css.at-rules.font-face.SVG_fonts
+
+  # baseline: false
+  # support:
+  #   safari: "7"
+  #   safari_ios: "7"
+  - api.SVGSVGElement.currentView
+
+  # baseline: false
+  # support:
+  #   safari: ≤13.1
+  #   safari_ios: ≤13.4
+  - svg.global_attributes.glyph-orientation-horizontal
+  - svg.global_attributes.glyph-orientation-vertical
+
+  # ⬇️ Same status as overall feature ⬇️
+  # baseline: false
+  # support: {}
   - api.SVGPathElement.createSVGPathSegArcAbs
   - api.SVGPathElement.createSVGPathSegArcRel
   - api.SVGPathElement.createSVGPathSegClosePath
@@ -202,25 +225,3 @@ compat_features:
   - api.SVGPathElement.createSVGPathSegLinetoVerticalRel
   - api.SVGPathElement.createSVGPathSegMovetoAbs
   - api.SVGPathElement.createSVGPathSegMovetoRel
-  - api.SVGPathElement.getPathSegAtLength
-  - api.SVGSVGElement.useCurrentView
-
-  # baseline: false
-  # support:
-  #   safari: "3.1"
-  #   safari_ios: "3"
-  - css.at-rules.font-face.SVG_fonts
-
-  # baseline: false
-  # support:
-  #   safari: "7"
-  #   safari_ios: "7"
-  - api.SVGSVGElement.currentView
-
-  # ⬇️ Same status as overall feature ⬇️
-  # baseline: false
-  # support:
-  #   safari: ≤13.1
-  #   safari_ios: ≤13.4
-  - svg.global_attributes.glyph-orientation-horizontal
-  - svg.global_attributes.glyph-orientation-vertical

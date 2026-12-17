@@ -10,25 +10,8 @@ status:
     firefox: "111"
     firefox_android: "111"
 compat_features:
-  # baseline: false
-  # support:
-  #   chrome: "124"
-  #   chrome_android: "124"
-  #   edge: "124"
-  #   firefox: "111"
-  #   firefox_android: "111"
-  #   safari_ios: "3"
-  - svg.elements.ellipse.fill.context-fill
-
-  # ⬇️ Same status as overall feature ⬇️
-  # baseline: false
-  # support:
-  #   chrome: "124"
-  #   chrome_android: "124"
-  #   edge: "124"
-  #   firefox: "111"
-  #   firefox_android: "111"
   - svg.elements.circle.fill.context-fill
+  - svg.elements.ellipse.fill.context-fill
   - svg.elements.path.fill.context-fill
   - svg.elements.polygon.fill.context-fill
   - svg.elements.polyline.fill.context-fill

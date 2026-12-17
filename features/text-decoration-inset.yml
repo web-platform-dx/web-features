@@ -4,6 +4,14 @@ description: >
   You can use this to shorten, lengthen, or shift the position of an underline, overline, or line-through.
 spec: https://drafts.csswg.org/css-text-decor-4/#text-decoration-inset-property
 group: text
+# Remove this comment and probably the override below when
+# https://github.com/web-platform-dx/web-features/issues/4765 is resolved
+status:
+  baseline: false
+  support:
+    chrome: "157"
+    chrome_android: "157"
+    edge: "157"
 compat_features:
   - css.properties.text-decoration-inset
   - css.properties.text-decoration-inset.auto

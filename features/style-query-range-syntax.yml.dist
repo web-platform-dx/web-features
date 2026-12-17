@@ -13,14 +13,15 @@ compat_features:
   #   chrome: "142"
   #   chrome_android: "142"
   #   edge: "142"
-  #   firefox: "151"
-  #   firefox_android: "151"
-  - css.at-rules.container.style_queries_for_custom_properties.range_syntax
+  #   safari: "27.3"
+  #   safari_ios: "27.3"
+  - css.types.if.style.range_syntax
 
-  # ⬇️ Same status as overall feature ⬇️
   # baseline: false
   # support:
   #   chrome: "142"
   #   chrome_android: "142"
   #   edge: "142"
-  - css.types.if.style.range_syntax
+  #   firefox: "151"
+  #   firefox_android: "151"
+  - css.at-rules.container.style_queries_for_custom_properties.range_syntax

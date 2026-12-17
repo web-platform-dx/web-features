@@ -279,6 +279,16 @@ compat_features:
   # baseline: false
   # support:
   #   chrome: "144"
+  #   chrome_android: "121"
+  #   edge: "144"
+  #   safari: "27.3"
+  #   safari_ios: "27.3"
+  - api.GPUError
+  - api.GPUError.message
+
+  # baseline: false
+  # support:
+  #   chrome: "144"
   #   chrome_android: "144"
   #   edge: "144"
   #   safari: "26"
@@ -295,6 +305,16 @@ compat_features:
   # baseline: false
   # support:
   #   chrome: "144"
+  #   chrome_android: "144"
+  #   edge: "144"
+  #   safari: "27.3"
+  #   safari_ios: "27.3"
+  - api.GPUAdapterInfo.subgroupMaxSize
+  - api.GPUAdapterInfo.subgroupMinSize
+
+  # baseline: false
+  # support:
+  #   chrome: "144"
   #   chrome_android: "121"
   #   edge: "144"
   - api.GPUComputePassEncoder.setBindGroup.unset_bind_group
@@ -306,8 +326,6 @@ compat_features:
   - api.GPUDevice.createRenderPipelineAsync.texture_rgb10a2uint
   - api.GPUDevice.createRenderPipelineAsync.vertex_unorm10-10-10-2
   - api.GPUDevice.createTexture.texture_rgb10a2uint
-  - api.GPUError
-  - api.GPUError.message
   - api.GPUQueue.copyExternalImageToTexture.htmlimageelement_imagedata_source
   - api.GPURenderBundleEncoder.setBindGroup.unset_bind_group
   - api.GPURenderPassEncoder.setBindGroup.unset_bind_group
@@ -329,8 +347,6 @@ compat_features:
   #   chrome_android: "144"
   #   edge: "144"
   - api.GPUAdapter.requestDevice.undefined_limits
-  - api.GPUAdapterInfo.subgroupMaxSize
-  - api.GPUAdapterInfo.subgroupMinSize
   - api.GPUCanvasContext.configure.toneMapping
   - api.GPUCommandEncoder.beginComputePass.timestampWrites
   - api.GPUCommandEncoder.beginRenderPass.depthSlice_option
