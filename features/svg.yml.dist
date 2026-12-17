@@ -1772,6 +1772,7 @@ compat_features:
   #   safari: "26.2"
   #   safari_ios: "26.2"
   - api.SVGScriptElement.async
+  - svg.elements.script.async
 
   # baseline: low
   # baseline_low_date: 2026-01-21
@@ -1860,6 +1861,15 @@ compat_features:
 
   # baseline: false
   # support:
+  #   chrome: "137"
+  #   chrome_android: "137"
+  #   edge: "137"
+  #   safari: "27"
+  #   safari_ios: "27"
+  - svg.elements.use.omit_external_fragment
+
+  # baseline: false
+  # support:
   #   chrome: "144"
   #   chrome_android: "144"
   #   edge: "144"
@@ -1895,19 +1905,20 @@ compat_features:
 
   # baseline: false
   # support:
+  #   firefox: "61"
+  #   firefox_android: "61"
+  #   safari: "27.3"
+  #   safari_ios: "27.3"
+  - svg.elements.textPath.path
+
+  # baseline: false
+  # support:
   #   chrome: "51"
   #   chrome_android: "51"
   #   edge: "79"
   - svg.elements.a.referrerpolicy.no-referrer-when-downgrade
   - svg.elements.a.referrerpolicy.origin-when-cross-origin
   - svg.elements.a.referrerpolicy.unsafe-url
-
-  # baseline: false
-  # support:
-  #   chrome: "137"
-  #   chrome_android: "137"
-  #   edge: "137"
-  - svg.elements.use.omit_external_fragment
 
   # baseline: false
   # support:
@@ -1935,7 +1946,6 @@ compat_features:
   #   firefox_android: "61"
   - svg.elements.a.hreflang
   - svg.elements.a.type
-  - svg.elements.textPath.path
   - svg.elements.textPath.side
 
   # baseline: false
@@ -1943,7 +1953,6 @@ compat_features:
   #   firefox: "117"
   #   firefox_android: "117"
   - api.SVGScriptElement.defer
-  - svg.elements.script.async
   - svg.elements.script.defer
 
   # baseline: false
