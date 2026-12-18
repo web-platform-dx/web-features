@@ -35,7 +35,6 @@ compat_features:
   - api.SerialPort.getInfo
   - api.SerialPort.getSignals
   - api.SerialPort.open
-  - api.SerialPort.readable
   - api.SerialPort.setSignals
   - api.SerialPort.writable
   - api.WorkerNavigator.serial
@@ -47,6 +46,14 @@ compat_features:
   #   edge: "103"
   #   firefox: "151"
   - api.SerialPort.forget
+
+  # baseline: false
+  # support:
+  #   chrome: "106"
+  #   chrome_android: "148"
+  #   edge: "106"
+  #   firefox: "151"
+  - api.SerialPort.readable
 
   # baseline: false
   # support:

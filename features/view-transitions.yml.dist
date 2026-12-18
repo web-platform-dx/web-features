@@ -63,6 +63,20 @@ compat_features:
   - css.properties.view-transition-name.match-element
 
   # baseline: low
+  # baseline_low_date: 2025-12-12
+  # support:
+  #   chrome: "140"
+  #   chrome_android: "140"
+  #   edge: "140"
+  #   firefox: "144"
+  #   firefox_android: "144"
+  #   safari: "26.2"
+  #   safari_ios: "26.2"
+  - css.selectors.view-transition-image-pair.inherits_animation_timing_properties
+  - css.selectors.view-transition-new.inherits_animation_timing_properties
+  - css.selectors.view-transition-old.inherits_animation_timing_properties
+
+  # baseline: low
   # baseline_low_date: 2026-01-13
   # support:
   #   chrome: "125"
@@ -101,6 +115,18 @@ compat_features:
   #   safari_ios: "18.2"
   - api.PageSwapEvent
   - api.PageSwapEvent.activation
+
+  # baseline: low
+  # baseline_low_date: 2026-12-08
+  # support:
+  #   chrome: "124"
+  #   chrome_android: "124"
+  #   edge: "124"
+  #   firefox: "162"
+  #   firefox_android: "162"
+  #   safari: "26.4"
+  #   safari_ios: "26.4"
+  - api.Window.pageswap_event
 
   # baseline: low
   # baseline_low_date: 2026-12-08
