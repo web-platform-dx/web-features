@@ -1,0 +1,13 @@
+name: Notification navigation URLs
+description: >
+  The `navigate` option for the `Notification()` and `showNotification()` APIs sets a URL to open when a user activates a notification or one of its action buttons.
+  You can use it to navigate the user directly to an order, calendar event, or conversation without a JavaScript click handler.
+spec: https://notifications.spec.whatwg.org/#notification-navigation-url
+compat_features:
+  core:
+    # The least common denominator of this API is `showNotification()`.
+    # See `notifications` and `notifications-apps` for background.
+    - api.ServiceWorkerRegistration.showNotification.options_navigate_parameter
+  spare:
+    - api.Notification.Notification.options_parameter.navigate
+    - api.Notification.navigate
