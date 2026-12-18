@@ -153,3 +153,9 @@ compat_features:
   #   safari_ios: "18.2"
   - api.PageRevealEvent.PageRevealEvent
   - api.PageSwapEvent.PageSwapEvent
+
+  # baseline: false
+  # support:
+  #   firefox: "152"
+  #   firefox_android: "152"
+  - api.Element.getAnimations.options_parameter.pseudoElement_option
