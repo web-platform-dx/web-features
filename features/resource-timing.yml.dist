@@ -166,6 +166,15 @@ compat_features:
 
   # baseline: false
   # support:
+  #   chrome: "107"
+  #   chrome_android: "107"
+  #   edge: "107"
+  #   firefox: "162"
+  #   firefox_android: "162"
+  - api.PerformanceResourceTiming.renderBlockingStatus
+
+  # baseline: false
+  # support:
   #   chrome: "109"
   #   chrome_android: "109"
   #   edge: "109"
@@ -181,10 +190,3 @@ compat_features:
   #   firefox: "129"
   #   firefox_android: "129"
   - api.PerformanceResourceTiming.contentType
-
-  # baseline: false
-  # support:
-  #   chrome: "107"
-  #   chrome_android: "107"
-  #   edge: "107"
-  - api.PerformanceResourceTiming.renderBlockingStatus

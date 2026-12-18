@@ -1,4 +1,4 @@
-draft_date: 2026-12-03
+draft_date: 2026-12-17
 name: CSS Inline Layout Module Level 3
 description: TODO
 spec: https://drafts.csswg.org/css-inline-3/
@@ -11,33 +11,16 @@ compat_features:
   - css.properties.baseline-shift.top
   - css.properties.dominant-baseline.text-bottom
   - css.properties.dominant-baseline.text-top
-  - css.properties.text-box-edge.alphabetic
-  - css.properties.text-box-edge.cap
-  - css.properties.text-box-edge.ex
   - css.properties.text-box-edge.ideographic
   - css.properties.text-box-edge.ideographic-ink
-  - css.properties.text-box-edge.text
   - css.properties.text-box-trim.inline_elements
-  - css.properties.text-box.alphabetic
-  - css.properties.text-box.auto
-  - css.properties.text-box.cap
-  - css.properties.text-box.ex
   - css.properties.text-box.ideographic
   - css.properties.text-box.ideographic-ink
-  - css.properties.text-box.inline_elements
-  - css.properties.text-box.none
-  - css.properties.text-box.text
-  - css.properties.text-box.trim-both
-  - css.properties.text-box.trim-end
-  - css.properties.text-box.trim-start
-  - css.properties.vertical-align.alphabetic
   - css.properties.vertical-align.center
-  - css.properties.vertical-align.central
   - css.properties.vertical-align.first
-  - css.properties.vertical-align.hanging
-  - css.properties.vertical-align.ideographic
   - css.properties.vertical-align.last
-  - css.properties.vertical-align.mathematical
+  - css.types.text-edge.ideographic
+  - css.types.text-edge.ideographic-ink
   - svg.global_attributes.dominant-baseline.text-bottom
   - svg.global_attributes.dominant-baseline.text-top
 
@@ -78,9 +61,22 @@ compat_features:
 #   - css.properties.line-height.normal
 # - text-box:
 #   - css.properties.text-box
+#   - css.properties.text-box.alphabetic
+#   - css.properties.text-box.auto
+#   - css.properties.text-box.cap
+#   - css.properties.text-box.ex
+#   - css.properties.text-box.none
 #   - css.properties.text-box.normal
+#   - css.properties.text-box.text
+#   - css.properties.text-box.trim-both
+#   - css.properties.text-box.trim-end
+#   - css.properties.text-box.trim-start
 #   - css.properties.text-box-edge
+#   - css.properties.text-box-edge.alphabetic
 #   - css.properties.text-box-edge.auto
+#   - css.properties.text-box-edge.cap
+#   - css.properties.text-box-edge.ex
+#   - css.properties.text-box-edge.text
 #   - css.properties.text-box-trim
 #   - css.properties.text-box-trim.none
 #   - css.properties.text-box-trim.trim-both
@@ -93,8 +89,13 @@ compat_features:
 #   - css.types.text-edge.text
 # - vertical-align:
 #   - css.properties.vertical-align
+#   - css.properties.vertical-align.alphabetic
 #   - css.properties.vertical-align.baseline
 #   - css.properties.vertical-align.bottom
+#   - css.properties.vertical-align.central
+#   - css.properties.vertical-align.hanging
+#   - css.properties.vertical-align.ideographic
+#   - css.properties.vertical-align.mathematical
 #   - css.properties.vertical-align.sub
 #   - css.properties.vertical-align.super
 #   - css.properties.vertical-align.text-top

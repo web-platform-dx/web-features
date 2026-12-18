@@ -12,6 +12,7 @@ compat_features:
   - api.HTMLAreaElement.host
   - api.HTMLAreaElement.hostname
   - api.HTMLAreaElement.href
+  - api.HTMLAreaElement.hreflang
   - api.HTMLAreaElement.origin
   - api.HTMLAreaElement.password
   - api.HTMLAreaElement.pathname
@@ -21,6 +22,7 @@ compat_features:
   - api.HTMLAreaElement.relList
   - api.HTMLAreaElement.search
   - api.HTMLAreaElement.shape
+  - api.HTMLAreaElement.type
   - api.HTMLAreaElement.target
   - api.HTMLAreaElement.toString
   - api.HTMLAreaElement.username
@@ -33,12 +35,14 @@ compat_features:
   - html.elements.area.alt
   - html.elements.area.coords
   - html.elements.area.href
+  - html.elements.area.hreflang
   - html.elements.area.implicit_noopener
   - html.elements.area.rel
   - html.elements.area.rel.noopener
   - html.elements.area.rel.noreferrer
   - html.elements.area.shape
   - html.elements.area.target
+  - html.elements.area.type
   - html.elements.img.ismap
   - html.elements.img.usemap
   - html.elements.map

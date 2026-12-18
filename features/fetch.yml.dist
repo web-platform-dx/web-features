@@ -382,6 +382,18 @@ compat_features:
   #   safari_ios: "26.4"
   - api.Response.body.readable_byte_stream
 
+  # baseline: low
+  # baseline_low_date: 2026-12-14
+  # support:
+  #   chrome: "131"
+  #   chrome_android: "131"
+  #   edge: "131"
+  #   firefox: "162"
+  #   firefox_android: "162"
+  #   safari: "27.3"
+  #   safari_ios: "27.3"
+  - api.Request.duplex
+
   # baseline: false
   # support:
   #   chrome: "43"
@@ -426,10 +438,3 @@ compat_features:
   #   chrome_android: "69"
   #   edge: "79"
   - api.Request.isHistoryNavigation
-
-  # baseline: false
-  # support:
-  #   chrome: "131"
-  #   chrome_android: "131"
-  #   edge: "131"
-  - api.Request.duplex

@@ -1,8 +1,9 @@
-draft_date: 2025-10-21
+draft_date: 2026-12-10
 name: Screen Capture
 description: TODO
 spec: https://w3c.github.io/mediacapture-screen-share/
 compat_features:
+  - api.MediaDevices.getDisplayMedia.audioSelection_option
   - api.MediaDevices.getDisplayMedia.windowAudio_option
   - api.MediaStreamTrack.applyConstraints.restrictOwnAudio_constraint
   - api.MediaStreamTrack.getSettings.return_object_property_screenPixelRatio

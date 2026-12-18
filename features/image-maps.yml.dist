@@ -196,3 +196,12 @@ compat_features:
   #   safari: "12.1"
   #   safari_ios: "12.2"
   - html.elements.area.implicit_noopener
+
+  # baseline: false
+  # support:
+  #   firefox: "153"
+  #   firefox_android: "153"
+  - api.HTMLAreaElement.hreflang
+  - api.HTMLAreaElement.type
+  - html.elements.area.hreflang
+  - html.elements.area.type

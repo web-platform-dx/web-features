@@ -1,4 +1,4 @@
-draft_date: 2026-10-19
+draft_date: 2026-12-10
 name: Local Network Access
 description: TODO
 spec: https://wicg.github.io/local-network-access/
@@ -7,6 +7,8 @@ compat_features:
   - api.Request.targetAddressSpace
   - api.WebSocket.local_network_access
   - api.WebTransport.local_network_access
+  - html.elements.iframe.allow.local-network
+  - html.elements.iframe.allow.loopback-network
   - http.headers.Permissions-Policy.loopback-network
 
 # The following features in the spec are already part of web-features:

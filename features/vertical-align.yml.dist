@@ -14,6 +14,18 @@ status:
     safari: "1"
     safari_ios: "1"
 compat_features:
+  # ⬇️ Same status as overall feature ⬇️
+  # baseline: high
+  # baseline_low_date: 2015-07-29
+  # baseline_high_date: 2018-01-29
+  # support:
+  #   chrome: "1"
+  #   chrome_android: "18"
+  #   edge: "12"
+  #   firefox: "1"
+  #   firefox_android: "4"
+  #   safari: "1"
+  #   safari_ios: "1"
   - css.properties.vertical-align
   - css.properties.vertical-align.baseline
   - css.properties.vertical-align.bottom
@@ -23,3 +35,13 @@ compat_features:
   - css.properties.vertical-align.text-bottom
   - css.properties.vertical-align.text-top
   - css.properties.vertical-align.top
+
+  # baseline: false
+  # support:
+  #   firefox: "153"
+  #   firefox_android: "153"
+  - css.properties.vertical-align.alphabetic
+  - css.properties.vertical-align.central
+  - css.properties.vertical-align.hanging
+  - css.properties.vertical-align.ideographic
+  - css.properties.vertical-align.mathematical
