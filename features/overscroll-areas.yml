@@ -1,0 +1,17 @@
+name: Overscroll areas
+description: The `overscrollcontainer` and `overscrollarea` HTML attributes let you reveal off-screen content, such as a navigation drawer, by scrolling past a container's edge.
+spec: https://drafts.csswg.org/css-overscroll-2/#overscroll-containers-and-areas
+group: scrolling
+compat_features:
+  - api.OverscrollEvent
+  - api.OverscrollEvent.OverscrollEvent
+  - api.OverscrollEvent.overscrollTarget
+  - api.OverscrollEvent.overscrolling
+  - css.properties.overscroll-container-type
+  - css.properties.overscroll-container-type.auto
+  - css.properties.overscroll-container-type.none
+  - css.properties.overscroll-container-type.overlay
+  - css.properties.overscroll-container-type.push
+  - css.selectors.overscroll-backdrop
+  - css.selectors.overscroll-closed
+  - css.selectors.overscroll-open
