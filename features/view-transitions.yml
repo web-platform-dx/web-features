@@ -34,6 +34,9 @@ compat_features:
     - api.Window.pagereveal_event
     - api.Window.pageswap_event
     - css.properties.view-transition-name.match-element
+    - css.selectors.view-transition-image-pair.inherits_animation_timing_properties
+    - css.selectors.view-transition-new.inherits_animation_timing_properties
+    - css.selectors.view-transition-old.inherits_animation_timing_properties
   spare:
     # This is a convenience for view transitions; consider promoting to
     # `modifier` when its status is good enough.
