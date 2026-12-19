@@ -203,6 +203,10 @@ const defaultAllowlist: allowlistItem[] = [
     [
         "https://github.com/w3c/gamepad/commit/789fd6beccaf6b42a1735bf6e8ba21d65e2d9632",
         "Allowed because the entire spec was deleted without any alternative reference."
+    ],
+    [
+        "https://github.com/whatwg/html/pull/11000",
+        "Allowed because the canvas text shaping spec PR hasn't landed yet. Once the PR merges, remove this exception and update the spec URL in canvas-text-shaping.yml."
     ]
 ];
 

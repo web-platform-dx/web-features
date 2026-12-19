@@ -1,0 +1,33 @@
+name: Canvas text shaping
+description: >
+  The `shapeText()` method on 2D canvas rendering contexts returns a `ShapedText` object for inspecting shaped text runs, glyph clusters, selection rectangles, ink bounding boxes, and caret positions.
+  You can draw individual `GlyphRun` objects or sequences of runs using `fillGlyphRun()`, `strokeGlyphRun()`, `fillGlyphRuns()`, and `strokeGlyphRuns()`.
+spec: https://github.com/whatwg/html/pull/11000
+group: canvas
+# Expected:
+# compat_features:
+#   - api.CanvasRenderingContext2D.fillGlyphRun
+#   - api.CanvasRenderingContext2D.fillGlyphRuns
+#   - api.CanvasRenderingContext2D.shapeText
+#   - api.CanvasRenderingContext2D.strokeGlyphRun
+#   - api.CanvasRenderingContext2D.strokeGlyphRuns
+#   - api.GlyphRun
+#   - api.GlyphRun.end
+#   - api.GlyphRun.start
+#   - api.GlyphRun.textMetrics
+#   - api.GlyphRun.width
+#   - api.GlyphRun.x
+#   - api.GlyphRun.y
+#   - api.OffscreenCanvasRenderingContext2D.fillGlyphRun
+#   - api.OffscreenCanvasRenderingContext2D.fillGlyphRuns
+#   - api.OffscreenCanvasRenderingContext2D.shapeText
+#   - api.OffscreenCanvasRenderingContext2D.strokeGlyphRun
+#   - api.OffscreenCanvasRenderingContext2D.strokeGlyphRuns
+#   - api.ShapedText
+#   - api.ShapedText.actualBoundingBox
+#   - api.ShapedText.advanceToPosition
+#   - api.ShapedText.glyphClusters
+#   - api.ShapedText.glyphRuns
+#   - api.ShapedText.positionToAdvance
+#   - api.ShapedText.selectionRects
+#   - api.ShapedText.width
