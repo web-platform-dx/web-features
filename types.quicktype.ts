@@ -15,6 +15,10 @@ export interface WebFeaturesData {
    */
   groups: { [key: string]: GroupData };
   /**
+   * Metadata about the web-features data
+   */
+  meta: Meta;
+  /**
    * Snapshot identifiers and data
    */
   snapshots: { [key: string]: SnapshotData };
@@ -221,6 +225,30 @@ export interface GroupData {
    * Identifier of parent group
    */
   parent?: string;
+}
+
+/**
+ * Metadata about the web-features data
+ */
+export interface Meta {
+  /**
+   * The @mdn/browser-compat-data package that this data was built with
+   */
+  bcd: BCD;
+}
+
+/**
+ * The @mdn/browser-compat-data package that this data was built with
+ */
+export interface BCD {
+  /**
+   * Package name
+   */
+  package: string;
+  /**
+   * Package version
+   */
+  version: string;
 }
 
 export interface SnapshotData {
