@@ -1,0 +1,17 @@
+draft_date: 2026-12-21
+name: High Resolution Time
+description: TODO
+spec: https://w3c.github.io/hr-time/
+compat_features:
+  - api.AudioWorkletGlobalScope.performance
+  - api.WorkletPerformance
+  - api.WorkletPerformance.now
+
+# The following features in the spec are already part of web-features:
+# - Performance:
+#   - api.Performance
+#   - api.Performance.now
+#   - api.Performance.timeOrigin
+#   - api.Performance.toJSON
+#   - api.performance
+#   - api.performance.worker_support

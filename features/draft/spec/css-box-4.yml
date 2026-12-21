@@ -1,4 +1,4 @@
-draft_date: 2026-08-21
+draft_date: 2026-12-21
 name: CSS Box Model Module Level 4
 description: TODO
 spec: https://drafts.csswg.org/css-box-4/
@@ -12,6 +12,7 @@ compat_features:
   - css.properties.margin-inline-end.auto
   - css.properties.margin-inline-start.auto
   - css.properties.margin-inline.auto
+  - css.properties.margin-trim.context_multicol
   - css.properties.offset.border-box
   - css.properties.offset.content-box
   - css.properties.offset.fill-box

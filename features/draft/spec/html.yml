@@ -1,4 +1,4 @@
-draft_date: 2026-12-14
+draft_date: 2026-12-21
 name: HTML
 description: TODO
 spec: https://html.spec.whatwg.org/multipage/
@@ -2312,23 +2312,6 @@ compat_features:
 # - COEP violation reports:
 #   - api.ReportingObserver.ReportingObserver.options_parameter.types_property.coep
 #   - http.headers.Cross-Origin-Embedder-Policy.report-to_parameter
-# - Speculation rules:
-#   - api.Request.destination.speculationrules
-#   - html.elements.script.type.speculationrules
-#   - html.elements.script.type.speculationrules.eagerness
-#   - html.elements.script.type.speculationrules.expects_no_vary_search
-#   - html.elements.script.type.speculationrules.prefetch
-#   - html.elements.script.type.speculationrules.referrer_policy
-#   - html.elements.script.type.speculationrules.relative_to
-#   - html.elements.script.type.speculationrules.requires
-#   - html.elements.script.type.speculationrules.requires.anonymous-client-ip-when-cross-origin
-#   - html.elements.script.type.speculationrules.source
-#   - html.elements.script.type.speculationrules.tag
-#   - html.elements.script.type.speculationrules.urls
-#   - html.elements.script.type.speculationrules.where
-#   - http.headers.Sec-Purpose.speculationrules
-#   - http.headers.Sec-Speculation-Tags
-#   - http.headers.Speculation-Rules
 # - Shared worker:
 #   - api.SharedWorker
 #   - api.SharedWorker.SharedWorker
@@ -2635,6 +2618,22 @@ compat_features:
 #   - html.elements.script.type.module.http_errors_not_cached
 #   - javascript.operators.import.http_errors_not_cached
 #   - javascript.statements.import.http_errors_not_cached
+# - Speculation rules:
+#   - html.elements.script.type.speculationrules
+#   - html.elements.script.type.speculationrules.eagerness
+#   - html.elements.script.type.speculationrules.expects_no_vary_search
+#   - html.elements.script.type.speculationrules.prefetch
+#   - html.elements.script.type.speculationrules.referrer_policy
+#   - html.elements.script.type.speculationrules.relative_to
+#   - html.elements.script.type.speculationrules.requires
+#   - html.elements.script.type.speculationrules.requires.anonymous-client-ip-when-cross-origin
+#   - html.elements.script.type.speculationrules.source
+#   - html.elements.script.type.speculationrules.tag
+#   - html.elements.script.type.speculationrules.urls
+#   - html.elements.script.type.speculationrules.where
+#   - http.headers.Sec-Purpose.speculationrules
+#   - http.headers.Sec-Speculation-Tags
+#   - http.headers.Speculation-Rules
 # - <search>:
 #   - html.elements.search
 # - <section>:

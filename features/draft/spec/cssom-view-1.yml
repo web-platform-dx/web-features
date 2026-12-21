@@ -1,4 +1,4 @@
-draft_date: 2026-12-03
+draft_date: 2026-12-21
 name: CSSOM View Module
 description: TODO
 spec: https://drafts.csswg.org/cssom-view-1/
@@ -7,6 +7,16 @@ compat_features:
   - api.CSSPseudoElement.convertQuadFromNode
   - api.CSSPseudoElement.convertRectFromNode
   - api.CSSPseudoElement.getBoxQuads
+  - api.Document.convertPointFromNode
+  - api.Document.convertQuadFromNode
+  - api.Document.convertRectFromNode
+  - api.Element.convertPointFromNode
+  - api.Element.convertQuadFromNode
+  - api.Element.convertRectFromNode
+  - api.HTMLElement.scrollParent
+  - api.Text.convertPointFromNode
+  - api.Text.convertQuadFromNode
+  - api.Text.convertRectFromNode
 
 # The following features in the spec are already part of web-features:
 # - document.caretPositionFromPoint():

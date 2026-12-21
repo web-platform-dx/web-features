@@ -1,4 +1,4 @@
-draft_date: 2026-09-10
+draft_date: 2026-12-21
 name: Web Animations Module Level 2
 description: TODO
 spec: https://drafts.csswg.org/web-animations-2/
@@ -6,7 +6,6 @@ compat_features:
   - api.Animation.commitStyles.endpoint_inclusive_commitStyles
   - api.Animation.overallProgress
   - api.Element.getAnimations.options_parameter
-  - api.Element.getAnimations.options_parameter.pseudoElement_option
 
 # The following features in the spec are already part of web-features:
 # - Web animations:
@@ -70,3 +69,5 @@ compat_features:
 # - iterationComposite:
 #   - api.Element.animate.options_iterationComposite_parameter
 #   - api.KeyframeEffect.iterationComposite
+# - View transitions:
+#   - api.Element.getAnimations.options_parameter.pseudoElement_option
