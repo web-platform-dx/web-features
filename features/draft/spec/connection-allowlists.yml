@@ -1,0 +1,14 @@
+draft_date: 2026-12-24
+name: Connection Allowlists
+description: TODO
+spec: https://w3c.github.io/connection-allowlists/
+compat_features:
+  - api.HTMLIFrameElement.connectionAllowlist
+  - html.elements.iframe.connectionAllowlist
+  - http.headers.Sec-Required-Connection-Allowlist
+
+# The following features in the spec are already part of web-features:
+# - Connection allowlists:
+#   - api.ReportingObserver.ReportingObserver.options_parameter.types_property.connection-allowlist
+#   - http.headers.Connection-Allowlist
+#   - http.headers.Connection-Allowlist-Report-Only

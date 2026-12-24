@@ -1,14 +1,20 @@
-draft_date: 2026-12-03
+draft_date: 2026-12-24
 name: WebXR/WebGPU Binding Module - Level 1
 description: TODO
 spec: https://immersive-web.github.io/webxr-webgpu-binding/
 compat_features:
   - api.XRGPUBinding
   - api.XRGPUBinding.XRGPUBinding
+  - api.XRGPUBinding.createCubeLayer
+  - api.XRGPUBinding.createCylinderLayer
+  - api.XRGPUBinding.createEquirectLayer
   - api.XRGPUBinding.createProjectionLayer
+  - api.XRGPUBinding.createQuadLayer
   - api.XRGPUBinding.getPreferredColorFormat
+  - api.XRGPUBinding.getSubImage
   - api.XRGPUBinding.getViewSubImage
   - api.XRGPUBinding.nativeProjectionScaleFactor
+  - api.XRGPUBinding.usesDepthValues
   - api.XRGPUSubImage
   - api.XRGPUSubImage.colorTexture
   - api.XRGPUSubImage.depthStencilTexture
