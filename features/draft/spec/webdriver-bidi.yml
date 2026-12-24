@@ -1,4 +1,4 @@
-draft_date: 2026-11-02
+draft_date: 2026-12-24
 name: WebDriver BiDi
 description: TODO
 spec: https://w3c.github.io/webdriver-bidi/
@@ -26,6 +26,7 @@ compat_features:
   - webdriver.bidi.browsingContext.captureScreenshot.format_parameter
   - webdriver.bidi.browsingContext.captureScreenshot.imageSize_parameter
   - webdriver.bidi.browsingContext.captureScreenshot.origin_parameter
+  - webdriver.bidi.browsingContext.contextCreated_event.hasPlannedNavigation_parameter
   - webdriver.bidi.browsingContext.downloadEnd_event
   - webdriver.bidi.browsingContext.downloadEnd_event.context_parameter
   - webdriver.bidi.browsingContext.downloadEnd_event.download_parameter

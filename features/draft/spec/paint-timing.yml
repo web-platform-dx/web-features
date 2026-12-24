@@ -1,4 +1,4 @@
-draft_date: 2026-09-17
+draft_date: 2026-12-24
 name: Paint Timing
 description: TODO
 spec: https://w3c.github.io/paint-timing/
@@ -18,6 +18,10 @@ compat_features:
 # - Interaction contentful paint performance entries:
 #   - api.InteractionContentfulPaint.paintTime
 #   - api.InteractionContentfulPaint.presentationTime
+# - Largest contentful paint (LCP) performance entries:
+#   - api.LargestContentfulPaint.renderTime
+# - Element timing performance entries:
+#   - api.PerformanceElementTiming.renderTime
 # - Paint timing performance entries:
 #   - api.PerformancePaintTiming
 #   - api.PerformancePaintTiming.first-contentful-paint
