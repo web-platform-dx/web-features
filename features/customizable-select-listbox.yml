@@ -1,0 +1,10 @@
+name: Customizable <select> listbox
+description: The `<select>` element when displayed as a list box (using `<select size>` or `<select multiple>`) can have its appearance  customized using CSS, with with the `appearance` CSS property set to `base-select`.
+spec:
+  - https://drafts.csswg.org/css-ui-4/#valdef-appearance-base-select
+  - https://html.spec.whatwg.org/multipage/rendering.html#the-select-element-2
+group:
+  - forms
+  - html-elements
+compat_features:
+  - css.properties.appearance.base-select.list_box
