@@ -139,7 +139,7 @@ export function computeBaseline(
  * for a single compat key.
  */
 function calculate(compatKey: string, compat: Compat) {
-  const f = feature(compatKey);
+  const f = feature(compatKey, compat);
 
   return {
     discouraged: f.deprecated ?? false,

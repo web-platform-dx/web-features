@@ -3,7 +3,8 @@ import { describe, it } from "node:test";
 
 import { Temporal } from "@js-temporal/polyfill";
 
-import { browser } from "../browser-compat-data/index.js";
+import bcd from "@mdn/browser-compat-data" with { type: "json" };
+import { browser, Compat } from "../browser-compat-data/index.js";
 import { computeBaseline, getStatus, keystoneDateToStatus } from "./index.js";
 
 describe("getStatus", function () {
@@ -12,9 +13,36 @@ describe("getStatus", function () {
     assert.equal(result.baseline, "high");
     t.assert.snapshot(result);
   });
+
+  it("uses the supplied support data for ancestor keys", function () {
+    const response = structuredClone(bcd.api.Response);
+    response.__compat.support.firefox = { version_added: false };
+    const compat = new Compat({
+      __meta: bcd.__meta,
+      browsers: bcd.browsers,
+      api: { Response: response },
+    });
+
+    const result = getStatus("fetch", "api.Response.json", compat);
+    assert.equal(result.baseline, false);
+    assert.equal(result.support.firefox, undefined);
+    assert.equal(getStatus("fetch", "api.Response.json").baseline, "high");
+  });
 });
 
 describe("computeBaseline", function () {
+  it("accepts a key found only in the supplied compat data", function () {
+    const compat = new Compat({
+      __meta: bcd.__meta,
+      browsers: bcd.browsers,
+      api: { Example: bcd.api.Response },
+    });
+
+    const result = computeBaseline({ compatKeys: ["api.Example"] }, compat);
+    const expected = computeBaseline({ compatKeys: ["api.Response"] });
+    assert.equal(result.toJSON(), expected.toJSON());
+  });
+
   it("returns something sensible for the most complex features", function (t) {
     // These are some of the most "complex" BCD features, given approximately by:
     // const complexity = JSON.stringify(data.__compat, undefined, 2).split("\n").length
