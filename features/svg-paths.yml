@@ -1,0 +1,8 @@
+name: SVG path data
+description: The `getPathData()` and `setPathData()` methods read and update the commands that define an SVG path. The `getPathSegmentAtLength()` method returns the segment at a given distance along the path.
+spec: https://svgwg.org/specs/paths/
+group: svg
+compat_features:
+  - api.SVGPathElement.getPathData
+  - api.SVGPathElement.getPathSegmentAtLength
+  - api.SVGPathElement.setPathData
